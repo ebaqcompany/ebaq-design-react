@@ -13,6 +13,8 @@ const P = [ // [label, weeks, price, dx, dy, highlight, anchor]
   ["Glyn Launchpad", 5, 10000, -22, -18, false, "end"],
   ["Glyn Anchor", 14, 25000, -22, -18, false, "end"],
   ["Primary", 2, 60000, 22, 10],
+  ["Ramotion Brand Creation", 15, 60000, -22, 10, false, "end"],
+  ["Ramotion Brand Redesign", 15, 85000, -22, 10, false, "end"],
 ];
 const W = 1920, H = 1080, L = 210, R = 1780, T = 180, B = 920;
 const x = (w) => L + (w / 16) * (R - L);
@@ -35,7 +37,7 @@ for (const [lab, w, v, dx, dy, hi, anchor] of P) {
 const html = `<html><head><link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@400;700&display=swap" rel="stylesheet"><style>body{margin:0}text{font-family:'Roboto Condensed',sans-serif}.ax{font-size:30px;fill:#555}.lb{font-size:28px;fill:#0e0e0e}.lbh{font-size:30px;fill:#00afec;font-weight:700}.t{font-size:56px;font-weight:700;fill:#0e0e0e}.s{font-size:30px;fill:#555}</style></head><body>
 <svg width="${W}" height="${H}" xmlns="http://www.w3.org/2000/svg"><rect width="100%" height="100%" fill="#fff"/>
 <text x="${L}" y="92" class="t">Brand identity: price vs. delivery time</text>
-<text x="${L}" y="140" class="s">11 published packages, prices checked November 23, 2026 (price on a log scale)</text>
+<text x="${L}" y="140" class="s">13 published packages, prices checked November 2026 (price on a log scale)</text>
 ${g}<line x1="${L}" x2="${R}" y1="${B}" y2="${B}" stroke="#0e0e0e" stroke-width="3"/>
 <text x="${(L + R) / 2}" y="${B + 105}" text-anchor="middle" class="s">Weeks to deliver</text></svg></body></html>`;
 const b = await chromium.launch({ channel: "chrome" });

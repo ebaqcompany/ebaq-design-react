@@ -1,5 +1,20 @@
 [
   {
+    "slug": "brand-identity-cost",
+    "url": "/blog/brand-identity-cost",
+    "title": "How Much a Complete Brand Identity Costs",
+    "description": "A complete brand identity costs about $2,500 to $10,000 with a senior freelancer, $10,000 to $25,000 with a studio and $15,500 to $85,000+ with an agency, plus what a startup rebrand really costs.",
+    "category": "Branding",
+    "categorySlug": "branding",
+    "readTime": "13 min read",
+    "date": "Nov 28, 2026",
+    "image": {
+      "src": "/images/blog/brand-identity-cost/cover-collage.webp",
+      "alt": "Brand identity cost and timeline cover collage",
+      "thumbnail": "/images/blog/brand-identity-cost/cover-collage-768w.webp"
+    }
+  },
+  {
     "slug": "black-friday",
     "url": "/blog/black-friday",
     "title": "Black Friday Deals for Designers",
@@ -42,21 +57,6 @@
       "src": "/images/blog/questions-to-ask-brand-designer/cover-collage.webp",
       "alt": "Collage of logo concepts on a studio wall, a strategy workshop and logo sketches, cover for Questions to Ask Before Hiring a Brand Designer",
       "thumbnail": "/images/blog/questions-to-ask-brand-designer/cover-collage-768w.webp"
-    }
-  },
-  {
-    "slug": "brand-identity-cost",
-    "url": "/blog/brand-identity-cost",
-    "title": "How Much a Complete Brand Identity Costs",
-    "description": "A complete brand identity costs about $2,500 to $10,000 with a senior freelancer, $10,000 to $25,000 with a studio and $60,000+ with an agency, plus what a startup rebrand really costs.",
-    "category": "Branding",
-    "categorySlug": "branding",
-    "readTime": "12 min read",
-    "date": "Nov 26, 2026",
-    "image": {
-      "src": "/images/blog/brand-identity-cost/cover-collage.webp",
-      "alt": "Brand identity cost and timeline cover collage",
-      "thumbnail": "/images/blog/brand-identity-cost/cover-collage-768w.webp"
     }
   },
   {
