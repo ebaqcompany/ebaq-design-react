@@ -1,0 +1,27 @@
+longi|LONGi|LONGi
+jinkosolar|JinkoSolar|JinkoSolar
+trina-solar|Trina Solar|Trina_Solar
+ja-solar|JA Solar|JA_Solar
+canadian-solar|Canadian Solar|Canadian_Solar
+first-solar|First Solar|First_Solar
+rec|REC|REC_Group
+qcells|Qcells|Hanwha_Qcells
+maxeon|Maxeon|Maxeon_Solar_Technologies
+sunrun|Sunrun|Sunrun
+sunpower|SunPower|SunPower
+tesla|Tesla Energy|Tesla_Energy
+palmetto|Palmetto|Palmetto_(company)
+freedom-forever|Freedom Forever|Freedom_Forever
+trinity-solar|Trinity Solar|Trinity_Solar
+aurora-solar|Aurora Solar|Aurora_Solar
+gaf-energy|GAF Energy|GAF_Materials_Corporation
+enphase|Enphase|Enphase_Energy
+solaredge|SolarEdge|SolarEdge
+sma-solar|SMA Solar|SMA_Solar_Technology
+fronius|Fronius|Fronius_International
+sungrow|Sungrow|Sungrow
+nextracker|Nextpower (Nextracker)|Nextracker
+array-technologies|Array Technologies|Array_Technologies
+nextera-energy|NextEra Energy|NextEra_Energy
+orsted|Ørsted|Ørsted_(company)
+photon-energy|Photon Energy|Photon_Energy

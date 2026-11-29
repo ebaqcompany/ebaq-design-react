@@ -1,0 +1,27 @@
+red-cross|American Red Cross|American_Red_Cross
+unicef|UNICEF|UNICEF
+doctors-without-borders|Doctors Without Borders|Médecins_Sans_Frontières
+save-the-children|Save the Children|Save_the_Children
+oxfam|Oxfam|Oxfam
+care|CARE|CARE_International
+world-vision|World Vision|World_Vision_International
+habitat-for-humanity|Habitat for Humanity|Habitat_for_Humanity
+humanity-and-inclusion|Humanity & Inclusion|Humanity_%26_Inclusion
+wwf|WWF|World_Wide_Fund_for_Nature
+greenpeace|Greenpeace|Greenpeace
+nature-conservancy|The Nature Conservancy|The_Nature_Conservancy
+sierra-club|Sierra Club|Sierra_Club
+aspca|ASPCA|American_Society_for_the_Prevention_of_Cruelty_to_Animals
+ocean-conservancy|Ocean Conservancy|Ocean_Conservancy
+charity-water|charity: water|Charity:_Water
+rainforest-alliance|Rainforest Alliance|Rainforest_Alliance
+wateraid|WaterAid|WaterAid
+amnesty|Amnesty International|Amnesty_International
+feeding-america|Feeding America|Feeding_America
+peace-corps|Peace Corps|Peace_Corps
+mind|Mind|Mind_(charity)
+human-appeal|Human Appeal|Human_Appeal
+make-a-wish|Make-A-Wish|Make-A-Wish_Foundation
+big-brothers-big-sisters|Big Brothers Big Sisters|Big_Brothers_Big_Sisters_of_America
+khan-academy|Khan Academy|Khan_Academy
+st-jude|St. Jude|St._Jude_Children%27s_Research_Hospital

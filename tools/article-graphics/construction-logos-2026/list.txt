@@ -1,0 +1,27 @@
+turner|Turner Construction|Turner_Construction
+gilbane|Gilbane|Gilbane_Building_Company
+kiewit|Kiewit|Kiewit_Corporation
+whiting-turner|Whiting-Turner|Whiting-Turner
+tutor-perini|Tutor Perini|Tutor_Perini
+bechtel|Bechtel|Bechtel
+clark-construction|Clark Construction|Clark_Construction_Group
+suffolk|Suffolk|Suffolk_Construction
+mortenson|Mortenson|M._A._Mortenson_Company
+skanska|Skanska|Skanska
+balfour-beatty|Balfour Beatty|Balfour_Beatty
+pcl|PCL|PCL_Construction
+aecom|AECOM|AECOM
+fluor|Fluor|Fluor_Corporation
+jacobs|Jacobs|Jacobs_Solutions
+mcdermott|McDermott|McDermott_International
+vinci|Vinci|Vinci_SA
+bouygues|Bouygues|Bouygues
+caterpillar|Caterpillar|Caterpillar_Inc.
+komatsu|Komatsu|Komatsu_Limited
+jcb|JCB|JCB_(company)
+volvo-construction-equipment|Volvo Construction Equipment|Volvo_Construction_Equipment
+hilti|Hilti|Hilti
+dewalt|DeWalt|DeWalt
+holcim|Holcim|Holcim
+cemex|Cemex|Cemex
+liebherr|Liebherr|Liebherr
