@@ -1,0 +1,36 @@
+delta|Delta|Delta_Air_Lines
+united|United|United_Airlines
+american-airlines|American Airlines|American_Airlines
+southwest|Southwest|Southwest_Airlines
+alaska-airlines|Alaska Airlines|Alaska_Airlines
+jetblue|JetBlue|JetBlue
+air-canada|Air Canada|Air_Canada
+hawaiian-airlines|Hawaiian Airlines|Hawaiian_Airlines
+aeromexico|Aeroméxico|Aeroméxico
+lufthansa|Lufthansa|Lufthansa
+british-airways|British Airways|British_Airways
+air-france|Air France|Air_France
+klm|KLM|KLM
+swiss|SWISS|Swiss_International_Air_Lines
+iberia|Iberia|Iberia_(airline)
+finnair|Finnair|Finnair
+sas|SAS|Scandinavian_Airlines
+virgin-atlantic|Virgin Atlantic|Virgin_Atlantic
+emirates|Emirates|Emirates_(airline)
+qatar-airways|Qatar Airways|Qatar_Airways
+etihad|Etihad|Etihad_Airways
+turkish-airlines|Turkish Airlines|Turkish_Airlines
+singapore-airlines|Singapore Airlines|Singapore_Airlines
+cathay-pacific|Cathay Pacific|Cathay_Pacific
+japan-airlines|Japan Airlines|Japan_Airlines
+qantas|Qantas|Qantas
+air-new-zealand|Air New Zealand|Air_New_Zealand
+easyjet|easyJet|EasyJet
+ryanair|Ryanair|Ryanair
+wizz-air|Wizz Air|Wizz_Air
+transavia|Transavia|Transavia
+vueling|Vueling|Vueling
+breeze-airways|Breeze Airways|Breeze_Airways
+frontier|Frontier|Frontier_Airlines
+indigo|IndiGo|IndiGo
+airasia|AirAsia|AirAsia

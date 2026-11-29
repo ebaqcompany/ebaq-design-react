@@ -1,0 +1,680 @@
+{
+  "slug": "airline-logos",
+  "url": "/blog/airline-logos",
+  "category": "Logo Design",
+  "categorySlug": "logo-design",
+  "author": "arek-dvornechuck-ebaqdesign",
+  "title": "36 Airline Logos Explained",
+  "date": "Nov 29, 2026",
+  "readTime": "14 min read",
+  "description": "36 airline logos explained by a brand designer: Delta, Lufthansa, Emirates, Qantas, easyJet and more, with notes on the symbols, colours and type behind each one.",
+  "image": {
+    "src": "/images/blog/airline-logos/airline-check-in-counters.webp",
+    "alt": "Airport check-in hall with a row of airline signs: Delta, United, American Airlines, Southwest, Lufthansa, British Airways, SWISS, Iberia, Emirates, Qatar Airways and more",
+    "thumbnail": "/images/blog/airline-logos/airline-check-in-counters-768w.webp"
+  },
+  "seo": {
+    "title": "36 Airline Logos Explained",
+    "description": "36 airline logos explained by a brand designer: Delta, Lufthansa, Emirates, Qantas, easyJet and more, with notes on the symbols, colours and type behind each one.",
+    "image": "/images/blog/airline-logos/airline-check-in-counters-og.webp"
+  },
+  "intro": "<p>The best airline logos are <strong>one simple symbol that works on a tail fin</strong>. An airline logo has to read from a mile away on a plane, tiny on a boarding pass and huge on a terminal wall, so the strongest ones are built around one shape: Lufthansa's crane, Qantas's kangaroo, Delta's triangle or the Swiss cross.</p><figure class=\"w-richtext-align-center w-richtext-figure-type-image\"><div><img loading=\"lazy\" alt=\"Airliners from Lufthansa, Qantas, Delta, SWISS, Air Canada, Turkish Airlines, Japan Airlines and KLM parked at airport gates at sunset, seen through the terminal windows, with a traveller and a suitcase in the foreground\" src=\"/images/blog/airline-logos/airline-logos-hero.webp\" width=\"1920\" height=\"1080\" decoding=\"async\"/></div></figure><h2 id=\"what-makes-good-airline-logo\">What makes a good airline logo?</h2><p><strong>A symbol that fits a tail:</strong> the tail fin is the biggest billboard an airline owns, so the best logos have a mark that still reads when it is painted 10 metres tall and seen at an angle.</p><p><strong>National pride:</strong> flag carriers borrow their country's flag, animal or emblem, like Air Canada's maple leaf, Qatar's oryx and Aeroméxico's Eagle Knight.</p><p><strong>Colour you can spot at the gate:</strong> most airlines use blue for the sky and trust, so the ones that stand out pick a different colour, like easyJet orange, Emirates red or Wizz Air magenta.</p><p><strong>Type that feels like movement:</strong> italic, wide or slanted letters suggest speed, while calm, evenly spaced capitals suggest safety.</p><p>Below are 36 logos in four groups: North American airlines, European airlines, Middle East and Asia-Pacific airlines, and low-cost airlines. Each logo has a slide with my handwritten notes and a short explanation. For more ideas, see my <a href=\"/blog/luxury-car-logos\">luxury car logos</a>, my <a href=\"/blog/hotel-logos\">hotel logos</a> and my guide to <a href=\"/blog/logo-shapes\">logo shapes and what they mean</a>.</p>",
+  "logoRoster": [
+    "Delta",
+    "United",
+    "American Airlines",
+    "Southwest",
+    "Alaska Airlines",
+    "JetBlue",
+    "Air Canada",
+    "Hawaiian Airlines",
+    "Aeroméxico",
+    "Lufthansa",
+    "British Airways",
+    "Air France",
+    "KLM",
+    "SWISS",
+    "Iberia",
+    "Finnair",
+    "SAS",
+    "Virgin Atlantic",
+    "Emirates",
+    "Qatar Airways",
+    "Etihad",
+    "Turkish Airlines",
+    "Singapore Airlines",
+    "Cathay Pacific",
+    "Japan Airlines",
+    "Qantas",
+    "Air New Zealand",
+    "easyJet",
+    "Ryanair",
+    "Wizz Air",
+    "Transavia",
+    "Vueling",
+    "Breeze Airways",
+    "Frontier",
+    "IndiGo",
+    "AirAsia"
+  ],
+  "logoPageImages": [
+    [
+      {
+        "src": "/images/blog/airline-logos/airline-logos-01-north-american-airlines.webp",
+        "alt": "North American airline logos, 01 to 09: Delta, United, American Airlines, Southwest, Alaska Airlines, JetBlue, Air Canada, Hawaiian Airlines, Aeroméxico"
+      }
+    ],
+    [
+      {
+        "src": "/images/blog/airline-logos/airline-logos-02-european-airlines.webp",
+        "alt": "European airline logos, 10 to 18: Lufthansa, British Airways, Air France, KLM, SWISS, Iberia, Finnair, SAS, Virgin Atlantic"
+      }
+    ],
+    [
+      {
+        "src": "/images/blog/airline-logos/airline-logos-03-middle-east-and-asia-pacific-airlines.webp",
+        "alt": "Middle East and Asia-Pacific airline logos, 19 to 27: Emirates, Qatar Airways, Etihad, Turkish Airlines, Singapore Airlines, Cathay Pacific, Japan Airlines, Qantas, Air New Zealand"
+      }
+    ],
+    [
+      {
+        "src": "/images/blog/airline-logos/airline-logos-04-low-cost-airlines.webp",
+        "alt": "Low-cost airline logos, 28 to 36: easyJet, Ryanair, Wizz Air, Transavia, Vueling, Breeze Airways, Frontier, IndiGo, AirAsia"
+      }
+    ]
+  ],
+  "logoTileImages": [
+    {
+      "src": "/images/blog/airline-logos/airline-logo-01-delta.webp",
+      "alt": "Delta logo with design notes: delta triangle, two reds = depth, wide spacing"
+    },
+    {
+      "src": "/images/blog/airline-logos/airline-logo-02-united.webp",
+      "alt": "United logo with design notes: wide capitals, Continental's globe, one blue"
+    },
+    {
+      "src": "/images/blog/airline-logos/airline-logo-03-american-airlines.webp",
+      "alt": "American Airlines logo with design notes: eagle + A, red, white, blue, light grey type"
+    },
+    {
+      "src": "/images/blog/airline-logos/airline-logo-04-southwest.webp",
+      "alt": "Southwest logo with design notes: the heart, rounded letters, three tail colours"
+    },
+    {
+      "src": "/images/blog/airline-logos/airline-logo-05-alaska-airlines.webp",
+      "alt": "Alaska Airlines logo with design notes: slanted script, long swash on the A, wide caps"
+    },
+    {
+      "src": "/images/blog/airline-logos/airline-logo-06-jetblue.webp",
+      "alt": "JetBlue logo with design notes: one word, capital B, tight spacing"
+    },
+    {
+      "src": "/images/blog/airline-logos/airline-logo-07-air-canada.webp",
+      "alt": "Air Canada logo with design notes: maple leaf, red rondelle, thin wide caps"
+    },
+    {
+      "src": "/images/blog/airline-logos/airline-logo-08-hawaiian-airlines.webp",
+      "alt": "Hawaiian Airlines logo with design notes: Pualani's face, hibiscus, purple, not blue"
+    },
+    {
+      "src": "/images/blog/airline-logos/airline-logo-09-aeromexico.webp",
+      "alt": "Aeroméxico logo with design notes: Eagle Knight, Aztec warrior, geometric caps"
+    },
+    {
+      "src": "/images/blog/airline-logos/airline-logo-10-lufthansa.webp",
+      "alt": "Lufthansa logo with design notes: Otto Firle's crane, thin circle, no more yellow"
+    },
+    {
+      "src": "/images/blog/airline-logos/airline-logo-11-british-airways.webp",
+      "alt": "British Airways logo with design notes: Speedmarque, red + blue ribbon, simple caps"
+    },
+    {
+      "src": "/images/blog/airline-logos/airline-logo-12-air-france.webp",
+      "alt": "Air France logo with design notes: red slash, one word, navy capitals"
+    },
+    {
+      "src": "/images/blog/airline-logos/airline-logo-13-klm.webp",
+      "alt": "KLM logo with design notes: royal crown, dots + cross, heavy caps"
+    },
+    {
+      "src": "/images/blog/airline-logos/airline-logo-14-swiss.webp",
+      "alt": "SWISS logo with design notes: Swiss flag, slanted like a tail, bold red caps"
+    },
+    {
+      "src": "/images/blog/airline-logos/airline-logo-15-iberia.webp",
+      "alt": "Iberia logo with design notes: leaning forward, flag colours, tail-fin symbol"
+    },
+    {
+      "src": "/images/blog/airline-logos/airline-logo-16-finnair.webp",
+      "alt": "Finnair logo with design notes: no crossbar, custom letters, italic = speed"
+    },
+    {
+      "src": "/images/blog/airline-logos/airline-logo-17-sas.webp",
+      "alt": "SAS logo with design notes: three countries, heavy slant, curved S"
+    },
+    {
+      "src": "/images/blog/airline-logos/airline-logo-18-virgin-atlantic.webp",
+      "alt": "Virgin Atlantic logo with design notes: Virgin signature, red flag, thin lowercase"
+    },
+    {
+      "src": "/images/blog/airline-logos/airline-logo-19-emirates.webp",
+      "alt": "Emirates logo with design notes: Arabic calligraphy, same brush style, red, not blue"
+    },
+    {
+      "src": "/images/blog/airline-logos/airline-logo-20-qatar-airways.webp",
+      "alt": "Qatar Airways logo with design notes: the oryx, burgundy, Arabic + English"
+    },
+    {
+      "src": "/images/blog/airline-logos/airline-logo-21-etihad.webp",
+      "alt": "Etihad logo with design notes: gold, Arabic on top, matching shapes"
+    },
+    {
+      "src": "/images/blog/airline-logos/airline-logo-22-turkish-airlines.webp",
+      "alt": "Turkish Airlines logo with design notes: wild goose, red circle, stacked name"
+    },
+    {
+      "src": "/images/blog/airline-logos/airline-logo-23-singapore-airlines.webp",
+      "alt": "Singapore Airlines logo with design notes: the Silver Kris, gold underline, navy caps"
+    },
+    {
+      "src": "/images/blog/airline-logos/airline-logo-24-cathay-pacific.webp",
+      "alt": "Cathay Pacific logo with design notes: brushwing, one brush stroke, green caps"
+    },
+    {
+      "src": "/images/blog/airline-logos/airline-logo-25-japan-airlines.webp",
+      "alt": "Japan Airlines logo with design notes: Tsurumaru crane, like the flag, italic caps"
+    },
+    {
+      "src": "/images/blog/airline-logos/airline-logo-26-qantas.webp",
+      "alt": "Qantas logo with design notes: flying kangaroo, red tail fin, redrawn in 2016"
+    },
+    {
+      "src": "/images/blog/airline-logos/airline-logo-27-air-new-zealand.webp",
+      "alt": "Air New Zealand logo with design notes: the koru, fern frond, light italic"
+    },
+    {
+      "src": "/images/blog/airline-logos/airline-logo-28-easyjet.webp",
+      "alt": "easyJet logo with design notes: bright orange, capital J, soft, heavy type"
+    },
+    {
+      "src": "/images/blog/airline-logos/airline-logo-29-ryanair.webp",
+      "alt": "Ryanair logo with design notes: Irish harp, yellow on navy, heavy wide caps"
+    },
+    {
+      "src": "/images/blog/airline-logos/airline-logo-30-wizz-air.webp",
+      "alt": "Wizz Air logo with design notes: outline letters, magenta + purple, leaning Zs"
+    },
+    {
+      "src": "/images/blog/airline-logos/airline-logo-31-transavia.webp",
+      "alt": "Transavia logo with design notes: green t symbol, rounded lowercase, new in 2025"
+    },
+    {
+      "src": "/images/blog/airline-logos/airline-logo-32-vueling.webp",
+      "alt": "Vueling logo with design notes: yellow dot, grey lowercase, one colour accent"
+    },
+    {
+      "src": "/images/blog/airline-logos/airline-logo-33-breeze-airways.webp",
+      "alt": "Breeze Airways logo with design notes: blue tick, looks like a bird, heavy navy"
+    },
+    {
+      "src": "/images/blog/airline-logos/airline-logo-34-frontier.webp",
+      "alt": "Frontier logo with design notes: speed lines, italic green, AIRLINES tucked in"
+    },
+    {
+      "src": "/images/blog/airline-logos/airline-logo-35-indigo.webp",
+      "alt": "IndiGo logo with design notes: capital G, thin, rounded, indigo blue"
+    },
+    {
+      "src": "/images/blog/airline-logos/airline-logo-36-airasia.webp",
+      "alt": "AirAsia logo with design notes: white script, red circle, casual handwriting"
+    }
+  ],
+  "logoResearch": [
+    {
+      "number": "01",
+      "name": "Delta",
+      "officialUrl": "https://www.delta.com/",
+      "verifiedFact": "Delta began in 1925 as Huff Daland Dusters, a crop-dusting company, and is now based in Atlanta.",
+      "observations": [
+        "A red triangle, the Greek letter delta, sits before the name.",
+        "Wide, evenly spaced capitals in navy keep the wordmark calm and corporate."
+      ]
+    },
+    {
+      "number": "02",
+      "name": "United",
+      "officialUrl": "https://www.united.com/",
+      "verifiedFact": "United traces its history to Varney Air Lines in 1926, and took Continental's globe after the two airlines merged in 2010.",
+      "observations": [
+        "Heavy, wide capitals spell UNITED in bright blue.",
+        "The globe mark came from Continental, so the merged airline kept both names' strengths."
+      ]
+    },
+    {
+      "number": "03",
+      "name": "American Airlines",
+      "officialUrl": "https://www.aa.com/",
+      "verifiedFact": "American replaced Massimo Vignelli's famous 1967 AA logo in 2013 with the current Flight Symbol.",
+      "observations": [
+        "The Flight Symbol mixes an eagle's head, a tail fin and the letter A.",
+        "A light grey wordmark lets the red, white and blue symbol do the work."
+      ]
+    },
+    {
+      "number": "04",
+      "name": "Southwest",
+      "officialUrl": "https://www.southwest.com/",
+      "verifiedFact": "Southwest was founded in Texas in 1967, and its heart logo arrived with a 2014 rebrand.",
+      "observations": [
+        "A small heart in red, yellow and blue sits at the end of the name.",
+        "Bold, rounded blue letters feel friendly, which suits an airline known for its people."
+      ]
+    },
+    {
+      "number": "05",
+      "name": "Alaska Airlines",
+      "officialUrl": "https://www.alaskaair.com/",
+      "verifiedFact": "Alaska Airlines began in 1932 as McGee Airways and refreshed its brand in 2016.",
+      "observations": [
+        "A fast, slanted script spells Alaska in navy.",
+        "AIRLINES sits underneath in very wide, thin capitals."
+      ]
+    },
+    {
+      "number": "06",
+      "name": "JetBlue",
+      "officialUrl": "https://www.jetblue.com/",
+      "verifiedFact": "JetBlue was founded in 1998 by David Neeleman and started flying from New York's JFK in 2000.",
+      "observations": [
+        "Heavy, tall lowercase letters join jet and Blue into one word.",
+        "The capital B is the only break, and it carries the brand colour into the name."
+      ]
+    },
+    {
+      "number": "07",
+      "name": "Air Canada",
+      "officialUrl": "https://www.aircanada.com/",
+      "verifiedFact": "Air Canada was founded in 1937 as Trans-Canada Air Lines.",
+      "observations": [
+        "A red maple leaf sits inside a red circle, called the rondelle.",
+        "Wide, thin capitals feel light and calm next to the bold symbol."
+      ]
+    },
+    {
+      "number": "08",
+      "name": "Hawaiian Airlines",
+      "officialUrl": "https://www.hawaiianairlines.com/",
+      "verifiedFact": "Hawaiian Airlines began in 1929 as Inter-Island Airways, and its Pualani symbol was refreshed in 2017.",
+      "observations": [
+        "Pualani, a woman with a hibiscus flower in her hair, is one of the few faces in airline branding.",
+        "Purple and magenta match the island sunset, not the usual airline blue."
+      ]
+    },
+    {
+      "number": "09",
+      "name": "Aeroméxico",
+      "officialUrl": "https://aeromexico.com/",
+      "verifiedFact": "Aeroméxico was founded in 1934 and is Mexico's flag carrier.",
+      "observations": [
+        "The symbol is the head of an Eagle Knight, an Aztec warrior.",
+        "Clean geometric capitals keep the historic symbol modern."
+      ]
+    },
+    {
+      "number": "10",
+      "name": "Lufthansa",
+      "officialUrl": "https://www.lufthansa.com/",
+      "verifiedFact": "Lufthansa's crane was drawn in 1918 by Otto Firle and was redrawn in a 2018 rebrand.",
+      "observations": [
+        "The flying crane sits inside a thin circle.",
+        "The 2018 redesign dropped the yellow and made everything dark blue."
+      ]
+    },
+    {
+      "number": "11",
+      "name": "British Airways",
+      "officialUrl": "https://www.britishairways.com/",
+      "verifiedFact": "British Airways was formed in 1974, and its ribbon symbol, the Speedmarque, arrived in 1997.",
+      "observations": [
+        "The red and blue Speedmarque ribbon flows above the end of the name.",
+        "Clean blue capitals keep the long name easy to read."
+      ]
+    },
+    {
+      "number": "12",
+      "name": "Air France",
+      "officialUrl": "https://www.airfrance.com/",
+      "verifiedFact": "Air France was founded in 1933.",
+      "observations": [
+        "A short red slash ends the wordmark like a flag on a tail.",
+        "The two words run together in navy capitals."
+      ]
+    },
+    {
+      "number": "13",
+      "name": "KLM",
+      "officialUrl": "https://www.klm.com/",
+      "verifiedFact": "KLM was founded in 1919 and is the oldest airline still flying under its original name.",
+      "observations": [
+        "A crown made of circles sits above the letters, because K stands for royal.",
+        "Heavy, light-blue capitals make three letters look solid."
+      ]
+    },
+    {
+      "number": "14",
+      "name": "SWISS",
+      "officialUrl": "https://www.swiss.com/",
+      "verifiedFact": "SWISS was founded in 2002 after Swissair collapsed, and rebranded in 2011.",
+      "observations": [
+        "The Swiss flag is drawn as a slanted red tail fin.",
+        "Bold red capitals repeat the name of the country."
+      ]
+    },
+    {
+      "number": "15",
+      "name": "Iberia",
+      "officialUrl": "https://www.iberia.com/",
+      "verifiedFact": "Iberia was founded in Madrid in 1927 and rebranded in 2013.",
+      "observations": [
+        "Heavy, italic red capitals lean forward like a plane taking off.",
+        "The symbol at the end uses the red and yellow of the Spanish flag."
+      ]
+    },
+    {
+      "number": "16",
+      "name": "Finnair",
+      "officialUrl": "https://www.finnair.com/",
+      "verifiedFact": "Finnair was founded in 1923 as Aero O/Y.",
+      "observations": [
+        "A custom italic wordmark draws the letters from thin, sharp strokes.",
+        "The A has no crossbar, which makes the letters feel like wings."
+      ]
+    },
+    {
+      "number": "17",
+      "name": "SAS",
+      "officialUrl": "https://www.flysas.com/",
+      "verifiedFact": "SAS was founded in 1946 by Denmark, Norway and Sweden.",
+      "observations": [
+        "Three heavy, slanted letters spell the initials.",
+        "The curved S shapes look hand-drawn and full of movement."
+      ]
+    },
+    {
+      "number": "18",
+      "name": "Virgin Atlantic",
+      "officialUrl": "https://www.virginatlantic.com/",
+      "verifiedFact": "Richard Branson founded Virgin Atlantic in 1984.",
+      "observations": [
+        "The Virgin signature sits on a red flag at the end of the name.",
+        "Thin purple lowercase letters make the airline feel relaxed and premium."
+      ]
+    },
+    {
+      "number": "19",
+      "name": "Emirates",
+      "officialUrl": "https://www.emirates.com/",
+      "verifiedFact": "Emirates was founded in Dubai in 1985.",
+      "observations": [
+        "Arabic calligraphy sits above the Latin wordmark.",
+        "Both scripts use the same red and brush style, so they read as one logo."
+      ]
+    },
+    {
+      "number": "20",
+      "name": "Qatar Airways",
+      "officialUrl": "https://www.qatarairways.com/",
+      "verifiedFact": "Qatar Airways was founded in 1993 and relaunched in 1997.",
+      "observations": [
+        "The oryx, Qatar's national animal, sits beside the name.",
+        "Burgundy serif capitals feel formal and luxurious."
+      ]
+    },
+    {
+      "number": "21",
+      "name": "Etihad",
+      "officialUrl": "https://www.etihad.com/",
+      "verifiedFact": "Etihad was founded in Abu Dhabi in 2003.",
+      "observations": [
+        "Gold Arabic and Latin wordmarks are stacked.",
+        "The Latin letters are drawn to echo the Arabic, with matching gaps and curves."
+      ]
+    },
+    {
+      "number": "22",
+      "name": "Turkish Airlines",
+      "officialUrl": "https://www.turkishairlines.com/",
+      "verifiedFact": "Turkish Airlines was founded in 1933.",
+      "observations": [
+        "A white wild goose is cut out of a red circle.",
+        "Heavy black capitals stack the name in two lines."
+      ]
+    },
+    {
+      "number": "23",
+      "name": "Singapore Airlines",
+      "officialUrl": "https://www.singaporeair.com/",
+      "verifiedFact": "The Singapore Airlines name dates from 1972, the year its golden bird logo appeared.",
+      "observations": [
+        "The golden bird, called the Silver Kris, looks like a flying stork.",
+        "Navy capitals with a gold underline sit beside it."
+      ]
+    },
+    {
+      "number": "24",
+      "name": "Cathay Pacific",
+      "officialUrl": "https://www.cathaypacific.com/",
+      "verifiedFact": "Cathay Pacific was founded in Hong Kong in 1946, and its brushwing symbol arrived in 1994.",
+      "observations": [
+        "The brushwing is a single brush stroke shaped like a bird's wing.",
+        "Dark green capitals give the airline a colour no other big carrier uses."
+      ]
+    },
+    {
+      "number": "25",
+      "name": "Japan Airlines",
+      "officialUrl": "https://www.jal.com/",
+      "verifiedFact": "Japan Airlines was founded in 1951 and brought back its red crane, the Tsurumaru, in 2011.",
+      "observations": [
+        "The red crane folds its wings into a circle, like the Japanese flag.",
+        "Heavy italic capitals stack the name in two lines."
+      ]
+    },
+    {
+      "number": "26",
+      "name": "Qantas",
+      "officialUrl": "https://www.qantas.com/",
+      "verifiedFact": "Qantas was founded in Queensland in 1920, and the kangaroo has been its symbol since 1944.",
+      "observations": [
+        "A white kangaroo jumps inside a red tail-fin shape.",
+        "Wide capitals were redrawn in 2016 to look cleaner on screens."
+      ]
+    },
+    {
+      "number": "27",
+      "name": "Air New Zealand",
+      "officialUrl": "https://www.airnewzealand.com/",
+      "verifiedFact": "Air New Zealand began in 1940 as TEAL.",
+      "observations": [
+        "The koru, a Maori symbol based on an unfurling fern, sits at the end.",
+        "Light italic capitals keep the long name moving."
+      ]
+    },
+    {
+      "number": "28",
+      "name": "easyJet",
+      "officialUrl": "https://www.easyjet.com/",
+      "verifiedFact": "Stelios Haji-Ioannou founded easyJet at Luton in 1995.",
+      "observations": [
+        "Heavy, soft letters in bright orange make the brand impossible to miss.",
+        "The capital J splits easy and Jet without a space."
+      ]
+    },
+    {
+      "number": "29",
+      "name": "Ryanair",
+      "officialUrl": "https://www.ryanair.com/",
+      "verifiedFact": "Ryanair was founded in Ireland in 1984.",
+      "observations": [
+        "A yellow harp, the symbol of Ireland, sits before the name.",
+        "Wide, heavy navy capitals look like they belong on a tail."
+      ]
+    },
+    {
+      "number": "30",
+      "name": "Wizz Air",
+      "officialUrl": "https://wizzair.com/",
+      "verifiedFact": "Wizz Air was founded in Hungary in 2003 and redrew its logo in 2015.",
+      "observations": [
+        "The letters are drawn as outlines in magenta and purple.",
+        "The two Zs lean into each other, like a fast scribble."
+      ]
+    },
+    {
+      "number": "31",
+      "name": "Transavia",
+      "officialUrl": "https://www.transavia.com/",
+      "verifiedFact": "Transavia was founded in the Netherlands in 1965, is part of Air France-KLM, and introduced a new logo in 2025.",
+      "observations": [
+        "A green t symbol sits before the lowercase name.",
+        "Bright green and rounded letters make it feel cheerful and young."
+      ]
+    },
+    {
+      "number": "32",
+      "name": "Vueling",
+      "officialUrl": "https://www.vueling.com/",
+      "verifiedFact": "Vueling was founded in Barcelona in 2004.",
+      "observations": [
+        "Dark grey lowercase letters spell the name.",
+        "A single yellow dot replaces the dot on the i and adds the brand colour."
+      ]
+    },
+    {
+      "number": "33",
+      "name": "Breeze Airways",
+      "officialUrl": "https://www.flybreeze.com/",
+      "verifiedFact": "Breeze was founded by JetBlue founder David Neeleman and started flying in 2021.",
+      "observations": [
+        "A blue tick shape sits above the name like a bird.",
+        "Heavy navy letters spell Breeze with a wide, low shape."
+      ]
+    },
+    {
+      "number": "34",
+      "name": "Frontier",
+      "officialUrl": "https://www.flyfrontier.com/",
+      "verifiedFact": "Frontier was founded in Denver in 1994 and is known for animals painted on its tails.",
+      "observations": [
+        "Heavy, italic green capitals lean forward.",
+        "Speed lines cut through the F, like wind over a wing."
+      ]
+    },
+    {
+      "number": "35",
+      "name": "IndiGo",
+      "officialUrl": "https://www.goindigo.in/",
+      "verifiedFact": "IndiGo was founded in India in 2006 and is the country's largest airline.",
+      "observations": [
+        "Thin, rounded letters in indigo blue spell the name.",
+        "Capital I and G break the word into indi and Go."
+      ]
+    },
+    {
+      "number": "36",
+      "name": "AirAsia",
+      "officialUrl": "https://www.airasia.com/",
+      "verifiedFact": "AirAsia was founded in 1993 and was bought by Tony Fernandes in 2001, who turned it into a low-cost airline.",
+      "observations": [
+        "A white script is set inside a red circle.",
+        "The handwriting style makes the airline feel casual and fun."
+      ]
+    }
+  ],
+  "logoRosterConfig": {
+    "tileStyle": "slide",
+    "listHeading": "36 airline logos",
+    "listIntro": [
+      "The boards below show all 36 airline logos in one consistent format, grouped into North American, European, Middle East and Asia-Pacific, and low-cost airlines.",
+      "Each logo is reviewed for its design decisions, not for the airline's service, safety record or prices."
+    ],
+    "sectionNames": [
+      "North American airline logos",
+      "European airline logos",
+      "Middle East and Asia-Pacific airline logos",
+      "Low-cost airline logos"
+    ],
+    "sectionIntroductions": [
+      "North American airlines lean on simple symbols and red, white and blue. Delta's triangle, United's globe and American's eagle all work on a tail, while Southwest's heart and Hawaiian's Pualani bring warmth to a corporate category.",
+      "Europe's flag carriers are some of the oldest brands in aviation. Lufthansa's crane dates from 1918 and KLM's crown from its royal name, while SWISS, Iberia and Air France turn their national colours into a tail fin or a stripe.",
+      "Gulf and Asian carriers use national symbols and calligraphy to signal luxury. Emirates and Etihad pair Arabic and Latin scripts, Qatar has its oryx, and Singapore Airlines, Cathay Pacific and Japan Airlines use a single bird or brush stroke.",
+      "Low-cost airlines need to be cheap to paint and impossible to miss. They use one loud colour, like easyJet orange, Ryanair yellow and navy, Wizz Air magenta and Transavia green, and bold, friendly type."
+    ],
+    "sectionBridge": [
+      "This is a visual comparison of airline logos, not a ranking of airlines.",
+      "Look at how each logo uses one symbol, one colour and its type to signal safety, national pride or low prices."
+    ],
+    "entryFallbacks": [
+      [
+        "The identity relies on a few clear decisions to stay recognizable.",
+        "Notice how the logo would look on a tail fin, a boarding pass and an app icon."
+      ]
+    ],
+    "findings": [
+      {
+        "heading": "Blue means trust",
+        "text": "Most airlines use blue for the sky and for safety. Delta, United, Lufthansa, KLM, Finnair and SAS all build on it."
+      },
+      {
+        "heading": "Flags and national symbols",
+        "text": "Flag carriers borrow from their country: the Swiss cross, Air Canada's maple leaf, Iberia's red and yellow, Qatar's oryx and Air New Zealand's koru."
+      },
+      {
+        "heading": "Birds and animals fly well",
+        "text": "Cranes, geese, kangaroos and oryxes give an airline a symbol people can describe in one word, which makes it easy to remember."
+      },
+      {
+        "heading": "Low-cost means loud colour",
+        "text": "easyJet, Ryanair, Wizz Air, Transavia and Vueling each own one bright colour, so a cheap plane is still recognisable across the airport."
+      }
+    ],
+    "checklistHeading": "A practical checklist for an airline or travel logo",
+    "checklistItems": [
+      "Does the symbol still work painted huge on a tail fin?",
+      "Is it readable tiny on a boarding pass and an app icon?",
+      "Does it use one colour you can own at a busy airport?",
+      "Does it say something about where you come from or what you stand for?",
+      "Will it still feel modern in 20 years, like Lufthansa's 1918 crane?"
+    ],
+    "conclusionHtml": "<h2 id=\"conclusion\">Building a travel or aviation brand?</h2><p>I design brand identities for startups and travel brands, from the logo and symbol to the colours, typography and brand guidelines. See how I branded <a href=\"/work/airport-executive\">Airport Executive</a>, a premium airport transfer service.</p><p>See my <a href=\"/work\"><strong>past work</strong></a> and <a href=\"/start\"><strong>schedule a call</strong></a> to discuss your project.</p>"
+  },
+  "faq": [
+    {
+      "question": "What makes a good airline logo?",
+      "answer": "A good airline logo is built around one simple symbol that still reads on a tail fin, a boarding pass and an app icon. It usually uses one strong colour and type that feels safe or fast."
+    },
+    {
+      "question": "Why are so many airline logos blue?",
+      "answer": "Blue suggests the sky, calm and safety, which is what nervous passengers want to feel. That is also why airlines that pick another colour, like easyJet orange or Emirates red, stand out."
+    },
+    {
+      "question": "Why do airlines use birds and animals in their logos?",
+      "answer": "A bird or animal gives an airline a symbol people can name in one word. Lufthansa's crane, Japan Airlines' crane, Turkish Airlines' goose and the Qantas kangaroo are easy to remember and fit a tail fin."
+    },
+    {
+      "question": "Which airline logo is the oldest?",
+      "answer": "Lufthansa's crane was drawn by Otto Firle in 1918, and KLM has flown under its original name since 1919. Both logos have been redrawn many times but keep their original idea."
+    },
+    {
+      "question": "How much does an airline or travel logo cost?",
+      "answer": "A large airline rebrand can cost millions with a big agency. For a travel startup, I design a complete brand identity in one week for a flat $3,000, including the logo, colours, typography and guidelines."
+    }
+  ],
+  "tags": [
+    "airline logos",
+    "airline brands",
+    "aviation logos",
+    "travel logos",
+    "logo design"
+  ]
+}

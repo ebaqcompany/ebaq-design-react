@@ -1,0 +1,26 @@
+nationwide|Nationwide|Nationwide_Mutual_Insurance_Company
+usaa|USAA|USAA
+barclays|Barclays|Barclays
+allianz|Allianz|Allianz
+emporio-armani|Emporio Armani|Emporio_Armani
+american-eagle|American Eagle|American_Eagle_Outfitters
+anheuser-busch|Anheuser-Busch|Anheuser-Busch
+eagle-creek|Eagle Creek|Eagle_Creek_(company)
+american-airlines|American Airlines|American_Airlines
+gulf-air|Gulf Air|Gulf_Air
+aeromexico|Aeroméxico|Aeroméxico
+air-albania|Air Albania|Air_Albania
+garuda-indonesia|Garuda Indonesia|Garuda_Indonesia
+moto-guzzi|Moto Guzzi|Moto_Guzzi
+usps|USPS|United_States_Postal_Service
+royal-air-force|Royal Air Force|Royal_Air_Force
+german-government|German federal government|Federal_Government_of_Germany
+philadelphia-eagles|Philadelphia Eagles|Philadelphia_Eagles
+crystal-palace|Crystal Palace|Crystal_Palace_F.C.
+benfica|Benfica|S.L._Benfica
+lazio|Lazio|SS_Lazio
+eintracht-frankfurt|Eintracht Frankfurt|Eintracht_Frankfurt
+aek-athens|AEK Athens|AEK_Athens_F.C.
+al-ahly|Al Ahly|Al_Ahly_SC
+ogc-nice|OGC Nice|OGC_Nice
+boston-college|Boston College Eagles|Boston_College_Eagles

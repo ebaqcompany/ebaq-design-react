@@ -1,5 +1,35 @@
 [
   {
+    "slug": "eagle-logos",
+    "url": "/blog/eagle-logos",
+    "title": "26 Eagle Logos Explained",
+    "description": "26 eagle logos explained by a brand designer who worked on the Nationwide rebrand: USAA, Barclays, Emporio Armani, American Airlines, Moto Guzzi, Lazio and more.",
+    "category": "Logo Design",
+    "categorySlug": "logo-design",
+    "readTime": "12 min read",
+    "date": "Nov 29, 2026",
+    "image": {
+      "src": "/images/blog/eagle-logos/eagle-logos-cover.webp",
+      "alt": "Football scarves with eagle crests hanging in a vintage sports shop: Crystal Palace, Benfica, Lazio, Eintracht Frankfurt, AEK Athens, Al Ahly and OGC Nice",
+      "thumbnail": "/images/blog/eagle-logos/eagle-logos-cover-768w.webp"
+    }
+  },
+  {
+    "slug": "airline-logos",
+    "url": "/blog/airline-logos",
+    "title": "36 Airline Logos Explained",
+    "description": "36 airline logos explained by a brand designer: Delta, Lufthansa, Emirates, Qantas, easyJet and more, with notes on the symbols, colours and type behind each one.",
+    "category": "Logo Design",
+    "categorySlug": "logo-design",
+    "readTime": "14 min read",
+    "date": "Nov 29, 2026",
+    "image": {
+      "src": "/images/blog/airline-logos/airline-check-in-counters.webp",
+      "alt": "Airport check-in hall with a row of airline signs: Delta, United, American Airlines, Southwest, Lufthansa, British Airways, SWISS, Iberia, Emirates, Qatar Airways and more",
+      "thumbnail": "/images/blog/airline-logos/airline-check-in-counters-768w.webp"
+    }
+  },
+  {
     "slug": "brand-identity-cost",
     "url": "/blog/brand-identity-cost",
     "title": "How Much a Complete Brand Identity Costs",
