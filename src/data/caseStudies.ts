@@ -213,6 +213,15 @@ const allCaseStudies: CaseStudy[] = [
         ],
       },
     ],
+    overview: {
+      heading: "An editorial personal brand built for the stage",
+      description:
+        "I designed a complete personal brand system for TEDx speaking director Nathalie Sadler—from a 180-degree rotational NS monogram and custom ligature wordmark to motion, stationery, and website design.",
+      stats: [
+        { value: "11", label: "Brand, motion & web deliverables" },
+        { value: "4", label: "Core disciplines (brand, logo, motion, web)" },
+      ],
+    },
     nextProject: {
       title: "Savory",
       subheading: "An editorial identity for a Brooklyn real estate team",
@@ -330,6 +339,15 @@ const allCaseStudies: CaseStudy[] = [
         ],
       },
     ],
+    overview: {
+      heading: "A fresh identity for a Brooklyn Compass team",
+      description:
+        "After six months of stalled explorations, The Savory Team partnered directly with me on a full rebrand: a custom split-O wordmark, brass wax seal, logo animation, live online guidelines, and print and digital launch collateral.",
+      stats: [
+        { value: "14", label: "Identity, print & digital deliverables" },
+        { value: "Live", label: "Interactive brand guidelines on guidelines.online" },
+      ],
+    },
     nextProject: {
       title: "Orbio",
       subheading: "A Greco-Roman brand evolution for tokenized AI inference",
@@ -435,6 +453,15 @@ const allCaseStudies: CaseStudy[] = [
         ],
       },
     ],
+    overview: {
+      heading: "One identity system across three studio divisions",
+      description:
+        "I led brand strategy, positioning, negative-space wordmark design, logo animation, website design, and live brand guidelines to unify Spark Studios across its three AI-native marketing divisions.",
+      stats: [
+        { value: "3 divisions", label: "Unified under one brand architecture" },
+        { value: "8", label: "Strategy, identity, motion & web deliverables" },
+      ],
+    },
     nextProject: {
       title: "Orbio",
       subheading: "A Greco-Roman brand evolution for tokenized AI inference",
@@ -1064,6 +1091,15 @@ const allCaseStudies: CaseStudy[] = [
         ],
       },
     ],
+    overview: {
+      heading: "Clinical precision for a health-tech launch",
+      description:
+        "I developed Aero’s brand strategy, custom lowercase wordmark, logo animation, lab-grade color system, website, wearable app design, signage, and billboard launch system.",
+      stats: [
+        { value: "11", label: "Identity, digital, app & campaign deliverables" },
+        { value: "Live", label: "Brand guidelines on guidelines.online" },
+      ],
+    },
     nextProject: {
       title: "Brevidee",
       subheading: "A playful identity for a video-editing platform built for schools",
@@ -1319,6 +1355,15 @@ const allCaseStudies: CaseStudy[] = [
         ],
       },
     ],
+    overview: {
+      heading: "A bold travel identity built around discovery",
+      description:
+        "I designed Ventur’s V monogram, logo animation, mobile app interface, marketing website, billboard campaign, and motion social templates under one cohesive visual system.",
+      stats: [
+        { value: "7", label: "Brand, motion, app & web deliverables" },
+        { value: "Live", label: "Brand guidelines on guidelines.online" },
+      ],
+    },
     nextProject: {
       title: "Airport Executive",
       subheading: "A sophisticated identity for a London chauffeur service built around discreet travel",
