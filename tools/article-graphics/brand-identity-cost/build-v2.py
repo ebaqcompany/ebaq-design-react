@@ -21,16 +21,18 @@ pub = [p for p in pk.P]
 timed = [p for p in pub if p[6] is not None and p[0] != 'contrast-sprint']  # the trial sprint is in the table, not the chart
 providers = sorted({p[1] for p in pub})
 N, NT, NP = len(pub), len(timed), len(providers)
+SITES = 150  # 87 from the research sheet + 26 famous agencies + 40 found by search, plus the agencies from my other guides
 CHK = 'November 2026'
 b = []
 # ---------- intro ----------
+b.append(Pp(f'<strong>I checked the pricing pages of over {SITES} designers, studios and agencies to see how much they charge for brand identity design.</strong> Here is what I found.'))
 b.append(Pp('A complete brand identity costs <strong>about $2,500 to $10,000 with a senior freelancer</strong>, <strong>$10,000 to $50,000 with an independent studio</strong> and <strong>$60,000 to $200,000 or more with an agency</strong>. The famous agencies, such as Pentagram, Landor and Chermayeff &amp; Geismar &amp; Haviv, do not publish prices, but their projects <strong>likely start around $100,000 and often pass $250,000</strong>.'))
 b.append(figsrc('designer-presenting-brand-identity'))
 b.append(Pp(f'Time varies just as much: a small-business studio can deliver in <strong>five days</strong>, a senior freelancer usually takes <strong>4 to 6 weeks</strong>, a startup studio <strong>2 weeks to 3 months</strong> and an agency <strong>3 to 9 months</strong>.'))
-b.append(Pp(f'These numbers come from <strong>{N} published packages from {NP} freelancers, studios and agencies</strong>. I went through more than 80 design businesses I follow, one website at a time, and kept every one that puts a price for brand identity work on its own site. I checked each price in {CHK}, and you can see screenshots of most of them below.'))
+b.append(Pp(f'These numbers come from <strong>{N} published packages from {NP} freelancers, studios and agencies</strong>. I went through more than {SITES} design businesses, one website at a time: the ones I follow, the agencies from my other guides and every studio I could find that talks about its prices. I kept every one that puts a price for brand identity work on its own site. I checked each price in {CHK}, and you can see screenshots of most of them below.'))
 b.append(Pp('Disclosure: one of them is my own one-week Brand Sprint, and I list it in the same tables and chart as everyone else.'))
-b.append(fig(f'{I}/brand-identity-price-vs-time-matrix.webp', f'Matrix of brand identity price against delivery time for {NT} published packages: Aviso Studios, Ellie Brown Branding, Lovendear Design, Studio Madz, Ebaq Design, A+M Studio, Studio Seaside and Lander Studio are fast and affordable; Primary, Proof of Work Studio and The Branx are fast and expensive; Gabriela Yanez, Dalibor Pajic, Humberto Carrero and Sophie O\'Connor are affordable at 4 to 6 weeks; Ramotion, Focus Lab, Motto, Bolder and Glyn are slow and expensive', 2400, 2000,
-             f'{NT} published packages with both a price and a timeline, checked {CHK}. Weeks along the axis; price on a log scale, crossing at $12,000.'))
+b.append(fig(f'{I}/brand-identity-price-vs-time-matrix.webp', f'Grid of brand identity price against delivery time, one dot per company, plus 8 estimates. Fast and affordable, under 10 weeks and $10,000: Inkgility, Theepa Studio, Aviso Studios, Ellie Brown Branding, Lovendear Design, Studio Madz, Ebaq Design, A+M Studio, Studio Seaside, Lander Studio, Studiolit and The Brand Tailor; Primary, Proof of Work Studio and The Branx are fast and expensive; Gabriela Yanez, Dalibor Pajic, Humberto Carrero and Sophie O\'Connor are affordable at 4 to 6 weeks; Ramotion, Focus Lab, Motto and 8GNC are slow and expensive; Pentagram, Landor, COLLINS, Red Antler, Koto, Ragged Edge, Wolff Olins and Chermayeff & Geismar & Haviv are estimated at $100,000 or more', 2800, 2800,
+             f'One dot per company, using its complete brand identity package with a published price and timeline, checked {CHK}, plus 8 estimates (outlined dots) for agencies that do not publish prices. Every package is in the table below. Every grid cell is one week across; up the side, each cell is $1,000 below $10,000 and $10,000 above it.'))
 # ---------- what counts ----------
 b.append(H2('what-counts-as-a-complete-brand-identity', 'What counts as a complete brand identity?'))
 b.append(Pp('A complete brand identity is more than a logo: it is the <strong>system</strong> that makes every touchpoint look like the same company.'))
@@ -45,10 +47,10 @@ for s in ['I keep a research list of design businesses whose work, offers or web
           'For this guide I opened every one of them, read the home page, the pricing page and the service pages, and noted any published price for brand identity work and any delivery time.',
           'I left out courses, templates, AI tools and anyone who only says "contact us". I added the agencies from my other guides, such as the <a href="/blog/branding-agencies-one-week">one-week branding studios</a> and the <a href="/blog/startup-branding-agencies">startup branding agencies</a>.',
           'Prices in pounds and euros are converted to US dollars at about $1.35 to the pound and $1.16 to the euro, so treat them as approximate. When a provider gives a range, the chart shows the middle of it.',
-          'For the famous agencies that never publish prices, I give an <strong>estimate</strong> and say what it is based on. Estimates are labelled "likely" and are not shown on the chart.']: b.append(Pp(s))
+          'For the famous agencies that never publish prices, I give an <strong>estimate</strong> and say what it is based on. Estimates are labelled "likely" in the text and drawn as outlined dots on the chart.']: b.append(Pp(s))
 # ---------- by type ----------
 b.append(H2('brand-identity-cost-by-type', 'Brand identity cost by type of provider'))
-TYPES = [("Small-business one-week studio", "$1,700–$5,000", "5 days to 1 week", "Aviso Studios, Ellie Brown, Lovendear, Studio Madz, A+M Studio, Studio Seaside"),
+TYPES = [("Budget studio", "$400–$3,000", "5 days to 2 weeks", ""), ("Small-business one-week studio", "$1,700–$5,000", "5 days to 1 week", "Aviso Studios, Ellie Brown, Lovendear, Studio Madz, A+M Studio, Studio Seaside"),
          ("Senior freelancer", "$2,500–$17,000", "4 to 7 weeks", "Gabriela Yanez, Dalibor Pajic, Humberto Carrero, Sophie O'Connor, Jeroen van Eerden, Jessica Jones"),
          ("Solo senior designer sprint", "$3,000", "1 week", "Ebaq Design (me)"),
          ("Startup sprint studio", "$10,000–$28,000", "10 days to 3 weeks", "Upspire Labs, Foundation, Outerbloc, The Branx, Proof of Work, idgram"),
@@ -97,6 +99,13 @@ b.append(shot('proof-of-work', 'Proof of Work Studio\'s brand sprint page with a
 b.append(Pp('At the top, Primary sells a two-week brand sprint for a flat <strong>$60,000</strong>, and its pricing page compares that with typical agency projects at $80,000 to $300,000 or more.'))
 b.append(figsrc('primary-pricing'))
 b.append(Pp('The same two weeks can cost $3,000 or $60,000 depending on the team size and overhead behind the work. For more fast options, see my list of <a href="/blog/branding-agencies-one-week">branding agencies that deliver in one week</a>.'))
+# ---------- budget and small studios ----------
+b.append(H2('budget-studio-cost', 'How much does a budget or small-business branding studio charge?'))
+b.append(Pp('At the low end, a few studios sell a fixed-price brand identity for <strong>under $1,000</strong>: Lux Branding in the UK lists brand identity at £299, HELYI Creative from £300 and Inkgility from $799 in 10 days.'))
+b.append(Pp('Theepa Studio sells branding for $1,000 in 7 to 10 days and a two-week Launch Sprint with a deck and website for $3,500. Inkgility\'s Pro package is $1,499 in 7 days and its Premium package $2,999 in 5 days.'))
+b.append(Pp('Small studios for small businesses sit between <strong>$1,500 and $8,000</strong>: Studio B Print and Design at $1,500 in 2 to 4 weeks, Fancy Girl Design Studio from $2,000, Studiolit at $2,500 in 3 to 4 weeks and $5,500 in 4 to 6 weeks, Studio Eight Creative from $3,000, AMPD Designs at $5,500 in 5 weeks and Olio Creative from £950.'))
+b.append(Pp('The Brand Tailor in the UK publishes three tiers: a logo for £1,450 in 1 to 2 weeks, a branding package for £3,800 in 2 to 3 weeks and a complete brand for £5,800 in 3 to 4 weeks.'))
+b.append(Pp('At these prices, expect a logo, colours, fonts and a short guide. Strategy, research and a full guidelines book usually start at the next tier.'))
 # ---------- studios ----------
 b.append(H2('studio-cost', 'How much does a branding studio charge?'))
 b.append(Pp('Independent studios usually charge <strong>$10,000 to $50,000</strong> for a complete identity, and most deliver in <strong>3 weeks to 3 months</strong>.'))
@@ -112,7 +121,9 @@ b.append(Pp('Uppermost Design says most clients invest <strong>$15,000 to $30,00
 b.append(shot('uppermost', 'Uppermost\'s Growth engagement: a 4 to 6 week brand engagement where most clients invest $15,000 to $30,000'))
 b.append(Pp('Brand Sprints lists its sprint at <strong>$25,000 to $50,000</strong> in four to eight weeks, and Off Menu sells a $25,000 fixed-scope sprint of four to six weeks for a brand, a site or a product.'))
 b.append(shot('brand-sprints', 'Brand Sprints\' service list: brand sprints in 4 to 8 weeks for $25,000 to $50,000'))
-b.append(Pp('Other studios publish starting prices without a timeline: Gr8r Studio from $8,000 and Demibold from $8,000.'))
+b.append(Pp('Startup studios with fixed prices include Variant-01 at <strong>$12,000 in about six weeks</strong>, 8GNC at $12,500 for a full brand system in three months, Studiolit\'s $10,000 strategy and identity engagement and Zyner\'s $25,000 four-week Launch Sprint with a website, deck and launch video.'))
+b.append(Pp('Binaryglyph posts three tiers: Brand Identity at <strong>$12,500 in 5 to 7 weeks</strong>, Brand System at $18,500 in 6 to 8 weeks and a full Brand Book at $28,000 in 10 to 12 weeks. Metabrand starts brand identity at $15,000, and Splash Creative delivers a focused identity from $15,000 in 4 to 6 weeks.'))
+b.append(Pp('Others publish starting prices without a timeline: Gr8r Studio from $8,000 and Demibold from $8,000.'))
 b.append(Pp('You pay a studio for a small team, a structured process and often a website and support after launch, not only for the visual identity.'))
 # ---------- agencies ----------
 b.append(H2('agency-cost', 'How much does a branding agency charge?'))
@@ -154,9 +165,9 @@ body = body.replace('<p><strong>$8,000 to $25,000:</strong> a fuller system with
 assert '$100,000 to $500,000+:' in body
 post['body'] = body
 title = 'How Much a Complete Brand Identity Costs'
-desc = f'A complete brand identity costs $2,500 to $10,000 with a senior freelancer, $10,000 to $50,000 with a studio and $60,000 to $200,000+ with an agency. {N} real prices, plus estimates for Pentagram and Landor.'
+desc = f'A complete brand identity costs $2,500 to $10,000 with a senior freelancer, $10,000 to $50,000 with a studio and $60,000 to $200,000+ with an agency. I checked the prices of {SITES}+ designers and agencies.'
 post.update({'title': title, 'date': 'Nov 30, 2026', 'readTime': '16 min read', 'description': desc})
-post['seo'] = {**post['seo'], 'title': f'Brand Identity Cost: {N} Real Prices From Freelancers to Agencies [2026]', 'description': desc}
+post['seo'] = {**post['seo'], 'title': f'Brand Identity Design Cost: I Checked {SITES}+ Designers and Agencies [2026]', 'description': desc}
 post['faq'] = [
  {"question": "How much does a complete brand identity cost?", "answer": f"In the {N} published packages I checked, a complete brand identity costs about $2,500 to $10,000 with a senior freelancer, $10,000 to $50,000 with an independent studio and $60,000 to $200,000 or more with an agency. Most startups spend $2,500 to $25,000."},
  {"question": "How long does a brand identity take?", "answer": "Small-business studios deliver in five days to a week, senior freelancers usually take 4 to 6 weeks, startup studios 2 weeks to 3 months and agencies 3 to 9 months."},
