@@ -1,6 +1,6 @@
 # Builds public/content/blog/solar-logos.json (27 solar logos, slide format) and writes its index entry to
 # tools/article-graphics/solar-logos-2026/index_entry.json (merged into index.json separately). Run from the repo root.
-import json, sys, importlib.util
+import json, os, sys, importlib.util
 T='tools/article-graphics/solar-logos-2026'
 spec=importlib.util.spec_from_file_location('data',f'{T}/data.py'); data=importlib.util.module_from_spec(spec); spec.loader.exec_module(data)
 P='public/content/blog/solar-logos.json'
@@ -45,6 +45,14 @@ post={"slug":"solar-logos","url":"/blog/solar-logos","category":"Logo Design","c
   {"question":"How much does a solar company logo cost?","answer":"Prices range from a few hundred dollars for a template to tens of thousands with a big agency. I design a complete brand identity in one week for a flat $3,000, including the logo, colours, typography and guidelines."}],
  "tags":["solar logos","solar company logos","solar energy logos","renewable energy logos","logo design"],
 }
+
+# Collage cover (saved from tools/cover-generator): keep it as the cover and credit its photo.
+if os.path.exists(f'public/images/blog/solar-logos/cover-collage.webp'):
+    _d='tools/article-graphics/solar-logos-2026'
+    post['image']={**post['image'],"src":f"/images/blog/solar-logos/cover-collage.webp","thumbnail":f"/images/blog/solar-logos/cover-collage-768w.webp","alt":open(_d+'/cover_collage_alt.txt').read().strip()}
+    post['seo']['image']=f"/images/blog/solar-logos/cover-collage-og.webp"
+    _c=open(_d+'/cover_credit.html').read().strip()
+    if _c not in post['logoRosterConfig']['conclusionHtml']: post['logoRosterConfig']['conclusionHtml']+=_c
 json.dump(post,open(P,'w'),ensure_ascii=False,indent=2)
 entry={k:post[k] for k in ('slug','url','title','description','category','categorySlug','readTime','date','image')}
 json.dump(entry,open(f'{T}/index_entry.json','w'),ensure_ascii=False,indent=2)

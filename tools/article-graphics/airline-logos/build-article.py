@@ -48,6 +48,14 @@ if os.path.exists('public/images/blog/airline-logos/cover-collage.webp'):
     C=I; post['image']={**post['image'],"src":f"{C}/cover-collage.webp","thumbnail":f"{C}/cover-collage-768w.webp","alt":open('tools/article-graphics/airline-logos/cover_alt.txt').read().strip()}; post['seo']['image']=f"{C}/cover-collage-og.webp"
     credit=open('tools/article-graphics/airline-logos/cover_credit.html').read().strip() if os.path.exists('tools/article-graphics/airline-logos/cover_credit.html') else ''
     if credit: post['logoRosterConfig']['conclusionHtml']+=credit
+
+# Collage cover (saved from tools/cover-generator): keep it as the cover and credit its photo.
+if os.path.exists(f'public/images/blog/airline-logos/cover-collage.webp'):
+    _d='tools/article-graphics/airline-logos'
+    post['image']={**post['image'],"src":f"/images/blog/airline-logos/cover-collage.webp","thumbnail":f"/images/blog/airline-logos/cover-collage-768w.webp","alt":open(_d+'/cover_collage_alt.txt').read().strip()}
+    post['seo']['image']=f"/images/blog/airline-logos/cover-collage-og.webp"
+    _c=open(_d+'/cover_credit.html').read().strip()
+    if _c not in post['logoRosterConfig']['conclusionHtml']: post['logoRosterConfig']['conclusionHtml']+=_c
 json.dump(post,open(P,'w'),ensure_ascii=False,indent=2)
 idx=json.load(open('public/content/blog/index.json'))
 entry={k:post[k] for k in ('slug','url','title','description','category','categorySlug','readTime','date','image')}

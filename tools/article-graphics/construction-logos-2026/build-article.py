@@ -46,6 +46,14 @@ post={"slug":"construction-logos","url":"/blog/construction-logos","category":"L
   {"question":"How much does a construction logo cost?","answer":"Prices range from a few hundred dollars for a template to tens of thousands with a large agency. I design a complete brand identity in one week for a flat $3,000, including the logo, colours, typography and guidelines."}],
  "tags":["construction logos","construction company logos","contractor logos","building company logos","logo design"],
 }
+
+# Collage cover (saved from tools/cover-generator): keep it as the cover and credit its photo.
+if os.path.exists(f'public/images/blog/construction-logos/cover-collage.webp'):
+    _d='tools/article-graphics/construction-logos-2026'
+    post['image']={**post['image'],"src":f"/images/blog/construction-logos/cover-collage.webp","thumbnail":f"/images/blog/construction-logos/cover-collage-768w.webp","alt":open(_d+'/cover_collage_alt.txt').read().strip()}
+    post['seo']['image']=f"/images/blog/construction-logos/cover-collage-og.webp"
+    _c=open(_d+'/cover_credit.html').read().strip()
+    if _c not in post['logoRosterConfig']['conclusionHtml']: post['logoRosterConfig']['conclusionHtml']+=_c
 json.dump(post,open(P,'w'),ensure_ascii=False,indent=2)
 entry={k:post[k] for k in ('slug','url','title','description','category','categorySlug','readTime','date','image')}
 json.dump(entry,open(f'{T}/index_entry.json','w'),ensure_ascii=False,indent=2)

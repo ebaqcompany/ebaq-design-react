@@ -49,6 +49,14 @@ post={"slug":"nonprofit-logos","url":"/blog/nonprofit-logos","category":"Logo De
 }
 if os.path.exists('public/images/blog/nonprofit-logos/cover-collage.webp'):
     post['image']={**post['image'],"src":f"{I}/cover-collage.webp","thumbnail":f"{I}/cover-collage-768w.webp","alt":open(f'{T}/cover_collage_alt.txt').read().strip()}; post['seo']['image']=f"{I}/cover-collage-og.webp"
+
+# Collage cover (saved from tools/cover-generator): keep it as the cover and credit its photo.
+if os.path.exists(f'public/images/blog/nonprofit-logos/cover-collage.webp'):
+    _d='tools/article-graphics/nonprofit-logos-2026'
+    post['image']={**post['image'],"src":f"/images/blog/nonprofit-logos/cover-collage.webp","thumbnail":f"/images/blog/nonprofit-logos/cover-collage-768w.webp","alt":open(_d+'/cover_collage_alt.txt').read().strip()}
+    post['seo']['image']=f"/images/blog/nonprofit-logos/cover-collage-og.webp"
+    _c=open(_d+'/cover_credit.html').read().strip()
+    if _c not in post['logoRosterConfig']['conclusionHtml']: post['logoRosterConfig']['conclusionHtml']+=_c
 json.dump(post,open(P,'w'),ensure_ascii=False,indent=2)
 entry={k:post[k] for k in ('slug','url','title','description','category','categorySlug','readTime','date','image')}
 json.dump(entry,open(f'{T}/index_entry.json','w'),ensure_ascii=False,indent=2)

@@ -1,0 +1,29 @@
+{
+  "layout": "collage",
+  "title": "Construction Logos",
+  "category": "",
+  "seed": "construction-logos-c3",
+  "style": "overlap",
+  "ground": "auto",
+  "hero": "auto",
+  "titleStyle": "strips",
+  "titlePos": "center",
+  "imageMode": "auto",
+  "logoStyle": "bare",
+  "noteTone": "lavender",
+  "tweaks": {
+    "photo-0": {
+      "scale": 1.9
+    }
+  },
+  "extras": [],
+  "kicker": false,
+  "decor": false,
+  "mat": false,
+  "plain": false,
+  "footer": false,
+  "grain": true,
+  "images": [
+    "/tools/cover-generator/assets/construction-logos/caterpillar-330-excavator.jpg"
+  ]
+}

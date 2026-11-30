@@ -1,0 +1,29 @@
+{
+  "layout": "collage",
+  "title": "Nonprofit Logos",
+  "category": "",
+  "seed": "nonprofit-logos-c3",
+  "style": "overlap",
+  "ground": "auto",
+  "hero": "auto",
+  "titleStyle": "strips",
+  "titlePos": "center",
+  "imageMode": "auto",
+  "logoStyle": "bare",
+  "noteTone": "lavender",
+  "tweaks": {
+    "photo-0": {
+      "scale": 1.9
+    }
+  },
+  "extras": [],
+  "kicker": false,
+  "decor": false,
+  "mat": false,
+  "plain": false,
+  "footer": false,
+  "grain": true,
+  "images": [
+    "/tools/cover-generator/assets/nonprofit-logos/american-red-cross-erv.jpg"
+  ]
+}
