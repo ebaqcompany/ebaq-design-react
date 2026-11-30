@@ -1,0 +1,468 @@
+{
+ "P": [
+  {
+   "slug": "gabriela-yanez",
+   "name": "Gabriela Yanez",
+   "pkg": "Brand identity design",
+   "usd": 2560,
+   "label": "$2,560",
+   "w": 6,
+   "tl": "6 weeks"
+  },
+  {
+   "slug": "dalibor-startup",
+   "name": "Dalibor Pajic",
+   "pkg": "Visual Identity for Startups",
+   "usd": 2900,
+   "label": "$2,900",
+   "w": 4,
+   "tl": "4 weeks"
+  },
+  {
+   "slug": "dalibor-system",
+   "name": "Dalibor Pajic",
+   "pkg": "Brand Identity System",
+   "usd": 4150,
+   "label": "$4,150",
+   "w": 6,
+   "tl": "6 weeks"
+  },
+  {
+   "slug": "humberto",
+   "name": "Humberto Carrero",
+   "pkg": "Brand design",
+   "usd": 5000,
+   "label": "$5,000",
+   "w": 4,
+   "tl": "4 weeks"
+  },
+  {
+   "slug": "humberto-pack",
+   "name": "Humberto Carrero",
+   "pkg": "Brand + Packaging",
+   "usd": 8000,
+   "label": "$8,000",
+   "w": 6,
+   "tl": "6 weeks"
+  },
+  {
+   "slug": "sophie-visual",
+   "name": "Sophie O'Connor",
+   "pkg": "Visual Identity Package",
+   "usd": 8000,
+   "label": "$8,000",
+   "w": 4,
+   "tl": "4 weeks"
+  },
+  {
+   "slug": "sophie-full",
+   "name": "Sophie O'Connor",
+   "pkg": "Brand Identity Package",
+   "usd": 10000,
+   "label": "$10,000",
+   "w": 6,
+   "tl": "6 weeks"
+  },
+  {
+   "slug": "jeroen-visual",
+   "name": "Jeroen van Eerden",
+   "pkg": "Premium Logo Package",
+   "usd": 5800,
+   "label": "from \u20ac5,000 (about $5,800)",
+   "w": 5,
+   "tl": "4 to 6 weeks"
+  },
+  {
+   "slug": "jeroen-system",
+   "name": "Jeroen van Eerden",
+   "pkg": "Elite Identity System",
+   "usd": 11600,
+   "label": "from \u20ac10,000 (about $11,600)",
+   "w": 6,
+   "tl": "5 to 7 weeks"
+  },
+  {
+   "slug": "jessica-jones",
+   "name": "Jessica Jones",
+   "pkg": "Brand identity",
+   "usd": 17000,
+   "label": "from $17,000",
+   "w": null,
+   "tl": "Not listed"
+  },
+  {
+   "slug": "aviso",
+   "name": "Aviso Studios",
+   "pkg": "Brand in one week",
+   "usd": 1700,
+   "label": "$1,700",
+   "w": 1,
+   "tl": "5 days"
+  },
+  {
+   "slug": "ellie-brown",
+   "name": "Ellie Brown Branding",
+   "pkg": "One-week brand",
+   "usd": 1950,
+   "label": "$1,950",
+   "w": 1,
+   "tl": "1 week"
+  },
+  {
+   "slug": "lander",
+   "name": "Lander Studio",
+   "pkg": "Logo & Branding",
+   "usd": 2000,
+   "label": "from $2,000",
+   "w": 2,
+   "tl": "2 weeks"
+  },
+  {
+   "slug": "lovendear",
+   "name": "Lovendear Design",
+   "pkg": "Brand in 5 days",
+   "usd": 2900,
+   "label": "$2,900",
+   "w": 1,
+   "tl": "5 days"
+  },
+  {
+   "slug": "studio-madz",
+   "name": "Studio Madz",
+   "pkg": "Design Sprint",
+   "usd": 2950,
+   "label": "$2,950",
+   "w": 1,
+   "tl": "5 days"
+  },
+  {
+   "slug": "brand-purist",
+   "name": "Brand Purist",
+   "pkg": "Visual identity sprint",
+   "usd": 2950,
+   "label": "$2,950 (\u00a32,250)",
+   "w": 2,
+   "tl": "10 days"
+  },
+  {
+   "slug": "ebaq",
+   "name": "Ebaq Design (me)",
+   "pkg": "Brand Sprint",
+   "usd": 3000,
+   "label": "$3,000",
+   "w": 1,
+   "tl": "1 week"
+  },
+  {
+   "slug": "demibold",
+   "name": "Demibold",
+   "pkg": "Branding",
+   "usd": 8000,
+   "label": "from $8,000",
+   "w": null,
+   "tl": "Not listed"
+  },
+  {
+   "slug": "aplusm",
+   "name": "A+M Studio",
+   "pkg": "Branding in a week",
+   "usd": 4750,
+   "label": "\u00a33,500 (about $4,750)",
+   "w": 1,
+   "tl": "1 week"
+  },
+  {
+   "slug": "spellbrand",
+   "name": "SpellBrand",
+   "pkg": "Startup Brand Package, Full Brand",
+   "usd": 4900,
+   "label": "$4,900",
+   "w": 4,
+   "tl": "4 weeks"
+  },
+  {
+   "slug": "studio-seaside",
+   "name": "Studio Seaside",
+   "pkg": "Launch by Friday",
+   "usd": 5000,
+   "label": "$5,000",
+   "w": 1,
+   "tl": "5 days"
+  },
+  {
+   "slug": "gr8r",
+   "name": "Gr8r Studio",
+   "pkg": "Brand Identity",
+   "usd": 8000,
+   "label": "from $8,000",
+   "w": null,
+   "tl": "Not listed"
+  },
+  {
+   "slug": "upspire",
+   "name": "Upspire Labs",
+   "pkg": "10-day brand sprint",
+   "usd": 10000,
+   "label": "$10,000",
+   "w": 2,
+   "tl": "10 working days"
+  },
+  {
+   "slug": "glyn-launchpad",
+   "name": "Glyn",
+   "pkg": "Launchpad",
+   "usd": 10000,
+   "label": "$10,000",
+   "w": 5,
+   "tl": "5 weeks"
+  },
+  {
+   "slug": "uppermost",
+   "name": "Uppermost Design",
+   "pkg": "Brand design",
+   "usd": 22500,
+   "label": "$15,000\u2013$30,000",
+   "w": 5,
+   "tl": "4 to 6 weeks"
+  },
+  {
+   "slug": "darkroom",
+   "name": "Darkroom",
+   "pkg": "Brand identity",
+   "usd": 12500,
+   "label": "from $12,500",
+   "w": null,
+   "tl": "Not listed"
+  },
+  {
+   "slug": "brand-purist-full",
+   "name": "Brand Purist",
+   "pkg": "Rebrand Sprint",
+   "usd": 13100,
+   "label": "from \u00a39,700 (about $13,100)",
+   "w": 6,
+   "tl": "6 weeks"
+  },
+  {
+   "slug": "foundation",
+   "name": "Foundation",
+   "pkg": "Brand sprint",
+   "usd": 13500,
+   "label": "\u00a310,000 (about $13,500)",
+   "w": 2,
+   "tl": "10 days"
+  },
+  {
+   "slug": "outerbloc",
+   "name": "Outerbloc",
+   "pkg": "Brand Identity",
+   "usd": 15000,
+   "label": "$15,000",
+   "w": 3,
+   "tl": "3 weeks"
+  },
+  {
+   "slug": "bolder",
+   "name": "Bolder",
+   "pkg": "Pre-seed and seed brand",
+   "usd": 15000,
+   "label": "from $15,000",
+   "w": 5,
+   "tl": "2 to 8 weeks"
+  },
+  {
+   "slug": "branded-core",
+   "name": "The Branded Agency",
+   "pkg": "Brand in a Box Core",
+   "usd": 15500,
+   "label": "$15,500",
+   "w": null,
+   "tl": "Not listed"
+  },
+  {
+   "slug": "contrast",
+   "name": "Contrast Studio",
+   "pkg": "Brand Identity",
+   "usd": 17500,
+   "label": "$10,000\u2013$25,000",
+   "w": 8,
+   "tl": "1 to 3 months"
+  },
+  {
+   "slug": "branx",
+   "name": "The Branx",
+   "pkg": "Brand identity",
+   "usd": 22700,
+   "label": "from $22,700",
+   "w": 3,
+   "tl": "3 weeks"
+  },
+  {
+   "slug": "proof-of-work",
+   "name": "Proof of Work Studio",
+   "pkg": "Brand Sprint",
+   "usd": 25000,
+   "label": "$25,000",
+   "w": 2,
+   "tl": "10 days"
+  },
+  {
+   "slug": "off-menu",
+   "name": "Off Menu",
+   "pkg": "Sprint",
+   "usd": 25000,
+   "label": "$25,000",
+   "w": 5,
+   "tl": "4 to 6 weeks"
+  },
+  {
+   "slug": "glyn-anchor",
+   "name": "Glyn",
+   "pkg": "Anchor",
+   "usd": 25000,
+   "label": "$25,000",
+   "w": 14,
+   "tl": "3 to 4 months"
+  },
+  {
+   "slug": "idgram",
+   "name": "idgram",
+   "pkg": "Brand sprint",
+   "usd": 28400,
+   "label": "\u20ac24,500 (about $28,400)",
+   "w": 2.5,
+   "tl": "2 to 3 weeks"
+  },
+  {
+   "slug": "brand-sprints",
+   "name": "Brand Sprints",
+   "pkg": "Brand Sprint",
+   "usd": 37500,
+   "label": "$25,000\u2013$50,000",
+   "w": 6,
+   "tl": "4 to 8 weeks"
+  },
+  {
+   "slug": "branded-boost",
+   "name": "The Branded Agency",
+   "pkg": "Brand in a Box Boost",
+   "usd": 32000,
+   "label": "$32,000",
+   "w": null,
+   "tl": "Not listed"
+  },
+  {
+   "slug": "bolder-scale",
+   "name": "Bolder",
+   "pkg": "Series A to IPO",
+   "usd": 35000,
+   "label": "$35,000\u2013$200,000",
+   "w": 11,
+   "tl": "6 to 16 weeks"
+  },
+  {
+   "slug": "focus-lab",
+   "name": "Focus Lab",
+   "pkg": "Focused Branding",
+   "usd": 60000,
+   "label": "from $15,000 a month",
+   "w": 16,
+   "tl": "3 to 5 months"
+  },
+  {
+   "slug": "primary",
+   "name": "Primary",
+   "pkg": "Brand Sprint",
+   "usd": 60000,
+   "label": "$60,000",
+   "w": 2,
+   "tl": "2 weeks"
+  },
+  {
+   "slug": "ramotion-new",
+   "name": "Ramotion",
+   "pkg": "Brand Creation",
+   "usd": 60000,
+   "label": "$60,000",
+   "w": 15,
+   "tl": "3.5 months"
+  },
+  {
+   "slug": "ramotion-redesign",
+   "name": "Ramotion",
+   "pkg": "Brand Redesign",
+   "usd": 85000,
+   "label": "$85,000",
+   "w": 15,
+   "tl": "3.5 months"
+  },
+  {
+   "slug": "under",
+   "name": "Under",
+   "pkg": "Brand sprint",
+   "usd": 100000,
+   "label": "$100,000",
+   "w": null,
+   "tl": "Not listed"
+  },
+  {
+   "slug": "motto",
+   "name": "Motto",
+   "pkg": "Startup brand",
+   "usd": 100000,
+   "label": "$100,000+ minimum (Clutch)",
+   "w": 16,
+   "tl": "16+ weeks"
+  }
+ ],
+ "EST": [
+  {
+   "name": "Koto",
+   "label": "likely $100,000+",
+   "usd": 120000,
+   "w": 18
+  },
+  {
+   "name": "Ragged Edge",
+   "label": "likely $100,000+",
+   "usd": 130000,
+   "w": 20
+  },
+  {
+   "name": "Red Antler",
+   "label": "likely $150,000+",
+   "usd": 160000,
+   "w": 22
+  },
+  {
+   "name": "COLLINS",
+   "label": "likely $150,000+",
+   "usd": 180000,
+   "w": 24
+  },
+  {
+   "name": "Chermayeff & Geismar & Haviv",
+   "label": "$100,000+ a month",
+   "usd": 350000,
+   "w": 26
+  },
+  {
+   "name": "Pentagram",
+   "label": "likely $250,000+",
+   "usd": 280000,
+   "w": 28
+  },
+  {
+   "name": "Landor",
+   "label": "likely $500,000+",
+   "usd": 550000,
+   "w": 32
+  },
+  {
+   "name": "Wolff Olins",
+   "label": "\u00a3400,000 reported for London 2012",
+   "usd": 540000,
+   "w": 36
+  }
+ ]
+}

@@ -597,6 +597,12 @@ h1,
   font-size: var(--type-h1);
 }
 
+/* Article tables: black row lines, never grey on the light-blue page. */
+.blog-rich-text table thead,
+.blog-rich-text table tr {
+  border-color: #0e0e0e;
+}
+
 h2,
 .heading-h2,
 .blog-rich-text h1 {
