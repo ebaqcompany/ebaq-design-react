@@ -20,8 +20,9 @@ const config: IndustryLandingConfig = {
   },
   caseStudy: { slug: "savory", title: "Savory: Brooklyn Real Estate Team Branding Case Study" },
   hero: {
-    heading: "Branding & Web\nin New York",
-    description: "Ebaq Design is a Brooklyn studio that delivers a complete brand identity in one week for $3,000, then websites at the same weekly rate. You work directly with a senior designer, as New York clients like The Savory Team, NextDim AI and Orbio have.",
+    heading: "Branding & Web Design\nin Brooklyn, NY",
+    action: { label: "Book a call", url: "#book" },
+    description: "I’m Arek Dvornechuck. I designed the identity and website for The Savory Team, a Brooklyn real estate team at Compass. A one-week Brand Sprint costs $3,000 and includes your logo, colors, typography and guidelines. We scope website work separately.",
     rows: [
       [
         { type: "lottie", src: `${SV}/hero-logo.json`, alt: "Savory wordmark with its split O rolling into place", bgColor: "#B3C3D6" },
@@ -88,7 +89,7 @@ const config: IndustryLandingConfig = {
   faq: {
     heading: "Questions New York\nfounders ask",
     items: [
-      { question: "Are you based in New York?", answer: `Yes. I'm based in ${studio.location} and work with clients across New York City, the US and internationally. Most of the work happens on video calls, and New York clients can meet in person when that's useful.` },
+      { question: "Where is the Brooklyn studio, and how do we meet?", answer: `I work at BKLYN Commons, ${studio.address.street}, ${studio.address.locality}, ${studio.address.region} ${studio.address.postalCode}. Book an introductory call first so we can arrange a studio meeting or work together by video.`, link: { label: "studio map and contact details", href: "/contact#studio-map-heading" } },
       { question: "How much does branding cost in New York?", answer: "$3,000 per week, flat. A brand identity or rebrand is delivered in one week, guaranteed, for $3,000 total. A website usually takes two to three more weeks at the same rate, and a month booked upfront is $10,000. In my experience, larger New York agencies quote $25k–$100k+ for comparable identity work." },
       { question: "Which New York companies have you worked with?", answer: "The Savory Team (real estate, Brooklyn), NextDim AI (healthcare AI), Orbio (AI infrastructure), Brevidee (education technology), Sukoon (travel) and Flush Wash (personal brand).", link: { label: "Client locations", href: "/locations" } },
       { question: "Should I hire a big New York agency or a senior designer?", answer: "A large agency makes sense for multi-market rollouts with many stakeholders and a long timeline. If you need a distinctive identity and website quickly, and want to work directly with the person doing the design, a senior designer is faster and costs a fraction as much.", link: { label: "Top branding agencies in NYC", href: "/blog/branding-agency-nyc" } },

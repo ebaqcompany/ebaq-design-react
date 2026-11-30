@@ -221,6 +221,7 @@ export const SaasWebDesignLanding = () => (
 
     <div className="relative z-10 bg-white">
       <Navbar16 />
+      <main>
       <Header78
         heading={`Websites for\nSaaS & AI Startups`}
         tagline="SaaS Website Design"
@@ -240,6 +241,7 @@ export const SaasWebDesignLanding = () => (
       <SaasTestimonial />
       <ServiceFaq heading="SaaS website questions" questions={faqs.map(({ question, answer }) => ({ title: question, answer }))} />
       <AboutSection heading="I help startups launch websites that sell." />
+      </main>
     </div>
 
     <BookerSection />

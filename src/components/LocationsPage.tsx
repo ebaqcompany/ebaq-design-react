@@ -100,7 +100,7 @@ export const LocationsPage = () => {
         </section>
 
         <Faq4 tagline="FAQs" heading="Working with me from anywhere" questions={faqs.map(({ question, answer }) => ({ title: question, answer }))} />
-        <Cta17 heading="Wherever you are, start with a call" description="Book a 15-minute call. Tell me about your business and I’ll tell you what it takes." />
+        <Cta17 heading="Wherever you are, start with a call" description="Tell me about your business and I’ll walk you through what it takes." />
       </main>
       <Footer15 logo={{ url: "/", src: "/ebaq-mark-one-color.svg", alt: "Ebaq Design" }} />
     </div>

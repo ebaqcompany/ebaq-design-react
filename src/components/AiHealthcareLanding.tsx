@@ -164,6 +164,7 @@ export const AiHealthcareLanding = () => (
 
     <div className="relative z-10 bg-white">
       <Navbar16 />
+      <main>
       <Header78
         heading={`Branding and Web\nfor AI Healthcare`}
         description={`A brand and website that earn trust from practices, clinicians,\nand investors, without looking like every other healthcare AI.`}
@@ -194,6 +195,7 @@ export const AiHealthcareLanding = () => (
       />
       <Faq4 tagline="FAQs" heading={"Questions AI healthcare\nfounders ask"} questions={healthcareFaqs.map(({ question, answer }) => ({ title: question, answer }))} />
       <AboutSection heading="I help AI healthcare companies earn trust." />
+      </main>
     </div>
 
     <BookerSection />

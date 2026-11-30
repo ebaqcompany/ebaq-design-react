@@ -206,7 +206,7 @@ export const BrandArchetypeQuizPage = () => (
       </section>
 
       <Faq4 tagline="FAQs" heading="Brand archetype questions" questions={faqs.map(({ question, answer }) => ({ title: question, answer }))} />
-      <Cta17 heading="Want help using your archetype?" description="Book a 15-minute call. Tell me about your brand and I’ll tell you how I would bring that character to life." />
+      <Cta17 heading="Want help using your archetype?" description="Tell me about your brand and I’ll show you how to bring that character to life." />
     </main>
     <Footer15 logo={{ url: "/", src: "/ebaq-mark-one-color.svg", alt: "Ebaq Design" }} />
   </div>

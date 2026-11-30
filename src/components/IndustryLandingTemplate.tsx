@@ -96,6 +96,7 @@ export const IndustryLandingTemplate = (config: IndustryLandingConfig) => {
             </div>
           </header>
         ) : <Navbar16 />}
+        <main>
         <Header78
           heading={hero.heading}
           description={hero.description}
@@ -185,9 +186,14 @@ export const IndustryLandingTemplate = (config: IndustryLandingConfig) => {
         )}
         {config.brandDesignLayout && <AiStartupBanner lines={config.bannerLines} />}
         {!config.brandDesignLayout && <AboutSection heading={aboutHeading} />}
+        </main>
       </div>
 
-      <BookerSection showDescription={!config.brandDesignLayout} anchorOnMarker={config.brandDesignLayout} />
+      <BookerSection
+        showDescription={!config.brandDesignLayout}
+        anchorOnMarker={config.brandDesignLayout}
+        sticky={!config.brandDesignLayout}
+      />
       {config.brandDesignLayout && <LandingFooter />}
     </div>
   );

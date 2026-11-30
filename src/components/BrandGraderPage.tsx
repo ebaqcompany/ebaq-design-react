@@ -6,7 +6,6 @@ import { Cta17 } from "./Cta17";
 import { Faq4 } from "./Faq4";
 import { Footer15 } from "./Footer15";
 import { Navbar16 } from "./Navbar16";
-import { ToolReading } from "./ToolReading";
 import { TextLink } from "./TextLink";
 import { bookingUrl, siteUrl, type FactFaq } from "../content/siteFacts";
 import { buildBreadcrumbSchema, serializeJsonLd } from "../content/structuredData";
@@ -220,9 +219,8 @@ export const BrandGraderPage = () => (
         </div>
       </section>
 
-      <ToolReading links={[{ label: "How to do a brand audit", href: "/blog/brand-audit" }, { label: "Rebranding examples", href: "/blog/rebranding-examples" }, { label: "Brand refresh", href: "/blog/brand-refresh" }]} />
       <Faq4 tagline="FAQs" heading="Brand grader questions" questions={faqs.map(({ question, answer }) => ({ title: question, answer }))} />
-      <Cta17 heading="Want a second opinion?" description="Book a 15-minute call. Share your logo and website and I’ll tell you what I would change." />
+      <Cta17 heading="Want a second opinion?" description="Share your logo and website and I’ll tell you what I would change." />
     </main>
     <Footer15 logo={{ url: "/", src: "/ebaq-mark-one-color.svg", alt: "Ebaq Design" }} />
   </div>

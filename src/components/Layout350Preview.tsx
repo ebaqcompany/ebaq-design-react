@@ -10,11 +10,13 @@ export const portfolio22Services = [
   ...Layout527Defaults.hoverLinks.slice(0, 7).map((item, index) => ({
     ...item,
     label: portfolio22Labels[index],
+    caseStudyHref: "/work/aero",
   })),
   {
     url: "#",
     heading: "More",
     label: "More",
+    caseStudyHref: "/work/aero",
     image: {
       src: "/case-study/aero-more.webp",
       alt: "More brand design work",
@@ -22,7 +24,7 @@ export const portfolio22Services = [
   },
 ];
 
-export type PreviewItem = { label: string; description?: string; image: { src: string; alt?: string; poster?: string } };
+export type PreviewItem = { caseStudyHref?: string; label: string; description?: string; image: { src: string; alt?: string; poster?: string } };
 
 type Layout350PreviewProps = {
   id?: string;
@@ -34,10 +36,10 @@ type Layout350PreviewProps = {
   items?: PreviewItem[];
 };
 
-const ServiceMedia = ({ src, alt, poster, initial = false }: { src: string; alt?: string; poster?: string; initial?: boolean }) => {
+const ServiceMedia = ({ src, alt, poster, href, initial = false }: { href?: string; src: string; alt?: string; poster?: string; initial?: boolean }) => {
   const reduceMotion = useReducedMotion();
 
-  return (
+  const media = (
     <div className="aspect-video w-full overflow-hidden">
       {isVideoSrc(src) ? (
       <LazyVideo
@@ -56,6 +58,7 @@ const ServiceMedia = ({ src, alt, poster, initial = false }: { src: string; alt?
       )}
     </div>
   );
+  return href ? <a href={href} aria-label={alt} className="block">{media}</a> : media;
 };
 
 export const Layout350Preview = ({ id, idPrefix = "portfolio22-service", eyebrow = "What I offer", heading = "Everything your brand needs", items = portfolio22Services, link }: Layout350PreviewProps) => {
@@ -82,7 +85,7 @@ export const Layout350Preview = ({ id, idPrefix = "portfolio22-service", eyebrow
 
         <div className="grid items-start gap-12 md:grid-cols-[minmax(0,2fr)_minmax(0,1fr)] md:gap-12">
           <div className="sticky top-24 hidden md:block">
-            <ServiceMedia src={activeItem.image.src} alt={activeItem.image.alt} poster={activeItem.image.poster} initial={activeIndex === 0} />
+            <ServiceMedia href={activeItem.caseStudyHref} src={activeItem.image.src} alt={activeItem.image.alt} poster={activeItem.image.poster} initial={activeIndex === 0} />
           </div>
 
           <div
@@ -140,7 +143,7 @@ export const Layout350Preview = ({ id, idPrefix = "portfolio22-service", eyebrow
                       aria-labelledby={`${idPrefix}-trigger-${index}`}
                       className="mt-5 md:hidden"
                     >
-                      <ServiceMedia src={item.image.src} alt={item.image.alt} poster={item.image.poster} initial={index === 0} />
+                      <ServiceMedia href={item.caseStudyHref} src={item.image.src} alt={item.image.alt} poster={item.image.poster} initial={index === 0} />
                     </div>
                   )}
                 </div>

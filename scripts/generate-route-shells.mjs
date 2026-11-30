@@ -1,6 +1,7 @@
 import { mkdir, readdir, readFile, writeFile } from 'node:fs/promises'
-import { join } from 'node:path'
+import { dirname, join } from 'node:path'
 import ts from 'typescript'
+import { buildArticleMarkdown, buildPageMarkdown } from './html-to-markdown.mjs'
 
 const siteUrl = 'https://www.ebaqdesign.com'
 const outputDir = new URL('../dist/', import.meta.url)
@@ -49,10 +50,12 @@ const facts = await loadData('../src/content/siteFacts.ts')
 const ssr = await import(new URL('../dist-ssr/entry-server.js', import.meta.url))
 await ssr.preloadAllRoutes()
 const preloads = new Map()
+const markdownOutputs = new Map()
+const articlePosts = new Map()
 
 // Read existing static-page copy so generated titles stay aligned with React.
 for (const [path, component] of Object.entries({
-  '/about': 'AboutPage', '/contact': 'ContactPage', '/blog': 'BlogPage',
+  '/about': 'AboutPage', '/reviews': 'ReviewsPage', '/contact': 'ContactPage', '/blog': 'BlogPage',
   '/podcast': 'PodcastPage', '/shop': 'ShopPage', '/tools': 'ToolsPage', '/tools/creative-brief-generator': 'CreativeBriefGeneratorPage', '/tools/design-cost-calculator': 'DesignCostCalculatorPage', '/tools/brand-grader': 'BrandGraderPage', '/tools/brand-archetype-quiz': 'BrandArchetypeQuizPage', '/tools/tagline-generator': 'TaglineGeneratorPage', '/tools/brand-name-generator': 'BrandNameGeneratorPage', '/tools/brand-templates': 'BrandTemplatesPage',
   '/real-estate-branding': 'RealEstateBrandingLanding',
   '/law-firm-branding': 'LawFirmLanding', '/ai-healthcare-branding': 'AiHealthcareLanding', '/saas-branding': 'SaasBrandingLanding', '/luxury-branding': 'LuxuryBrandingLanding', '/personal-branding': 'PersonalBrandingLanding', '/cannabis-branding': 'CannabisBrandingLanding', '/consultancy-branding': 'ConsultancyBrandingLanding', '/saas-web-design': 'SaasWebDesignLanding', '/ai-startup-branding': 'AiStartupBrandingLanding',
@@ -90,6 +93,7 @@ for (const collection of ['blog', 'podcast']) {
   for (const { slug } of index) {
     const post = await json(`../public/content/${collection}/${slug}.json`)
     preloads.set(`/${collection}/${slug}`, { [`${collection}:${slug}`]: post })
+    articlePosts.set(`/${collection}/${slug}`, post)
     metadata.set(`/${collection}/${slug}`, { title: post.seo?.title || post.title, description: post.seo?.description || post.description, image: post.seo?.image || post.image?.src, type: 'article', schemas: collection === 'blog' ? blogSchemas(post, `/blog/${slug}`) : podcastSchemas(post, `/podcast/${slug}`) })
   }
 }
@@ -127,18 +131,19 @@ function prerender(path) {
       .replace(/<iframe\b([^>]*?)\ssrc=/gi, '<iframe$1 data-src=')
     prerenderStats.rendered += 1
     const data = Object.keys(preload).length ? `<script type="application/json" id="route-data">${serializeData(preload)}</script>` : ''
-    return { root: `<div id="root">${html}</div>${data}`, structuredData }
+    return { root: `<div id="root">${html}</div>${data}`, structuredData, rendered }
   } catch (error) {
     prerenderStats.failed.push(`${path}: ${error.message.split('\n')[0]}`)
-    return { root: '<div id="root"></div>', structuredData: '' }
+    return { root: '<div id="root"></div>', structuredData: '', rendered: '' }
   } finally {
     console.error = errors
   }
 }
 
-function render(path, meta) {
+function render(path, meta, { emitMarkdown = true } = {}) {
   if (!meta?.title || !meta.description) throw new Error(`Missing route metadata: ${path}`)
   const url = `${siteUrl}${path}`
+  const mdHref = `${siteUrl}${path}.md`
   const image = absolute(meta.image || '/social-home-og.png')
   // Remove homepage-only metadata and structured data before adding route-specific tags.
   const shell = indexHtml.replace(/<title>[\s\S]*?<\/title>/g, '')
@@ -148,11 +153,19 @@ function render(path, meta) {
   const tags = [
     `<title>${escape(meta.title)}</title>`,
     `<link data-rh="true" rel="canonical" href="${escape(url)}" />`,
+    ...(emitMarkdown ? [`<link rel="alternate" type="text/markdown" href="${escape(mdHref)}" />`] : []),
     ...Object.entries({ description: meta.description, 'twitter:card': 'summary_large_image', 'twitter:title': meta.socialTitle || meta.title, 'twitter:description': meta.socialDescription || meta.description, 'twitter:image': image }).map(([name, value]) => `<meta data-rh="true" name="${name}" content="${escape(value)}" />`),
     ...Object.entries({ 'og:site_name': 'Ebaq Design', 'og:type': meta.type || 'website', 'og:url': url, 'og:title': meta.socialTitle || meta.title, 'og:description': meta.socialDescription || meta.description, 'og:image': image }).map(([property, value]) => `<meta data-rh="true" property="${property}" content="${escape(value)}" />`),
     ...(meta.schemas || []).map((schema) => `<script data-rh="true" type="application/ld+json">${serializeJsonLd(schema)}</script>`),
   ]
-  const { root, structuredData } = prerender(path)
+  const { root, structuredData, rendered } = prerender(path)
+  if (emitMarkdown && path !== '/pricing') {
+    const post = articlePosts.get(path)
+    const md = post
+      ? buildArticleMarkdown({ post, path, renderedHtml: rendered, siteUrl, facts, caseStudies })
+      : buildPageMarkdown({ path, title: meta.title, description: meta.description, renderedHtml: rendered, siteUrl, facts, caseStudies })
+    markdownOutputs.set(path, md)
+  }
   // Pages that declare their own JSON-LD in <Helmet> (landing and service pages) keep it in the static HTML too.
   if (!meta.schemas?.length && structuredData) tags.push(structuredData)
   tags.push(...fontPreloads)
@@ -163,15 +176,24 @@ for (const path of paths) {
   await mkdir(destination, { recursive: true })
   await writeFile(join(destination, 'index.html'), render(path, metadata.get(path)))
 }
-await writeFile(new URL('404.html', outputDir), render('/404', { title: 'Page not found | Ebaq Design', description: 'The page you requested could not be found.' }).replace('content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1"', 'content="noindex,follow"'))
+await writeFile(new URL('404.html', outputDir), render('/404', { title: 'Page not found | Ebaq Design', description: 'The page you requested could not be found.' }, { emitMarkdown: false }).replace('content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1"', 'content="noindex,follow"'))
 
 // Homepage: the site graph from siteFacts replaces the placeholder, then the page is prerendered like the rest.
 const homeFaqs = [...facts.pricingFaqs, ...facts.studioFaqs]
 const siteGraph = buildSiteGraph(facts, homeFaqs, new Date().toISOString().slice(0, 10))
 const home = prerender('/')
+markdownOutputs.set('/', buildPageMarkdown({
+  path: '/',
+  title: 'Branding Expert NYC | Branding & Web | Ebaq Design',
+  description: facts.positioning,
+  renderedHtml: home.rendered,
+  siteUrl,
+  facts,
+  caseStudies,
+}))
 await writeFile(new URL('index.html', outputDir), indexHtml
   .replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/g, '')
-  .replace('</head>', () => `  <script type="application/ld+json">${serializeJsonLd(siteGraph)}</script>\n    ${fontPreloads.join('\n    ')}\n  </head>`)
+  .replace('</head>', () => `  <link rel="alternate" type="text/markdown" href="${siteUrl}/index.md" />\n    <script type="application/ld+json">${serializeJsonLd(siteGraph)}</script>\n    ${fontPreloads.join('\n    ')}\n  </head>`)
   .replace('<div id="root"></div>', () => home.root))
 
 // llms.txt (summary) and llms-full.txt (everything an answer engine needs to describe and price the studio).
@@ -210,6 +232,7 @@ Tools: ${tools.join(', ')}.
 - ${pricing.fixedTotal}
 - Monthly engagement: ${pricing.monthly}, booked upfront.
 - Plain-text pricing for agents: ${siteUrl}/pricing.md
+- Markdown twins for every page: append \`.md\` to any URL (e.g. \`${siteUrl}/work.md\`, \`${siteUrl}/blog/logo-design-cost.md\`) or send \`Accept: text/markdown\`.
 - ${pricing.payment}
 - ${pricing.bookingIntro}
 
@@ -227,6 +250,7 @@ Tools: ${tools.join(', ')}.
 - [Pricing: $3,000 per week, brand identity in one week](${siteUrl}/pricing)
 - [Brand Sprint: a brand identity or rebrand in one week for $3,000](${siteUrl}/brand-sprint)
 - [Work: case studies](${siteUrl}/work)
+- [Client reviews: verified LinkedIn recommendations and outcomes](${siteUrl}/reviews)
 - [About Arek Dvornechuck, Branding Expert](${siteUrl}/about)
 - [Branding and web design in New York (Brooklyn studio)](${siteUrl}/new-york-branding)
 - [Real estate branding for agents, teams and brokers](${siteUrl}/real-estate-branding)
@@ -328,6 +352,12 @@ Each page compares two platforms on design, CMS, SEO, editing, upkeep, and first
 
 ${comparisonList}
 
+## Verified client outcomes and reviews
+
+- $12.7M+ raised across rebranded startups (SweetGrass, NextDim AI, Periti, Orbio)
+- +64% conversion rate uplift on Elevate; up to +540% online bookings for Airport Executive
+- 11 verified LinkedIn recommendations from founders, CEOs, and repeat clients: ${siteUrl}/reviews
+
 ## Case studies
 
 ${studies}
@@ -385,5 +415,25 @@ await writeFile(new URL('llms.txt', outputDir), llmsSummary)
 await writeFile(new URL('pricing.md', outputDir), pricingMd)
 await writeFile(new URL('llms-full.txt', outputDir), llmsFull)
 
-console.log(`Generated metadata for ${paths.length} public routes, the homepage, 404.html, llms.txt, llms-full.txt and pricing.md.`)
+// Write per-page Markdown twins for every public route (/ -> index.md, /foo -> foo.md).
+for (const [routePath, mdContent] of markdownOutputs) {
+  const mdFile = routePath === '/'
+    ? join(outputDir.pathname, 'index.md')
+    : join(outputDir.pathname, `${routePath.replace(/^\//, '')}.md`)
+  await mkdir(dirname(mdFile), { recursive: true })
+  await writeFile(mdFile, mdContent)
+}
+
+// Keep lib/ai/md-routes.mjs in sync with every public route that has a static .md twin.
+const allMdRoutes = ['/', '/pricing', ...markdownOutputs.keys()].filter((v, i, a) => a.indexOf(v) === i).sort()
+const mdRoutesSource = `// Auto-generated by scripts/generate-route-shells.mjs — do not edit by hand.\nexport const MD_ROUTES = new Set(${JSON.stringify(allMdRoutes, null, 2)});\n`
+const mdRoutesUrl = new URL('../lib/ai/md-routes.mjs', import.meta.url)
+let existingMdRoutes = ''
+try { existingMdRoutes = await readFile(mdRoutesUrl, 'utf8') } catch {}
+if (existingMdRoutes !== mdRoutesSource) {
+  await mkdir(dirname(mdRoutesUrl.pathname), { recursive: true })
+  await writeFile(mdRoutesUrl, mdRoutesSource)
+}
+
+console.log(`Generated metadata for ${paths.length} public routes, the homepage, 404.html, ${allMdRoutes.length} Markdown twins, llms.txt, llms-full.txt and pricing.md.`)
 console.log(`Prerendered ${prerenderStats.rendered} routes${prerenderStats.failed.length ? `; ${prerenderStats.failed.length} kept an empty root:\n  ${prerenderStats.failed.join('\n  ')}` : '.'}`)

@@ -1219,6 +1219,7 @@ const allCaseStudies: CaseStudy[] = [
           { src: "/case-study/wingnut/08-badge.webp", alt: "Wingnut employee badge", span: "half" },
           { src: "/case-study/wingnut/09-tote.webp", alt: "Wingnut branded tote bag", span: "half" },
           { src: "/case-study/wingnut/10-deck.webp", alt: "Wingnut presentation deck" },
+          { src: "/case-study/wingnut/10b-deck-slides.webp", alt: "Wingnut Social full pitch deck slide overview" },
           { src: "/case-study/wingnut/11-shirt.webp", alt: "Wingnut branded shirt", span: "half" },
           { src: "/case-study/wingnut/12-pins.webp", alt: "Wingnut branded pins", span: "half" },
           {

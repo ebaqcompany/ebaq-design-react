@@ -21,6 +21,8 @@ export const AuthorNote = () => (
     <div className="mt-5 flex flex-wrap gap-x-6 gap-y-2 font-semibold">
       <Link to="/about">About me</Link>
       <Link to="/work">See my work</Link>
+      <Link to="/reviews">Client reviews</Link>
+      <Link to="/pricing">Pricing</Link>
       <a href={bookingUrl} target="_blank" rel="noreferrer">Book a free 15-minute call</a>
     </div>
   </aside>

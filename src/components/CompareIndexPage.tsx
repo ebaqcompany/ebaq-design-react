@@ -92,7 +92,7 @@ export const CompareIndexPage = () => {
             </div>
           </div>
         </section>
-        <Cta17 heading="Not sure which one fits?" description="Book a 15-minute call. Tell me about your site and I’ll recommend a platform." />
+        <Cta17 heading="Not sure which one fits?" description="Tell me about your site and I’ll recommend the right platform." />
       </main>
       <Footer15 logo={{ url: "/", src: "/ebaq-mark-one-color.svg", alt: "Ebaq Design" }} />
     </div>

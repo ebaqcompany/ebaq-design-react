@@ -43,6 +43,7 @@ const SeniorFreelanceBrandDesignerLanding = page('./components/SeniorFreelanceBr
 const NewYorkBrandingLanding = page('./components/NewYorkBrandingLanding.tsx', 'NewYorkBrandingLanding')
 const CaseStudyPage = page('./components/CaseStudyPage.tsx', 'CaseStudyPage')
 const WorkPage = page('./components/WorkPage.tsx', 'WorkPage')
+const ReviewsPage = page('./components/ReviewsPage.tsx', 'ReviewsPage')
 const BlogPage = page('./components/BlogPage.tsx', 'BlogPage')
 const BlogPostPage = page('./components/BlogPostPage.tsx', 'BlogPostPage')
 const PodcastPage = page('./components/PodcastPage.tsx', 'PodcastPage')
@@ -116,6 +117,7 @@ const routes: RouteEntry[] = [
   { path: '/compare', page: CompareIndexPage },
   { path: '/compare/:slug', page: ComparePage },
   { path: '/work', page: WorkPage },
+  { path: '/reviews', page: ReviewsPage },
   { path: '/about', page: AboutPage },
   { path: '/contact', page: ContactPage },
   { path: '/tools', page: ToolsPage },

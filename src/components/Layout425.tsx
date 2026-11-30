@@ -97,9 +97,11 @@ export const Layout425 = (props: Props) => {
   const transforms = useLayoutTransforms(reverse ? reversedProgress : scrollYProgress, isMobile, isTablet);
   return <section ref={sectionRef} id={id} className="bg-brand-grid relative h-[300vh] md:pb-[12%] lg:pb-[15%]">
     <div className="bg-brand-grid sticky top-0 z-10 flex h-[100svh] flex-col items-center justify-center overflow-hidden">
-      <div className="pointer-events-none absolute inset-0 z-20 overflow-hidden" aria-hidden="true">
+      <div className="pointer-events-none absolute inset-0 z-20 overflow-hidden" aria-hidden={props.images ? true : undefined}>
         {[images[0], images[1], images[2], images[3], fifthImage].map((image, index) => image && <div key={index} className="absolute left-1/2 top-1/2 w-[55vw] max-w-[15rem] -translate-x-1/2 -translate-y-1/2 md:w-[35vw] lg:w-[30vw] lg:max-w-xs">
-          <motion.div style={[transforms.imageOne, transforms.imageTwo, transforms.imageThree, transforms.imageFour, transforms.imageFive][index]}><Media image={image} /></motion.div>
+          <motion.div style={[transforms.imageOne, transforms.imageTwo, transforms.imageThree, transforms.imageFour, transforms.imageFive][index]}>{props.images ? <Media image={image} /> : (
+            <a href={randomCaseStudy.url} aria-label={image.alt || "View case study"} className="pointer-events-auto block"><Media image={image} /></a>
+          )}</motion.div>
         </div>)}
       </div>
       <div className="relative z-10 w-full"><div className="px-[5%] py-16 text-center md:py-24 lg:py-28"><div className="container mx-auto flex w-full max-w-lg flex-col items-center">{tagline && <p className="mb-3 font-mono text-sm font-normal uppercase tracking-wide text-black md:mb-4">{tagline}</p>}<Heading className="mb-5 w-full text-center uppercase md:mb-6 text-10xl">{heading.split("\n").map((line) => <span key={line} className="block text-center">{line}</span>)}</Heading>{description && <p className="mx-auto max-w-sm text-center font-semibold md:text-md">{description}</p>}<div className="mt-6 md:mt-8"><a className="button-inverted button-inverted--brand-surface" href={button?.href ?? caseStudyUrl}>{button?.title ?? "See case study"}</a></div></div></div></div>

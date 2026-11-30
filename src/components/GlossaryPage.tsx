@@ -374,7 +374,7 @@ export const GlossaryPage = () => {
           </div>
         </section>
 
-        <Cta17 heading="Rather talk it through?" description="Book a 15-minute call. Tell me about your brand and I’ll explain what it needs in plain words." />
+        <Cta17 heading="Rather talk it through?" description="Tell me about your brand and I’ll explain what it needs in plain words." />
       </main>
       <Footer15 logo={{ url: "/", src: "/ebaq-mark-one-color.svg", alt: "Ebaq Design" }} />
     </div>

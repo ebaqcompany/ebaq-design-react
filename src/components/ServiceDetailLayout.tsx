@@ -77,11 +77,11 @@ type Props = {
 
 const ctaDescriptions: Record<ServiceSlug, string> = {
   "brand-strategy": "Tell me about your business, your audience, and where you want your brand to go.",
-  "logo-design": "Tell me about your business and the logo you want to create or refine. Let’s plan your one-week sprint.",
+  "logo-design": "Tell me about your business and the logo you want to create or refine.",
   "brand-design": "Tell me about your brand and the visual identity you want to build.",
-  "web-design": "Tell me about your pages, content, and features. Let’s plan the right scope for your website.",
-  "web-development": "Show me your designs and tell me about your content, features, and launch plans. Let’s agree on the right platform and build scope.",
-  "motion-graphics": "Tell me what you want to animate, where it will appear, and when you need it. Let’s plan the right scope.",
+  "web-design": "Tell me about your pages, content, and goals for the new website.",
+  "web-development": "Share your designs, content, and launch plans and we’ll agree on the right build scope.",
+  "motion-graphics": "Tell me what you want to animate, where it will appear, and when you need it.",
   "pitch-deck": "Tell me about your round, timeline, and story and we’ll plan your deck.",
 };
 

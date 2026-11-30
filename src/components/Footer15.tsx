@@ -258,6 +258,7 @@ export const Footer15Defaults: Props = {
         { title: "Services", url: "/services" },
         { title: "Pricing", url: "/pricing" },
         { title: "Sectors", url: "/industries" },
+        { title: "Reviews", url: "/reviews" },
         { title: "Contact", url: "/contact" },
       ],
     },
@@ -285,7 +286,7 @@ export const Footer15Defaults: Props = {
     { url: "https://www.youtube.com/@ebaqdesign", icon: <BiLogoYoutube className="size-6" /> },
     { url: "https://contra.com/ebaqdesign", icon: <ContraIcon className="size-5" /> },
   ],
-  footerText: "© 2026 Ebaq Design LLC",
+  footerText: "© 2026 Ebaqdesign LLC",
   rightsText: "All rights reserved.",
   wordmarkMode: "reorder",
 };

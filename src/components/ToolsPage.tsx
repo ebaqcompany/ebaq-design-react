@@ -215,7 +215,7 @@ export function ToolsPage() {
             </div>
           </div>
         </section>
-        <Cta17 heading="Ready to start your brand?" description="Book a 15-minute call. Tell me about your project and I’ll tell you what it takes." />
+        <Cta17 heading="Ready to start your brand?" description="Tell me about your project and I’ll walk you through what it takes." />
       </main>
       <Footer15 logo={{ url: "/", src: "/ebaq-mark-one-color.svg", alt: "Ebaq Design" }} />
     </div>

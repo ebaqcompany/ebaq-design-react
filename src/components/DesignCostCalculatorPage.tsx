@@ -14,7 +14,6 @@ import { Faq4 } from "./Faq4";
 import { Footer15 } from "./Footer15";
 import { Navbar16 } from "./Navbar16";
 import { TextLink } from "./TextLink";
-import { ToolReading } from "./ToolReading";
 
 // Unified Design Cost Calculator at /tools/design-cost-calculator.
 // Combines logo, brand identity, strategy, motion, and website (Framer, Webflow, Next.js) pricing
@@ -320,15 +319,8 @@ export const DesignCostCalculatorPage = () => {
             { left: "One senior designer, start to finish", right: "Account managers and juniors" },
           ]}
         />
-        <ToolReading
-          links={[
-            { label: "Creative brief generator", href: "/tools/creative-brief-generator" },
-            { label: "Compare website platforms", href: "/compare" },
-            { label: "Logo design cost guide", href: "/blog/logo-design-cost" },
-          ]}
-        />
         <Faq4 tagline="FAQs" heading="Design pricing questions" questions={faqs.map(({ question, answer }) => ({ title: question, answer }))} />
-        <Cta17 heading="Want an exact fixed quote?" description="Book a 15-minute call. You’ll leave with a clear scope, week count, and fixed price." />
+        <Cta17 heading="Want an exact fixed quote?" description="Leave with a clear scope, timeline, and fixed price for your project." />
       </main>
       <Footer15 logo={{ url: "/", src: "/ebaq-mark-one-color.svg", alt: "Ebaq Design" }} />
     </div>

@@ -2,7 +2,7 @@ import type { ReactNode } from "react";
 import { useTestimonialAutoplay } from "../hooks/useTestimonialAutoplay";
 import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from "./ui";
 import { clientLogoClass } from "../clientLogo";
-import { Testimonial32Defaults, TestimonialPosition } from "./Testimonial32";
+import { testimonialCaseStudies, Testimonial32Defaults, TestimonialPosition } from "./Testimonial32";
 import { TextLink } from "./TextLink";
 
 // Work imagery is matched by client identity, never by carousel position.
@@ -27,13 +27,17 @@ const clients = [
 export type TestimonialClient = typeof clients[number] & { label?: ReactNode; link?: { label: string; href: string } };
 type Client = TestimonialClient;
 export const testimonialClients: TestimonialClient[] = clients;
+const ClientProjectLink = ({ name, children }: { name: string; children: ReactNode }) => {
+  const slug = testimonialCaseStudies[name];
+  return slug ? <a href={`/work/${slug}`}>{children}</a> : children;
+};
 const Attribution = ({ client }: { client: Client }) => (
   <div className="mt-6 flex w-full flex-wrap items-center gap-x-16 gap-y-6 md:mt-8">
     <div className="flex items-center gap-4">
       <img src={client.avatar.src} alt={client.avatar.alt} loading="lazy" className="size-14 shrink-0 rounded-full object-cover" />
       <div><p className="font-semibold leading-tight">{client.name}</p><TestimonialPosition name={client.name} position={client.position} /></div>
     </div>
-    {client.logo && <img src={client.logo.src} alt={client.logo.alt} loading="lazy" className={`${clientLogoClass(client.logo.scale)} ${client.logo.className ?? ""}`.trim()} />}
+    {client.logo && <ClientProjectLink name={client.name}><img src={client.logo.src} alt={client.logo.alt} loading="lazy" className={`${clientLogoClass(client.logo.scale)} ${client.logo.className ?? ""}`.trim()} /></ClientProjectLink>}
   </div>
 );
 const Quote = ({ client }: { client: Client }) => (
@@ -46,7 +50,7 @@ const Quote = ({ client }: { client: Client }) => (
 );
 const SplitQuote = ({ client }: { client: Client }) => client.work ? (
   <div className="grid w-full grid-cols-1 items-center gap-12 md:grid-cols-2 md:gap-10 lg:gap-x-20">
-    <img src={client.work.src} alt={client.work.alt} loading="lazy" decoding="async" className="block h-auto w-full rounded-xl object-contain" />
+    <ClientProjectLink name={client.name}><img src={client.work.src} alt={client.work.alt} loading="lazy" decoding="async" className="block h-auto w-full rounded-xl object-contain" /></ClientProjectLink>
     <Quote client={client} />
   </div>
 ) : (

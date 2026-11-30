@@ -170,6 +170,7 @@ export const SaasBrandingLanding = () => (
 
     <div className="relative z-10 bg-white">
       <Navbar16 />
+      <main>
       <Header78
         heading={`Branding and Web\nfor SaaS Startups`}
         description={`Work directly with Arek at Ebaq Design to get a SaaS brand identity in one week for ${pricing.weekly}. Add a marketing website or pitch deck as separately scoped work.`}
@@ -200,6 +201,7 @@ export const SaasBrandingLanding = () => (
       />
       <Faq4 tagline="FAQs" heading={"Questions SaaS\nfounders ask"} questions={visibleFaqs} />
       <AboutSection heading="I help SaaS startups look like category leaders." />
+      </main>
     </div>
 
     <BookerSection />

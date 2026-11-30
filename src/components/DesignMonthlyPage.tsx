@@ -100,7 +100,7 @@ export const DesignMonthlyPage = () => (
       />
       <ServiceProcess customSteps={steps} />
       <Faq4 tagline="FAQs" heading="Design Monthly questions" questions={questions} />
-      <Cta17 heading="Ready to plan your month?" description="Bring the project, deadline, and priorities. We’ll work out what fits and what you’ll receive." />
+      <Cta17 heading="Ready to plan your month?" description="Bring your project, deadline, and priorities and we’ll map out what fits." />
     </main>
     <Footer15 logo={{ url: "/", src: "/ebaq-mark-one-color.svg", alt: "Ebaq Design" }} />
   </div>

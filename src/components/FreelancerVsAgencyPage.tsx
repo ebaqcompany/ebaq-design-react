@@ -8,7 +8,6 @@ import { Faq4 } from "./Faq4";
 import { Footer15 } from "./Footer15";
 import { Navbar16 } from "./Navbar16";
 import { TestimonialSlider } from "./ServiceTestimonialOptions";
-import { ToolReading } from "./ToolReading";
 import { founder, pricing, siteUrl, type FactFaq } from "../content/siteFacts";
 import { buildBreadcrumbSchema, serializeJsonLd } from "../content/structuredData";
 
@@ -159,9 +158,8 @@ export const FreelancerVsAgencyPage = () => (
 
       <AiLandingAbout heading="You work with me, start to finish" description="I’m Arek Dvornechuck, a senior brand designer in New York. I run the strategy, design the identity, animate the logo, and build the website myself. There is no account manager and no handoff to a junior." bookingHref="/start" />
       <TestimonialSlider className="bg-surface-muted" />
-      <ToolReading links={[{ label: "All comparisons", href: "/compare" }, { label: "Design cost calculator", href: "/tools/design-cost-calculator" }, { label: "Creative brief generator", href: "/tools/creative-brief-generator" }]} />
       <Faq4 tagline="FAQs" heading="Freelancer or agency?" questions={faqs.map(({ question, answer }) => ({ title: question, answer }))} />
-      <Cta17 heading="Find out in 15 minutes" description="Book a call. Tell me what you need and I’ll tell you honestly whether I’m the right hire or an agency is." />
+      <Cta17 heading="Find out in 15 minutes" description="Tell me what you need and I’ll tell you honestly whether I’m the right fit." />
     </main>
     <Footer15 logo={{ url: "/", src: "/ebaq-mark-one-color.svg", alt: "Ebaq Design" }} />
   </div>

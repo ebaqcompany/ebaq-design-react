@@ -1,5 +1,5 @@
 import { lazy, Suspense, useEffect, useRef, useState } from "react";
-import { pricing } from "../content/siteFacts";
+import { bookingUrl, pricing } from "../content/siteFacts";
 import { requestBookingToken } from "../conversionAttribution";
 import { useNearViewport } from "./Media";
 import { useMediaQuery } from "./ui";
@@ -70,6 +70,16 @@ export const BookerSection = ({ pinLogoToViewport = false, sticky = true, showDe
           <span className="block text-white">A free 15-minute introduction</span>
         </h2>
         {showDescription && <p className="mx-auto mb-8 max-w-lg text-center text-white md:mb-10">{pricing.bookingIntro}</p>}
+        <div className="text-center md:mb-6">
+          <a
+            href={bookingUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="button-inverted button-inverted--dark-surface"
+          >
+            Book a call
+          </a>
+        </div>
         {/* Desktop - inline embed */}
         <div className="relative hidden h-[760px] md:block">
           {showEmbed && bookingToken !== undefined && (
@@ -82,17 +92,6 @@ export const BookerSection = ({ pinLogoToViewport = false, sticky = true, showDe
               />
             </Suspense>
           )}
-        </div>
-        {/* Mobile - button that opens Cal.com */}
-        <div className="block md:hidden relative text-center">
-          <a
-            href="https://cal.com/ebaqdesign/15min"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-block px-8 py-4 text-lg font-medium text-black bg-white rounded-[99px] hover:bg-[#00afec] hover:text-white transition-colors"
-          >
-            Book a call
-          </a>
         </div>
       </div>
     </section>

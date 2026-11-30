@@ -108,7 +108,7 @@ export const BrandSprintPage = () => (
           ) : answer,
         }))}
       />
-      <Cta17 heading="Ready to plan your week?" description="Book a 15-minute call. You'll leave with a scope, a start date, and a fixed total." />
+      <Cta17 heading="Ready to plan your week?" description="Walk away with a clear scope, a start date, and a fixed total." />
     </main>
     <Footer15 logo={{ url: "/", src: "/ebaq-mark-one-color.svg", alt: "Ebaq Design" }} />
   </div>

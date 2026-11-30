@@ -64,7 +64,7 @@ export const BrandTemplatesPage = () => (
           </div>
         </div>
       </section>
-      <Cta17 heading="Want to fill these in together?" description="Book a 15-minute call. Tell me about your brand and I’ll tell you how a strategy workshop would run." />
+      <Cta17 heading="Want to fill these in together?" description="Tell me about your brand and I’ll walk you through how a strategy workshop runs." />
     </main>
     <Footer15 logo={{ url: "/", src: "/ebaq-mark-one-color.svg", alt: "Ebaq Design" }} />
   </div>

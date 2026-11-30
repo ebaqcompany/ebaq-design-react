@@ -28,7 +28,8 @@
     { "source": "/blog/brand-architectures", "destination": "/blog/brand-architecture", "statusCode": 301 },
     { "source": "/blog/negative-space-logos", "destination": "/blog/negative-space-logo-design", "statusCode": 301 },
     { "source": "/blog/top-12-cryptocurrency-logos", "destination": "/blog/crypto-logos", "statusCode": 301 },
-    { "source": "/blog/branding-cost", "destination": "/blog/logo-design-cost", "statusCode": 301 },
+    { "source": "/blog/branding-cost", "destination": "/blog/brand-identity-cost", "statusCode": 301 },
+    { "source": "/blog/logo-pricing", "destination": "/blog/logo-design-cost", "statusCode": 301 },
     { "source": "/blog/logo-cost", "destination": "/blog/logo-design-cost", "statusCode": 301 },
     {
       "source": "/blog/branding-books",
@@ -42,7 +43,7 @@
     },
     {
       "source": "/blog/saas-website-design-cost",
-      "destination": "/tools/design-cost-calculator?scope=website",
+      "destination": "/blog/website-redesign-cost",
       "statusCode": 302
     },
     {
@@ -2794,11 +2795,32 @@
   ],
   "headers": [
     {
+      "source": "/(.*).md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=3600, stale-while-revalidate=86400"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept, User-Agent"
+        }
+      ]
+    },
+    {
       "source": "/pricing.md",
       "headers": [
         {
           "key": "Content-Type",
           "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept, User-Agent"
         }
       ]
     },

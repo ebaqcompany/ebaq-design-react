@@ -10,7 +10,7 @@ export const studio = {
   name: "Ebaq Design",
   legalName: "Ebaqdesign LLC",
   alternateNames: ["Ebaqdesign", "Ebaq"],
-  email: "hello@ebaqdesign.com",
+  email: "arek@ebaqdesign.com",
   telephone: "+1-929-245-9811",
   address: { street: "495 Flatbush Ave", locality: "Brooklyn", region: "NY", postalCode: "11225", country: "US" },
   // Matches the Google Business Profile pin (Ebaqdesign LLC, BKLYN Commons).
@@ -23,7 +23,10 @@ export const studio = {
   image: "/portfolio/identities/aero-bento.webp",
   sameAs: [
     "https://www.google.com/maps?cid=4118360137199417942",
+    "https://www.linkedin.com/in/ebaqdesign/",
     "https://contra.com/ebaqdesign",
+    "https://www.sortlist.com/agency/ebaqdesign-llc",
+    "https://www.twine.net/ArekDvornechuck1",
     "https://www.youtube.com/@ebaqdesign",
     "https://instagram.com/ebaqdesign",
     "https://x.com/ebaqdesign",
@@ -77,6 +80,7 @@ export const services = [
   { name: "Web design", path: "/services/web-design" },
   { name: "Web development in Framer, Webflow, and Next.js", path: "/services/web-development" },
   { name: "Motion graphics and logo animation", path: "/services/motion-graphics" },
+  { name: "Pitch deck design", path: "/services/pitch-deck" },
 ];
 export const tools = ["Figma", "Adobe Illustrator", "Framer", "Webflow", "Next.js"];
 

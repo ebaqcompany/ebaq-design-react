@@ -54,6 +54,6 @@ export const BrandNameGeneratorPage = () => (
     types={nameTypes}
     faqHeading="Brand name questions"
     faqs={faqs}
-    cta={{ heading: "Have a name and need the brand?", description: "Book a 15-minute call. Tell me the name and I’ll tell you how I would build the identity around it." }}
+    cta={{ heading: "Have a name and need the brand?", description: "Share your name and I’ll walk you through how I’d build the identity around it." }}
   />
 );

@@ -59,6 +59,6 @@ export const TaglineGeneratorPage = () => (
     types={taglineTypes}
     faqHeading="Tagline questions"
     faqs={faqs}
-    cta={{ heading: "Need the strategy behind the line?", description: "Book a 15-minute call. Tell me about your brand and I’ll tell you how I would position it." }}
+    cta={{ heading: "Need the strategy behind the line?", description: "Tell me about your brand and I’ll show you how I would position it." }}
   />
 );

@@ -18,31 +18,42 @@ import { preloadKeys, readPreloaded } from "../content/preload";
 import { Portfolio16Project, type Portfolio16ProjectProps } from "./Portfolio16";
 import { TextLink } from "./TextLink";
 import { relatedTool } from "../data/relatedTools";
+import { relatedService } from "../data/relatedServices";
+import { RelatedServiceCard } from "./RelatedServiceCard";
 
 const escapeHtml = (value: string) => value.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const siteUrl = "https://www.ebaqdesign.com";
 const startupPostSlugs = new Set(["saas-websites", "ai-startup-landing-page-examples"]);
-// Industry roundups link to the matching landing page and lead with the matching case study.
-type IndustryCta = { work: string; heading: string; description: string; button: { title: string; href: string } };
-const saasBrandingCta: IndustryCta = { work: "elevate", heading: "Building a SaaS brand?", description: "I design logos, app icons, and brand identities for SaaS and AI startups. Your brand identity in one week, guaranteed, for $3,000.", button: { title: "See SaaS branding", href: "/saas-branding" } };
-const luxuryCta: IndustryCta = { work: "airport-executive", heading: "Building a premium brand?", description: "I design monograms, logos, and refined brand identities for luxury and premium brands. Your brand identity in one week, guaranteed, for $3,000.", button: { title: "See luxury branding", href: "/luxury-branding" } };
-const cannabisCta: IndustryCta = { work: "sweetgrass", heading: "Building a cannabis brand?", description: "I design logos, packaging, and websites for dispensaries and cannabis brands. Your brand identity in one week, guaranteed, for $3,000.", button: { title: "See cannabis branding", href: "/cannabis-branding" } };
-const aiStartupCta: IndustryCta = { work: "orbio", heading: "Building an AI startup?", description: "I design logos, brand identities, pitch decks, and websites for AI startups. Your brand identity in one week, guaranteed, for $3,000.", button: { title: "See AI startup branding", href: "/ai-startup-branding" } };
-const framerCta: IndustryCta = { work: "fox-berman", heading: "Want a custom Framer website?", description: "I design websites in Figma and build them in Framer, with motion and a CMS your team can edit. Design takes about a week at $3,000; the build adds one or two.", button: { title: "See Framer design", href: "/framer-designer" } };
+// Industry roundups lead with the matching case study and a concise booking CTA.
+type IndustryCta = { work: string; heading: string; description: string };
+const saasBrandingCta: IndustryCta = { work: "elevate", heading: "Building a SaaS brand?", description: "I design logos, app icons, and brand identities for SaaS and AI startups." };
+const luxuryCta: IndustryCta = { work: "airport-executive", heading: "Building a premium brand?", description: "I design monograms, logos, and refined brand identities for luxury and premium brands." };
+const cannabisCta: IndustryCta = { work: "sweetgrass", heading: "Building a cannabis brand?", description: "I design logos, packaging, and websites for dispensaries and cannabis brands." };
+const aiStartupCta: IndustryCta = { work: "orbio", heading: "Building an AI startup?", description: "I design logos, brand identities, pitch decks, and websites for AI startups." };
+const framerCta: IndustryCta = { work: "fox-berman", heading: "Want a custom Framer website?", description: "I design websites in Figma and build them in Framer, with motion and a CMS your team can edit." };
+const realEstateCta: IndustryCta = { work: "savory", heading: "Building a real estate brand?", description: "I design brand identities, signage, and websites for real estate teams, agents, and brokerages." };
+const healthcareCta: IndustryCta = { work: "next-dimension", heading: "Building in health tech or biotech?", description: "I design brand identities and websites for AI healthcare and health tech companies." };
+const nycCta: IndustryCta = { work: "savory", heading: "Looking for a senior brand designer in NYC?", description: "Work directly with Arek in Brooklyn on a one-week Brand Sprint, website, or pitch deck." };
 const industryPosts: Record<string, IndustryCta> = {
   "luxury-car-logos": luxuryCta,
   "jewelry-logos": luxuryCta,
   "fashion-logos": luxuryCta,
   "cannabis-branding": cannabisCta,
   "cannabis-branding-agencies": cannabisCta,
-  "consultancy-branding": { work: "periti", heading: "Need a sharper consultancy brand?", description: "I design logos, positioning, pitch decks, and websites for consultancies and B2B firms. Your brand identity in one week, guaranteed, for $3,000.", button: { title: "See consultancy branding", href: "/consultancy-branding" } },
-  "law-firm-logos": { work: "fox-berman", heading: "Need a law firm brand like these?", description: "I design logos, brand identities, and websites for law firms. Your brand identity in one week, guaranteed, for $3,000.", button: { title: "See law firm branding", href: "/law-firm-branding" } },
+  "consultancy-branding": { work: "periti", heading: "Need a sharper consultancy brand?", description: "I design logos, positioning, pitch decks, and websites for consultancies and B2B firms." },
+  "law-firm-logos": { work: "fox-berman", heading: "Need a law firm brand like these?", description: "I design logos, brand identities, and websites for law firms." },
   "saas-logos": saasBrandingCta,
   "tech-startup-logos": saasBrandingCta,
   "ai-startups-logos": aiStartupCta,
   "ai-company-branding": aiStartupCta,
   "website-builders-design-portfolios": framerCta,
-  "biotech-startup-branding": { work: "next-dimension", heading: "Building in health tech or biotech?", description: "I design brand identities and websites for AI healthcare and health tech companies. Your brand identity in one week, guaranteed, for $3,000.", button: { title: "See AI healthcare branding", href: "/ai-healthcare-branding" } },
+  "biotech-startup-branding": healthcareCta,
+  "healthcare-logos": healthcareCta,
+  "real-estate-branding": realEstateCta,
+  "luxury-real-estate": realEstateCta,
+  "branding-agency-nyc": nycCta,
+  "brooklyn-branding": nycCta,
+  "top-logo-designers-nyc": nycCta,
 };
 const selectedWorkHighlights: Record<string, string> = { "next-dimension": "healthcare", "fox-berman": "law firm", elevate: "SaaS", aero: "clinical", brevidee: "video-editing", wingnut: "high-end interiors", ventur: "AI travel planner", "airport-executive": "London chauffeur", sweetgrass: "cannabis dispensary", periti: "HubSpot consultancy", medihuanna: "medicinal cannabis" };
 const logoScanHighlights: Record<string, string> = { "01": "formal, distinctive tone", "05": "purple uppercase serif wordmark", "20": "compact two-level lockup", "50": "purple uppercase serif wordmark", "60": "small centered strapline", "63": "slim vertical divider", "84": "open, geometric lettering", "99": "strong visual handle" };
@@ -66,7 +77,7 @@ const buildLogoRedesignExamples = (examples: NonNullable<BlogPost["logoRedesignE
   return `<h2 id="logo-redesign-examples">${examples.length} Logo Redesigns: Before and After</h2><p>These are real redesigns from my archive, ranging from careful refinements to complete identity changes.</p><p>For each example, compare the original problem with the final design and look at the specific choices that improved clarity, distinction, and usability.</p>${entries}`;
 };
 
-const SelectedWork = ({ selectedWorkSlugs = [] }: { selectedWorkSlugs?: string[] }) => {
+export const SelectedWork = ({ selectedWorkSlugs = [] }: { selectedWorkSlugs?: string[] }) => {
   const projects = [...selectedWorkSlugs.map((slug) => caseStudies.find((study) => study.slug === slug)).filter(Boolean), ...caseStudies.filter((study) => !selectedWorkSlugs.includes(study.slug))].filter((study, index, all) => study && all.findIndex((item) => item?.slug === study.slug) === index);
   const [index, setIndex] = useState(0);
   const [paused, setPaused] = useState(false);
@@ -220,6 +231,7 @@ export const BlogPostPage = () => {
 
   const canonicalUrl = `https://www.ebaqdesign.com${post.url}`;
   const tool = relatedTool(post.slug, post.category);
+  const service = relatedService(post.slug, post.category, post.title);
   const postImage = post.seo.image || post.image.src || "/ebaqdesign-logo-big.svg";
   const absolutePostImage = postImage.startsWith("/") ? `https://www.ebaqdesign.com${postImage}` : postImage;
   const research = post.logoResearch?.map((entry) => post.logoResearchOverrides?.[entry.number] || entry);
@@ -259,9 +271,6 @@ export const BlogPostPage = () => {
         <BlogPostHeader4 category={post.category} heading={post.title} image={post.image} youtubeEmbed={youtubeEmbed} postDetails={[{ title: "Published on", description: post.date }]} />
         <Content32 articleTitle={post.title} articleUrl={canonicalUrl}>
           {!hasInlineImages && post.image.src && <figure className="mb-8 w-full"><img loading="lazy" decoding="async" src={post.image.src} alt={post.image.alt || post.title} className="h-auto w-full" /></figure>}
-          {post.faq && post.faq.length > 0 && !post.logoRoster && <section aria-label="Common questions" className="mt-12 pt-8">
-            {post.faq.map((item) => <div key={item.question} className="mt-6"><h3>{item.question}</h3><p>{item.answer}</p>{item.image && <figure className="my-8 w-full"><img loading="lazy" decoding="async" src={item.image.src} alt={item.image.alt} width={item.image.width} height={item.image.height} className="h-auto w-full" /></figure>}</div>)}
-          </section>}
           {articleIntro && <div dangerouslySetInnerHTML={{ __html: articleIntro }} />}
           <div dangerouslySetInnerHTML={{ __html: articleBody }} />
           {tool && (
@@ -272,18 +281,19 @@ export const BlogPostPage = () => {
               <TextLink href={tool.href}>{tool.label}</TextLink>
             </aside>
           )}
-          {post.faq && post.faq.length > 0 && post.logoRoster && <section aria-labelledby="faq" className="mt-12">
+          {post.faq && post.faq.length > 0 && <section aria-labelledby="faq" className="mt-12">
             <h2 id="faq">Frequently asked questions</h2>
-            {post.faq.map((item) => <div key={item.question} className="mt-6"><h3>{item.question}</h3><p>{item.answer}</p></div>)}
+            {post.faq.map((item) => <div key={item.question} className="mt-6"><h3>{item.question}</h3><p>{item.answer}</p>{item.image && <figure className="my-8 w-full"><img loading="lazy" decoding="async" src={item.image.src} alt={item.image.alt} width={item.image.width} height={item.image.height} className="h-auto w-full" /></figure>}</div>)}
           </section>}
+          <RelatedServiceCard service={service} />
           <AuthorNote />
         </Content32>
-        <SelectedWork selectedWorkSlugs={post.selectedWorkSlugs ?? (industryPosts[post.slug] ? [industryPosts[post.slug].work] : undefined)} />
+        <SelectedWork selectedWorkSlugs={post.selectedWorkSlugs ?? [industryPosts[post.slug]?.work ?? service.workSlug]} />
         {industryPosts[post.slug]
-          ? <Cta17 heading={industryPosts[post.slug].heading} description={industryPosts[post.slug].description} buttons={[industryPosts[post.slug].button, { title: "Book a call", href: "/start" }]} />
+          ? <Cta17 heading={industryPosts[post.slug].heading} description={industryPosts[post.slug].description} />
           : startupPostSlugs.has(post.slug)
-          ? <Cta17 heading="Building a SaaS or AI startup?" description="I design and build startup websites that explain the product fast and turn visitors into demos." buttons={[{ title: "See SaaS web design", href: "/saas-web-design" }, { title: "Book a call", href: "/start" }]} />
-          : <Cta17 />}
+          ? <Cta17 heading="Building a SaaS or AI startup?" description="I design and build startup websites that explain the product fast and turn visitors into demos." />
+          : <Cta17 heading={service.ctaHeading} description={service.ctaDescription} />}
       </main>
       <Footer15 logo={{ url: "/", src: "/ebaq-mark-one-color.svg", alt: "Ebaq Design" }} />
     </div>

@@ -5,7 +5,7 @@ import { clientLogoClass, type ClientLogoScale } from "../clientLogo";
 import { RxChevronLeft, RxChevronRight } from "react-icons/rx";
 
 type Testimonial = { quote: string; logo?: { src: string; alt?: string; scale?: ClientLogoScale; className?: string }; logoText?: string; avatar: { src: string; alt?: string }; name: string; position: string };
-const testimonialCaseStudies: Record<string, string> = {
+export const testimonialCaseStudies: Record<string, string> = {
   "Lakshita Chhikara": "next-dimension", "Karim Zitouni": "elevate",
   "Pavel Bulkiewicz": "medihuanna", "Darla Powell": "wingnut",
   "Alan Rudt": "brevidee", "Chris Nixon": "airport-executive",

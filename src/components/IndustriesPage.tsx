@@ -151,7 +151,7 @@ export const IndustriesPage = () => {
       )}
 
       <Faq4 tagline="FAQs" heading="Questions about industries" questions={faqs.map(({ question, answer }) => ({ title: question, answer }))} />
-      <Cta17 heading="Don’t see your industry?" description="Book a 15-minute call. Tell me about your market and I’ll tell you how I would approach it." />
+      <Cta17 heading="Don’t see your industry?" description="Tell me about your market and I’ll walk you through how I would approach it." />
     </main>
     <Footer15 logo={{ url: "/", src: "/ebaq-mark-one-color.svg", alt: "Ebaq Design" }} />
   </div>

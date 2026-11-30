@@ -28,7 +28,6 @@ import { Cta17 } from "./Cta17";
 import { Faq4 } from "./Faq4";
 import { Footer15 } from "./Footer15";
 import { Navbar16 } from "./Navbar16";
-import { ToolReading } from "./ToolReading";
 
 const pageUrl = `${siteUrl}/tools/creative-brief-generator`;
 const pageTitle = "Creative Brief Generator: Build a Brand & Design Brief in 60s | Ebaq Design";
@@ -1045,15 +1044,8 @@ export const CreativeBriefGeneratorPage = () => {
           </div>
         </section>
 
-        <ToolReading
-          links={[
-            { label: "Design cost calculator", href: "/tools/design-cost-calculator" },
-            { label: "Brand grader", href: "/tools/brand-grader" },
-            { label: "Branding glossary", href: "/glossary" },
-          ]}
-        />
         <Faq4 tagline="FAQs" heading="Creative brief questions" questions={faqs.map(({ question, answer }) => ({ title: question, answer }))} />
-        <Cta17 heading="Ready to turn your brief into a brand?" description="Book a 15-minute call. We confirm scope, weeks, and a fixed price before work starts." />
+        <Cta17 heading="Ready to turn your brief into a brand?" description="We’ll confirm your scope, timeline, and fixed price before work starts." />
       </main>
       <Footer15 logo={{ url: "/", src: "/ebaq-mark-one-color.svg", alt: "Ebaq Design" }} />
     </div>

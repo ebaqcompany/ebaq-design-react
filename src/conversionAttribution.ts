@@ -25,19 +25,19 @@ export async function requestBookingToken(entry: 'contact' | 'embed') {
 
 export function installConversionAttribution() {
   if (navigator.doNotTrack === '1' || (navigator as Navigator & { globalPrivacyControl?: boolean }).globalPrivacyControl) return;
+  const params = new URLSearchParams(location.search);
+  const campaign = Object.fromEntries(['utm_source', 'utm_medium', 'utm_campaign']
+    .map(name => [name, campaignLabel(params.get(name), name)])
+    .filter(([, value]) => value));
   try {
     const stored = JSON.parse(sessionStorage.getItem(key) || 'null') as Context | null;
-    if (stored && Date.now() - stored.at < 86400000) context = stored;
-    else throw new Error('New session context');
-  } catch {
+    // Explicit campaign tags start a new visit even when the browser reuses a tab.
+    if (stored && Date.now() - stored.at < 86400000 && Object.keys(campaign).length === 0) context = stored;
+  } catch { /* Storage may be unavailable or contain an invalid value. */ }
+  if (!context) {
     let referrer = '';
     try { referrer = new URL(document.referrer).origin; } catch { /* direct visit */ }
-    const params = new URLSearchParams(location.search);
-    context = { at: Date.now(), landing: publicPath(location.pathname), referrer,
-      campaign: Object.fromEntries(['utm_source', 'utm_medium', 'utm_campaign']
-        .map(name => [name, campaignLabel(params.get(name), name)])
-        .filter(([, value]) => value)),
-    };
+    context = { at: Date.now(), landing: publicPath(location.pathname), referrer, campaign };
     try { sessionStorage.setItem(key, JSON.stringify(context)); } catch { /* storage disabled: current-page attribution still works */ }
   }
   const decorate = (event: Event) => {

@@ -85,7 +85,7 @@ export const PricingPage = () => (
         ]}
       />
       <Faq4 tagline="FAQs" heading="Pricing questions" questions={faqs.map(({ question, answer }) => ({ title: question, answer }))} />
-      <Cta17 heading="Ready to plan your weeks?" description="Book a 15-minute call. You'll leave with a scope, a week count, and a fixed total." />
+      <Cta17 heading="Ready to plan your weeks?" description="Leave with a clear scope, timeline, and fixed total before work begins." />
     </main>
     <Footer15 logo={{ url: "/", src: "/ebaq-mark-one-color.svg", alt: "Ebaq Design" }} />
   </div>

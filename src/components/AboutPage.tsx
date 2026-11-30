@@ -51,7 +51,7 @@ export const AboutPage = () => <div className="relative bg-white">
     <WhoIWorkWith />
 
     <ServiceTestimonialOptions autoPlay />
-    <Cta17 heading="Need a senior creative partner?" description="Tell me what you’re launching, changing, or trying to make clearer. I’ll recommend the most effective way to move it forward." />
+    <Cta17 heading="Need a senior creative partner?" description="Tell me what you’re launching or refining and I’ll recommend the best way forward." />
   </main>
   <Footer15 logo={{ url: "/", src: "/ebaq-mark-one-color.svg", alt: "Ebaq Design" }} />
 </div>;
