@@ -1,5 +1,20 @@
 [
   {
+    "slug": "insurance-logos",
+    "url": "/blog/insurance-logos",
+    "title": "27 Insurance Logos Explained",
+    "description": "27 insurance logos explained by a brand designer: State Farm, Allstate, Travelers, Allianz, AXA, MetLife, Lemonade, Root, Oscar and more, with notes on the symbols, type and colour behind each one.",
+    "category": "Logo Design",
+    "categorySlug": "logo-design",
+    "readTime": "12 min read",
+    "date": "Nov 30, 2026",
+    "image": {
+      "src": "/images/blog/insurance-logos/cover-collage.webp",
+      "alt": "Insurance Logos cover collage with a Farmers Insurance office sign",
+      "thumbnail": "/images/blog/insurance-logos/cover-collage-768w.webp"
+    }
+  },
+  {
     "slug": "eagle-logos",
     "url": "/blog/eagle-logos",
     "title": "26 Eagle Logos Explained",

@@ -1,0 +1,27 @@
+state-farm|State Farm|State_Farm
+geico|GEICO|GEICO
+progressive|Progressive|Progressive_Corporation
+allstate|Allstate|Allstate
+liberty-mutual|Liberty Mutual|Liberty_Mutual
+farmers|Farmers Insurance|Farmers_Insurance_Group
+travelers|Travelers|The_Travelers_Companies
+the-hartford|The Hartford|The_Hartford
+usaa|USAA|USAA
+allianz|Allianz|Allianz
+axa|AXA|AXA
+zurich|Zurich|Zurich_Insurance_Group
+generali|Generali|Assicurazioni_Generali
+chubb|Chubb|Chubb_Limited
+metlife|MetLife|MetLife
+prudential|Prudential|Prudential_Financial
+aflac|Aflac|Aflac
+aviva|Aviva|Aviva
+lemonade|Lemonade|Lemonade,_Inc.
+root|Root Insurance|Root,_Inc.
+hippo|Hippo|Hippo_(insurance)
+oscar-health|Oscar Health|Oscar_Health
+next-insurance|NEXT Insurance|Next_Insurance
+ethos|Ethos|Ethos_Technologies
+policygenius|Policygenius|Policygenius
+cigna|Cigna|Cigna
+humana|Humana|Humana

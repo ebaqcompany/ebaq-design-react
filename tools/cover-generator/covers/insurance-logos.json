@@ -1,0 +1,29 @@
+{
+  "layout": "collage",
+  "title": "Insurance Logos",
+  "category": "",
+  "seed": "insurance-logos-psa76",
+  "style": "overlap",
+  "ground": "auto",
+  "hero": "auto",
+  "titleStyle": "strips",
+  "titlePos": "center",
+  "imageMode": "auto",
+  "logoStyle": "bare",
+  "noteTone": "lavender",
+  "tweaks": {
+    "photo-0": {
+      "scale": 1.6
+    }
+  },
+  "extras": [],
+  "kicker": false,
+  "decor": false,
+  "mat": false,
+  "plain": false,
+  "footer": false,
+  "grain": true,
+  "images": [
+    "/tools/cover-generator/assets/insurance-logos/farmers-insurance-office-eugene.jpg"
+  ]
+}
