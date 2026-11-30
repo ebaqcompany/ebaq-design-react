@@ -1,5 +1,20 @@
 [
   {
+    "slug": "square-logos",
+    "url": "/blog/square-logos",
+    "title": "27 Square Logos Explained",
+    "description": "27 famous square logos explained by a brand designer: Microsoft, LinkedIn, Instagram, Supreme, Gap, Uniqlo, LEGO, BBC, American Express, Chase and more, with notes on why the square works.",
+    "category": "Logo Design",
+    "categorySlug": "logo-design",
+    "readTime": "12 min read",
+    "date": "Nov 30, 2026",
+    "image": {
+      "src": "/images/blog/square-logos/cover-collage.webp",
+      "alt": "Square Logos cover: the red Supreme box logo sign outside the Supreme store in Tokyo, in a collage on a blue grid",
+      "thumbnail": "/images/blog/square-logos/cover-collage-768w.webp"
+    }
+  },
+  {
     "slug": "insurance-logos",
     "url": "/blog/insurance-logos",
     "title": "27 Insurance Logos Explained",
