@@ -20,6 +20,10 @@ import { TextLink } from "./TextLink";
 import { relatedTool } from "../data/relatedTools";
 import { relatedService } from "../data/relatedServices";
 import { RelatedServiceCard } from "./RelatedServiceCard";
+import { BrandCostChart } from "./BrandCostChart";
+
+// Interactive charts are placed in article HTML with an empty marker: <div data-embed="brand-cost-chart"></div>
+const EMBED_SPLIT = /<div data-embed="brand-cost-chart"><\/div>/;
 
 const escapeHtml = (value: string) => value.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const siteUrl = "https://www.ebaqdesign.com";
@@ -272,7 +276,7 @@ export const BlogPostPage = () => {
         <Content32 articleTitle={post.title} articleUrl={canonicalUrl}>
           {!hasInlineImages && post.image.src && <figure className="mb-8 w-full"><img loading="lazy" decoding="async" src={post.image.src} alt={post.image.alt || post.title} className="h-auto w-full" /></figure>}
           {articleIntro && <div dangerouslySetInnerHTML={{ __html: articleIntro }} />}
-          <div dangerouslySetInnerHTML={{ __html: articleBody }} />
+          {articleBody.split(EMBED_SPLIT).map((part, index, all) => <div key={index} className="contents">{part && <div dangerouslySetInnerHTML={{ __html: part }} />}{index < all.length - 1 && <BrandCostChart />}</div>)}
           {tool && (
             <aside aria-label="Related tool" className="mt-12 rounded-xl border border-brand-primary/30 bg-white p-6 md:p-8">
               <p className="mb-2 font-mono text-sm uppercase tracking-wide text-brand-primary">Free tool</p>
