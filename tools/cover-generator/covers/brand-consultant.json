@@ -1,0 +1,30 @@
+{
+  "layout": "collage",
+  "title": "Brand Consultant",
+  "category": "",
+  "seed": "brand-consultant-nl1qb",
+  "style": "overlap",
+  "ground": "auto",
+  "hero": "auto",
+  "titleStyle": "strips",
+  "titlePos": "center",
+  "imageMode": "auto",
+  "logoStyle": "bare",
+  "noteTone": "almond",
+  "tweaks": {
+    "dots": {
+      "hidden": true
+    }
+  },
+  "extras": [],
+  "kicker": false,
+  "decor": false,
+  "mat": false,
+  "plain": false,
+  "footer": false,
+  "grain": true,
+  "images": [
+    "/tools/cover-generator/assets/brand-consultant/arek-researching-strategy.jpg",
+    "/tools/cover-generator/assets/brand-consultant/arek-at-desk.jpg"
+  ]
+}

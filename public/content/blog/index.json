@@ -1,5 +1,20 @@
 [
   {
+    "slug": "brand-consultant",
+    "url": "/blog/brand-consultant",
+    "title": "What a Brand Consultant Does",
+    "description": "What a brand consultant does, what they deliver, what they cost and when to hire one, with real published prices from $3,000 to $100,000 and the questions to ask first.",
+    "category": "Branding",
+    "categorySlug": "branding",
+    "readTime": "8 min read",
+    "date": "Dec 1, 2026",
+    "image": {
+      "src": "/images/blog/brand-consultant/cover-collage.webp",
+      "alt": "Brand Consultant cover: Arek Dvornechuck reviewing brand strategy printouts and working at his studio desk, in a collage on a blue grid",
+      "thumbnail": "/images/blog/brand-consultant/cover-collage-768w.webp"
+    }
+  },
+  {
     "slug": "square-logos",
     "url": "/blog/square-logos",
     "title": "27 Square Logos Explained",
