@@ -1,0 +1,25 @@
+{
+  "layout": "collage",
+  "title": "Brand vs Branding vs Brand Identity",
+  "category": "",
+  "seed": "branding-brand-identity-a1",
+  "style": "overlap",
+  "ground": "auto",
+  "hero": "auto",
+  "titleStyle": "strips",
+  "titlePos": "center",
+  "imageMode": "auto",
+  "logoStyle": "bare",
+  "noteTone": "almond",
+  "extras": [],
+  "kicker": false,
+  "decor": false,
+  "mat": false,
+  "plain": false,
+  "footer": false,
+  "grain": true,
+  "images": [
+    "/tools/cover-generator/assets/branding-brand-identity/orbio-logos.webp",
+    "/tools/cover-generator/assets/branding-brand-identity/orbio-type-scale.webp"
+  ]
+}

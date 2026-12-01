@@ -1,5 +1,20 @@
 [
   {
+    "slug": "branding-brand-identity",
+    "url": "/blog/branding-brand-identity",
+    "title": "Brand vs Branding vs Brand Identity",
+    "description": "Brand is what people feel, branding is the work you do, and brand identity is what people see. Clear definitions, how they differ from brand image and brand strategy, and a real example.",
+    "category": "Brand Strategy",
+    "categorySlug": "brand-strategy",
+    "readTime": "8 min read",
+    "date": "Dec 1, 2026",
+    "image": {
+      "src": "/images/blog/branding-brand-identity/cover-collage.webp",
+      "alt": "Collage cover for Brand vs Branding vs Brand Identity with Orbio logo lockups and type scale from a real brand identity",
+      "thumbnail": "/images/blog/branding-brand-identity/cover-collage-768w.webp"
+    }
+  },
+  {
     "slug": "competitive-brand-analysis",
     "url": "/blog/competitive-brand-analysis",
     "title": "How to Do a Competitive Brand Analysis",
@@ -1474,20 +1489,6 @@
       "src": "/images/blog/brand-voice/cover-collage.webp",
       "alt": "7 Brand Voice Examples",
       "thumbnail": "/images/blog/brand-voice/cover-collage-768w.webp"
-    }
-  },
-  {
-    "slug": "branding-brand-identity",
-    "url": "/blog/branding-brand-identity",
-    "title": "Brand vs Branding vs Identity",
-    "description": "Understand the difference between brand, branding, and identity in 2026. Clear definitions and how they work together.",
-    "category": "Brand Strategy",
-    "categorySlug": "brand-strategy",
-    "readTime": "10 min read",
-    "date": "Jan 27, 2026",
-    "image": {
-      "src": "/images/blog/branding-brand-identity/brand-branding-brandidentity-1600.webp",
-      "alt": "Brand vs Branding vs Identity"
     }
   },
   {
