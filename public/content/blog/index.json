@@ -1,5 +1,20 @@
 [
   {
+    "slug": "competitive-brand-analysis",
+    "url": "/blog/competitive-brand-analysis",
+    "title": "How to Do a Competitive Brand Analysis",
+    "description": "How to do a competitive brand analysis in eight steps: pick rivals, compare positioning, message, look and proof, check AI search, and find the position nobody owns. With a template and real examples.",
+    "category": "Brand Strategy",
+    "categorySlug": "brand-strategy",
+    "readTime": "8 min read",
+    "date": "Dec 1, 2026",
+    "image": {
+      "src": "/images/blog/competitive-brand-analysis/cover-collage.webp",
+      "alt": "Competitive Brand Analysis cover: Ramp vs Brex and Linear vs Jira homepage comparisons in a collage on a blue grid",
+      "thumbnail": "/images/blog/competitive-brand-analysis/cover-collage-768w.webp"
+    }
+  },
+  {
     "slug": "brand-consultant",
     "url": "/blog/brand-consultant",
     "title": "What a Brand Consultant Does",

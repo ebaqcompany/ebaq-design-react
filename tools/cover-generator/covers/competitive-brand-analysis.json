@@ -1,0 +1,25 @@
+{
+  "layout": "collage",
+  "title": "Competitive Brand Analysis",
+  "category": "",
+  "seed": "competitive-brand-analysis-5i1ch",
+  "style": "overlap",
+  "ground": "auto",
+  "hero": "auto",
+  "titleStyle": "strips",
+  "titlePos": "center",
+  "imageMode": "auto",
+  "logoStyle": "bare",
+  "noteTone": "almond",
+  "extras": [],
+  "kicker": false,
+  "decor": false,
+  "mat": false,
+  "plain": false,
+  "footer": false,
+  "grain": true,
+  "images": [
+    "/tools/cover-generator/assets/competitive-brand-analysis/ramp-vs-brex.webp",
+    "/tools/cover-generator/assets/competitive-brand-analysis/linear-vs-jira.webp"
+  ]
+}
