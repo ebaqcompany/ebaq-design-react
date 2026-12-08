@@ -1055,6 +1055,7 @@ const allCaseStudies: CaseStudy[] = [
             kind: "video",
           },
           { src: "/case-study/aero-web-pro.webp", alt: "Aero website design" },
+          { src: "/case-study/aero/05-device-packaging.webp", alt: "Aero handheld breath-analysis sensor and rigid packaging" },
           { src: "/case-study/aero/06-misc.webp", alt: "Aero branded applications" },
           { src: "/case-study/aero/07-sign.webp", alt: "Aero environmental signage" },
           {
