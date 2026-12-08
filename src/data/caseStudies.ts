@@ -608,6 +608,7 @@ const allCaseStudies: CaseStudy[] = [
           { src: "/case-study/orbio/27-cup.webp", alt: "Hand holding a black Orbio coffee cup printed in orange: Humans run on coffee. Agents run on credit.", span: "half" },
           { src: "/case-study/orbio/20-tote.webp", alt: "Brass-gold Orbio tote bag with a marble head over a fading grid of zeros and ones and the serif wordmark", span: "half" },
           { src: "/case-study/orbio/26-tee-horae.webp", alt: "White Orbio T-shirt with a round Renaissance painting of four women dancing around a marble orb, ringed by the words Every model within reach" },
+          { src: "/case-study/orbio/29-architectural-plaque.webp", alt: "Chamfered matte obsidian stone architectural entrance plaque mounted on sunlit neoclassical limestone with the Orbio ringed orb and flared serif wordmark in raised brushed brass" },
         ],
       },
     ],
