@@ -1,5 +1,35 @@
 [
   {
+    "slug": "trade-show-booth-design",
+    "url": "/blog/trade-show-booth-design",
+    "title": "22 Best Trade Show Booth Design Examples and Ideas",
+    "description": "See 22 trade show booth design examples, from compact modular stands to immersive exhibits, plus a graphic design checklist and vendor handoff guide.",
+    "category": "Branding",
+    "categorySlug": "branding",
+    "readTime": "15 min read",
+    "date": "Dec 11, 2026",
+    "image": {
+      "src": "/images/blog/trade-show-booth-design/trade-show-booth-design-cover.webp",
+      "thumbnail": "/images/blog/trade-show-booth-design/trade-show-booth-design-cover-768w.webp",
+      "alt": "Illustration of a cyan and white trade show booth with two graphic walls and a counter"
+    }
+  },
+  {
+    "slug": "furniture-logos",
+    "url": "/blog/furniture-logos",
+    "title": "36 Furniture Logos Explained",
+    "description": "36 furniture logos explained by a brand designer: Vitra, Herman Miller, Knoll, Fritz Hansen, IKEA, Crate & Barrel, Article, Burrow, Floyd and more, with notes on the type, colour and details behind each one.",
+    "category": "Logo Design",
+    "categorySlug": "logo-design",
+    "readTime": "14 min read",
+    "date": "Dec 11, 2026",
+    "image": {
+      "src": "/images/blog/furniture-logos/furniture-logos-hero.webp",
+      "alt": "A furniture design fair aisle with white exhibitor booths for Vitra, Herman Miller, Knoll, Fritz Hansen, Cassina, Muuto, Gubi, String and Artek, each showing a designer chair or sofa on an oak plinth",
+      "thumbnail": "/images/blog/furniture-logos/furniture-logos-hero-768w.webp"
+    }
+  },
+  {
     "slug": "branding-brand-identity",
     "url": "/blog/branding-brand-identity",
     "title": "Brand vs Branding vs Brand Identity",
