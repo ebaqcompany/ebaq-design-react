@@ -1,5 +1,20 @@
 [
   {
+    "slug": "design-subscription-services",
+    "url": "/blog/design-subscription-services",
+    "title": "15 Design Subscription Services, Honestly Reviewed",
+    "description": "An honest look at design subscriptions like Kimp, Design Pickle, Penji and ManyPixels: what unlimited really means, who does the work, and when it makes sense.",
+    "category": "Branding",
+    "categorySlug": "branding",
+    "readTime": "16 min read",
+    "date": "Dec 11, 2026",
+    "image": {
+      "src": "/images/blog/design-subscription-services/cover-collage.webp",
+      "alt": "Design subscription services cover collage with studio pricing pages",
+      "thumbnail": "/images/blog/design-subscription-services/cover-collage-768w.webp"
+    }
+  },
+  {
     "slug": "trade-show-booth-design",
     "url": "/blog/trade-show-booth-design",
     "title": "22 Best Trade Show Booth Design Examples and Ideas",
@@ -404,21 +419,6 @@
       "src": "/images/blog/veterinary-logos/cover-collage.webp",
       "alt": "Vet and Pet Logos cover collage with the Banfield Pet Hospital sign on a clinic in Brentwood, Tennessee",
       "thumbnail": "/images/blog/veterinary-logos/cover-collage-768w.webp"
-    }
-  },
-  {
-    "slug": "design-subscription-services",
-    "url": "/blog/design-subscription-services",
-    "title": "12 Design Subscription Services",
-    "description": "12 design subscription studios and solo designers with prices checked on their own sites, from Awesomic at $1,799 a month to Designjoy and Makeover Studio, plus how to choose.",
-    "category": "Branding",
-    "categorySlug": "branding",
-    "readTime": "14 min read",
-    "date": "Nov 23, 2026",
-    "image": {
-      "src": "/images/blog/design-subscription-services/cover-collage.webp",
-      "alt": "Design subscription services cover collage with studio pricing pages",
-      "thumbnail": "/images/blog/design-subscription-services/cover-collage-768w.webp"
     }
   },
   {
