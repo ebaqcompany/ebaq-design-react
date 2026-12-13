@@ -1,0 +1,58 @@
+{
+  "layout": "collage",
+  "title": "Furniture Logos",
+  "category": "",
+  "seed": "furniture-logos-editorial",
+  "style": "overlap",
+  "ground": "blue",
+  "titleStyle": "strips",
+  "titlePos": "center",
+  "imageMode": "color",
+  "logoStyle": "bare",
+  "noteTone": "lavender",
+  "kicker": false,
+  "footer": false,
+  "decor": false,
+  "grain": true,
+  "plain": false,
+  "mat": false,
+  "tweaks": {},
+  "extras": [],
+  "images": [
+    "/public/images/blog/furniture-logos/furniture-logos-hero.webp",
+    "/public/images/blog/furniture-logos/furniture-logos-01-design-icons.webp"
+  ],
+  "place": {
+    "photo-0": {
+      "x": 0.32,
+      "y": 0.33,
+      "w": 0.49,
+      "rot": -0.024
+    },
+    "photo-1": {
+      "x": 0.72,
+      "y": 0.69,
+      "w": 0.43,
+      "rot": 0.025
+    },
+    "sheet-paper": {
+      "x": 0.33,
+      "y": 0.68,
+      "w": 0.32
+    },
+    "sheet-noise": {
+      "x": 0.68,
+      "y": 0.26,
+      "w": 0.31
+    },
+    "sheet-strip": {
+      "x": 0.52,
+      "y": 0.52,
+      "w": 0.09
+    },
+    "dots": {
+      "x": 0.86,
+      "y": 0.21
+    }
+  }
+}

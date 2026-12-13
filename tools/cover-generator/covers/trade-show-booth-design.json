@@ -1,0 +1,58 @@
+{
+  "layout": "collage",
+  "title": "Trade Show Booth Design",
+  "category": "",
+  "seed": "trade-show-booth-design-editorial",
+  "style": "overlap",
+  "ground": "blue",
+  "titleStyle": "strips",
+  "titlePos": "center",
+  "imageMode": "color",
+  "logoStyle": "bare",
+  "noteTone": "lavender",
+  "kicker": false,
+  "footer": false,
+  "decor": false,
+  "grain": true,
+  "plain": false,
+  "mat": false,
+  "tweaks": {},
+  "extras": [],
+  "images": [
+    "/tools/cover-generator/assets/trade-show-booth-design/booth-isometric.svg",
+    "/tools/cover-generator/assets/trade-show-booth-design/booth-elevation.svg"
+  ],
+  "place": {
+    "photo-0": {
+      "x": 0.28,
+      "y": 0.32,
+      "w": 0.4,
+      "rot": -0.032
+    },
+    "photo-1": {
+      "x": 0.735,
+      "y": 0.68,
+      "w": 0.36,
+      "rot": 0.032
+    },
+    "sheet-paper": {
+      "x": 0.37,
+      "y": 0.71,
+      "w": 0.38
+    },
+    "sheet-noise": {
+      "x": 0.63,
+      "y": 0.25,
+      "w": 0.33
+    },
+    "sheet-strip": {
+      "x": 0.52,
+      "y": 0.52,
+      "w": 0.1
+    },
+    "dots": {
+      "x": 0.87,
+      "y": 0.19
+    }
+  }
+}
