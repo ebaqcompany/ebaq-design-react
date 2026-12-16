@@ -19,7 +19,6 @@ import { Portfolio16Project, type Portfolio16ProjectProps } from "./Portfolio16"
 import { TextLink } from "./TextLink";
 import { relatedTool } from "../data/relatedTools";
 import { relatedService } from "../data/relatedServices";
-import { RelatedServiceCard } from "./RelatedServiceCard";
 import { BrandCostChart } from "./BrandCostChart";
 
 // Interactive charts are placed in article HTML with an empty marker: <div data-embed="brand-cost-chart"></div>
@@ -289,7 +288,6 @@ export const BlogPostPage = () => {
             <h2 id="faq">Frequently asked questions</h2>
             {post.faq.map((item) => <div key={item.question} className="mt-6"><h3>{item.question}</h3><p>{item.answer}</p>{item.image && <figure className="my-8 w-full"><img loading="lazy" decoding="async" src={item.image.src} alt={item.image.alt} width={item.image.width} height={item.image.height} className="h-auto w-full" /></figure>}</div>)}
           </section>}
-          <RelatedServiceCard service={service} />
           <AuthorNote />
         </Content32>
         <SelectedWork selectedWorkSlugs={post.selectedWorkSlugs ?? [industryPosts[post.slug]?.work ?? service.workSlug]} />
