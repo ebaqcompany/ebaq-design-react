@@ -19,9 +19,9 @@
   "footer": false,
   "grain": true,
   "images": [
+    "/tools/cover-generator/assets/design-subscription-services/design-hour-cost-chart.png",
     "/tools/cover-generator/assets/design-subscription-services/designjoy-pricing.png",
     "/tools/cover-generator/assets/design-subscription-services/awesomic-pricing.png",
-    "/tools/cover-generator/assets/design-subscription-services/paisana-house-pricing.png",
-    "/tools/cover-generator/assets/design-subscription-services/makeover-studio-pricing.png"
+    "/tools/cover-generator/assets/design-subscription-services/paisana-house-pricing.png"
   ]
 }
