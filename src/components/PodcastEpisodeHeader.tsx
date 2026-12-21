@@ -15,7 +15,7 @@ export const PodcastEpisodeHeader = ({ episode }: { episode: PodcastEpisode }) =
               <BiLeftArrowAlt className="size-4 shrink-0" aria-hidden="true" />
               <span>Podcast</span>
             </Link>
-            <p className="rounded-full border border-black/20 px-3 py-1 text-sm font-normal text-black/70">Episode {episode.episodeNumber}</p>
+            {episode.episodeNumber ? <p className="rounded-full border border-black/20 px-3 py-1 text-sm font-normal text-black/70">Episode {episode.episodeNumber}</p> : null}
           </div>
           <h1>{episode.title}</h1>
           <p className="mt-5 rounded-full border border-black/20 px-3 py-1 text-sm font-normal md:mt-6">with {episode.guest}</p>

@@ -7,7 +7,7 @@ export type PodcastEpisodeSummary = {
   description: string;
   category: string;
   categorySlug: string;
-  episodeNumber: number;
+  episodeNumber?: number;
   guest: string;
   date: string;
   image: BlogImage;
