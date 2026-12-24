@@ -1,5 +1,20 @@
 [
   {
+    "slug": "startup-branding-agencies",
+    "url": "/blog/startup-branding-agencies",
+    "title": "11 Best Branding Agencies for Startups",
+    "description": "11 branding agencies for startups, from Bolder, The Branx and Second Eight to Pentagram, with locations, prices, timelines, past work and contact details.",
+    "category": "Brand Strategy",
+    "categorySlug": "brand-strategy",
+    "readTime": "13 min read",
+    "date": "Dec 24, 2026",
+    "image": {
+      "src": "/images/blog/startup-branding-agencies/cover-collage.webp",
+      "alt": "11 Best Branding Agencies for Startups",
+      "thumbnail": "/images/blog/startup-branding-agencies/cover-collage-768w.webp"
+    }
+  },
+  {
     "slug": "trade-show-booth-design",
     "url": "/blog/trade-show-booth-design",
     "title": "22 Best Trade Show Booth Design Examples",
@@ -192,21 +207,6 @@
       "src": "/images/blog/questions-to-ask-brand-designer/cover-collage.webp",
       "alt": "Collage of logo concepts on a studio wall, a strategy workshop and logo sketches, cover for Questions to Ask Before Hiring a Brand Designer",
       "thumbnail": "/images/blog/questions-to-ask-brand-designer/cover-collage-768w.webp"
-    }
-  },
-  {
-    "slug": "startup-branding-agencies",
-    "url": "/blog/startup-branding-agencies",
-    "title": "10 Best Branding Agencies for Startups",
-    "description": "10 branding agencies for startups, from Bolder, The Branx and Second Eight to Pentagram, with locations, prices, timelines, past work and contact details.",
-    "category": "Brand Strategy",
-    "categorySlug": "brand-strategy",
-    "readTime": "13 min read",
-    "date": "Nov 30, 2026",
-    "image": {
-      "src": "/images/blog/startup-branding-agencies/cover-collage.webp",
-      "alt": "10 Best Branding Agencies for Startups",
-      "thumbnail": "/images/blog/startup-branding-agencies/cover-collage-768w.webp"
     }
   },
   {
