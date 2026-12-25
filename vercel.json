@@ -1737,6 +1737,16 @@
       "statusCode": 302
     },
     {
+      "source": "/go/adobe-after-effects-tutorials",
+      "destination": "https://adobe.prf.hn/click/camref%3A1100lrfJw/destination%3Ahttps%3A%2F%2Fwww.adobe.com%2Flearn%2Fafter-effects",
+      "statusCode": 302
+    },
+    {
+      "source": "/go/adobe-font-proxima-nova",
+      "destination": "https://adobe.prf.hn/click/camref%3A1100lrfJw/destination%3Ahttps%3A%2F%2Ffonts.adobe.com%2Ffonts%2Fproxima-nova%2F",
+      "statusCode": 302
+    },
+    {
       "source": "/go/adobecc",
       "destination": "https://adobe.prf.hn/click/camref%3A1100lrfJw/destination%3Ahttps%3A%2F%2Fwww.adobe.com%2Fcreativecloud%2Fplans.html",
       "statusCode": 302
