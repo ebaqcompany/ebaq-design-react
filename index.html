@@ -40,21 +40,31 @@
   </head>
   <body>
     <div id="root"></div>
-    <!-- Google Analytics (GA4). Commands queue in dataLayer right away; gtag.js itself loads once the
-         page has finished loading, so it never competes with the page's own code. -->
+    <!-- Google Analytics (GA4): the original ebaqdesign.com web stream. Load asynchronously
+         immediately on the canonical production site, never on localhost or previews. -->
     <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-PP6620RJY1');
-      addEventListener('load', function () {
-        setTimeout(function () {
-          var script = document.createElement('script');
-          script.async = true;
-          script.src = 'https://www.googletagmanager.com/gtag/js?id=G-PP6620RJY1';
-          document.head.appendChild(script);
-        }, 2000);
-      });
+      (function () {
+        if (location.protocol !== 'https:' ||
+            !['www.ebaqdesign.com', 'ebaqdesign.com'].includes(location.hostname) ||
+            navigator.globalPrivacyControl === true || navigator.doNotTrack === '1') return;
+        var id = 'G-XHZN8PV43B';
+        window.dataLayer = window.dataLayer || [];
+        window.gtag = function () { window.dataLayer.push(arguments); };
+        window.gtag('js', new Date());
+        var referrer = '';
+        try {
+          var previous = new URL(document.referrer);
+          if (previous.protocol === 'http:' || previous.protocol === 'https:') referrer = previous.origin;
+        } catch (_) {}
+        window.gtag('config', id, {
+          page_location: location.origin + location.pathname,
+          page_referrer: referrer
+        });
+        var script = document.createElement('script');
+        script.async = true;
+        script.src = 'https://www.googletagmanager.com/gtag/js?id=' + id;
+        document.head.appendChild(script);
+      })();
     </script>
     <script type="module" src="/src/main.tsx"></script>
   </body>
