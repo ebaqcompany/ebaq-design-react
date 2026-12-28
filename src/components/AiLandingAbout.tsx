@@ -1,7 +1,7 @@
 import { Layout423Defaults } from "./Layout423";
 
 // Relume Layout 635 and Layout 235 adapted for the AI startup landing page.
-const defaultDescription = "I charge a flat $3,000 per week and work directly with you across branding, motion, and web. For example, we might build your identity one week, create motion the next, and start your website after that. We agree on scope and timing before work begins.";
+const defaultDescription = "I charge a flat $4,000 per week and work directly with you across branding, motion, and web. For example, we might build your identity one week, create motion the next, and start your website after that. We agree on scope and timing before work begins.";
 
 export const AiLandingAbout = ({ heading, description = defaultDescription, bookingHref }: { heading: string; description?: string; bookingHref?: string }) =>
   <section className="bg-brand-grid px-[5%] py-16 md:py-24 lg:py-28">

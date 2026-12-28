@@ -115,7 +115,7 @@ export const Layout527 = (props: Layout527Props) => {
 };
 
 export const Layout527Defaults: Props = {
-  heading: "$3k goes a long way. All this plus much more",
+  heading: "$4k goes a long way. All this plus much more",
   hoverLinks: [
     {
       url: "#",

@@ -146,17 +146,17 @@ export const AiHealthcareLanding = () => (
       <title>AI Healthcare Branding &amp; Website Design | Ebaq Design</title>
       <meta
         name="description"
-        content="Branding and websites for AI healthcare companies: logo, logo animation, brand guidelines, and an interactive website. Brand identity in one week, $3,000 flat."
+        content="Branding and websites for AI healthcare companies: logo, logo animation, brand guidelines, and an interactive website. Brand identity in one week, $4,000 flat."
       />
       <link rel="canonical" href={pageUrl} />
       <meta property="og:type" content="website" />
       <meta property="og:url" content={pageUrl} />
       <meta property="og:title" content="AI Healthcare Branding & Website Design | Ebaq Design" />
-      <meta property="og:description" content="Branding and websites for AI healthcare companies: logo, logo animation, brand guidelines, and an interactive website. Brand identity in one week, $3,000 flat." />
+      <meta property="og:description" content="Branding and websites for AI healthcare companies: logo, logo animation, brand guidelines, and an interactive website. Brand identity in one week, $4,000 flat." />
       <meta property="og:image" content={`${siteUrl}${ND}/website.webp`} />
       <meta name="twitter:card" content="summary_large_image" />
       <meta name="twitter:title" content="AI Healthcare Branding & Website Design | Ebaq Design" />
-      <meta name="twitter:description" content="Brand identity, logo animation, and websites for AI healthcare companies. One week, guaranteed, $3,000 flat." />
+      <meta name="twitter:description" content="Brand identity, logo animation, and websites for AI healthcare companies. One week, guaranteed, $4,000 flat." />
       {healthcareSchemas.map((schema) => (
         <script key={schema["@type"]} type="application/ld+json">{serializeJsonLd(schema)}</script>
       ))}
@@ -177,11 +177,11 @@ export const AiHealthcareLanding = () => (
       <PainPointsSection heading="In healthcare, the brand is the first proof" points={painPoints} />
       <DeliverablesSection
         heading="Everything an AI health company needs to launch"
-        description="One designer, one flat weekly rate. Your brand identity is delivered in one week, guaranteed, for $3,000. The website follows: a week of design in Figma, then one or two weeks of development at the same rate, depending on the page count."
+        description="One designer, one flat weekly rate. Your brand identity is delivered in one week, guaranteed, for $4,000. The website follows: a week of design in Figma, then one or two weeks of development at the same rate, depending on the page count."
         items={deliverables}
       />
       <div id="next-dim">
-        <Layout350Preview eyebrow="NextDim case study" heading="$3k goes a long way. All this plus much more" items={ndPreview} />
+        <Layout350Preview eyebrow="NextDim case study" heading="$4k goes a long way. All this plus much more" items={ndPreview} />
       </div>
       <IndustryTestimonial
         compact

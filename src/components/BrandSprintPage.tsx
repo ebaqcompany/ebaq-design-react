@@ -16,8 +16,8 @@ import { buildBreadcrumbSchema, serializeJsonLd } from "../content/structuredDat
 // The flagship offer on its own page. Every price, guarantee and deliverable comes from siteFacts,
 // and the week's stages repeat the wording already used on the homepage and service pages.
 const pageUrl = `${siteUrl}/brand-sprint`;
-const title = "Brand Sprint: Brand Identity in One Week, $3,000 | Ebaq Design";
-const description = "The Brand Sprint is a complete brand identity or rebrand delivered in one week, guaranteed, for a flat $3,000. See what you get and how the week runs.";
+const title = "Brand Sprint: Brand Identity in One Week, $4,000 | Ebaq Design";
+const description = "The Brand Sprint is a complete brand identity or rebrand delivered in one week, guaranteed, for a flat $4,000. See what you get and how the week runs.";
 
 const weekSteps = [
   { heading: "01", title: "Book a call", description: "We discuss your business, what you need, and your timing. We confirm the deliverables, start date, feedback schedule, and total before you book." },
@@ -28,7 +28,7 @@ const weekSteps = [
 ];
 
 const sprintQuestions = new Set([
-  "Is the $3,000 per week or per project?",
+  "Is the $4,000 per week or per project?",
   "Is the one-week timeline guaranteed?",
   "What do I get in the one-week Brand Sprint?",
   "What if I don't like the first concepts?",
@@ -63,8 +63,8 @@ const schemas = [
 export const BrandSprintPage = () => (
   <div className="relative bg-white">
     <Helmet>
-      <title>Brand Sprint: Brand Identity in One Week, $3,000 | Ebaq Design</title>
-      <meta name="description" content="The Brand Sprint is a complete brand identity or rebrand delivered in one week, guaranteed, for a flat $3,000. See what you get and how the week runs." />
+      <title>Brand Sprint: Brand Identity in One Week, $4,000 | Ebaq Design</title>
+      <meta name="description" content="The Brand Sprint is a complete brand identity or rebrand delivered in one week, guaranteed, for a flat $4,000. See what you get and how the week runs." />
       <link rel="canonical" href={pageUrl} />
       <meta property="og:type" content="website" />
       <meta property="og:url" content={pageUrl} />

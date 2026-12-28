@@ -17,12 +17,12 @@ export const ServicesPage = () => (
   <div className="relative bg-white">
     <Helmet>
       <title>Graphic Design Services NYC: Branding, Logo & Web | Ebaq Design</title>
-      <meta name="description" content="Branding Expert in NYC: brand strategy, logo design, brand design, web design, Framer and Webflow development, and motion. $3,000/week." />
+      <meta name="description" content="Branding Expert in NYC: brand strategy, logo design, brand design, web design, Framer and Webflow development, and motion. $4,000/week." />
       <link rel="canonical" href={pageUrl} />
       <meta property="og:type" content="website" />
       <meta property="og:url" content={pageUrl} />
       <meta property="og:title" content="Graphic Design Services NYC: Branding, Logo & Web | Ebaq Design" />
-      <meta property="og:description" content="Branding Expert in NYC: brand strategy, logo design, brand design, web design, Framer and Webflow development, and motion. $3,000/week." />
+      <meta property="og:description" content="Branding Expert in NYC: brand strategy, logo design, brand design, web design, Framer and Webflow development, and motion. $4,000/week." />
       <script type="application/ld+json">
         {JSON.stringify({
           "@context": "https://schema.org",
@@ -68,7 +68,7 @@ export const ServicesPage = () => (
       <Comparison
         heading={"Agency-level work,\nwithout the agency invoice"}
         rows={[
-          { left: "$3,000 per week, flat", right: "$25k–$100k+ per project" },
+          { left: "$4,000 per week, flat", right: "$25k–$100k+ per project" },
           { left: "Brand identity in 1 week, guaranteed", right: "3–9 months or more" },
           { left: "Total agreed before work starts", right: "Estimates that grow" },
           { left: "Revisions within agreed scope", right: "Change orders" },

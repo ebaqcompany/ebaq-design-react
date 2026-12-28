@@ -88,7 +88,7 @@ const config: IndustryLandingConfig = {
   faq: {
     heading: "Questions luxury\nbrand owners ask",
     items: [
-      { question: "How much does luxury branding cost?", answer: "$3,000 per week, flat. A scoped brand identity or rebrand is delivered in one week for $3,000, guaranteed. Additional work is scoped separately at the same weekly rate, or a month booked upfront is $10,000. Scope, timing, and total are agreed before booking, and payment is upfront." },
+      { question: "How much does luxury branding cost?", answer: "$4,000 per week, flat. A scoped brand identity or rebrand is delivered in one week for $4,000, guaranteed. Additional work is scoped separately at the same weekly rate, or a month booked upfront is $15,000. Scope, timing, and total are agreed before booking, and payment is upfront." },
       { question: "What does the identity include?", answer: "The agreed Brand Sprint includes logo concepts and final variations, colors, typography, guidelines, logo animation, and agreed launch assets. Revisions within scope and editable source files are included. We confirm deliverables before starting." },
       { question: "Have you designed a premium brand before?", answer: "Yes. Airport Executive is a premium London chauffeur service. Its rebrand included an aviation-inspired monogram, typography, logo animation, print, signage, campaign graphics, and website design." },
       { question: "Do I need a monogram or a wordmark?", answer: "That depends on your name, audience, and applications. A monogram can work at small sizes while a wordmark carries the full name; we decide what suits your business." },
@@ -104,16 +104,16 @@ export const LuxuryBrandingLanding = () => (
   <>
     <Helmet>
       <title>Luxury Branding &amp; Website Design | Ebaq Design</title>
-      <meta name="description" content="Luxury branding for premium brands: monogram and logo design, elegant typography, logo animation, and guidelines. Brand identity in one week for $3,000; websites scoped separately." />
+      <meta name="description" content="Luxury branding for premium brands: monogram and logo design, elegant typography, logo animation, and guidelines. Brand identity in one week for $4,000; websites scoped separately." />
       <link rel="canonical" href={pageUrl} />
       <meta property="og:type" content="website" />
       <meta property="og:url" content={pageUrl} />
       <meta property="og:title" content="Luxury Branding & Website Design | Ebaq Design" />
-      <meta property="og:description" content="Luxury branding for premium brands: monogram and logo design, elegant typography, logo animation, and guidelines. Brand identity in one week for $3,000; websites scoped separately." />
+      <meta property="og:description" content="Luxury branding for premium brands: monogram and logo design, elegant typography, logo animation, and guidelines. Brand identity in one week for $4,000; websites scoped separately." />
       <meta property="og:image" content={`${siteUrl}${AE}/01-logos.png`} />
       <meta name="twitter:card" content="summary_large_image" />
       <meta name="twitter:title" content="Luxury Branding & Website Design | Ebaq Design" />
-      <meta name="twitter:description" content="Brand identity for premium brands in one week for $3,000; website work is scoped separately." />
+      <meta name="twitter:description" content="Brand identity for premium brands in one week for $4,000; website work is scoped separately." />
     </Helmet>
     <IndustryLandingTemplate {...config} />
   </>

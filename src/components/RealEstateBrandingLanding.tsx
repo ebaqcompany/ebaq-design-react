@@ -24,7 +24,7 @@ const config: IndustryLandingConfig = {
   caseStudy: { slug: "savory", title: "Savory: Real Estate Branding Case Study" },
   hero: {
     heading: "Branding & Web\nfor Real Estate",
-    description: "Ebaq Design gives real estate agents, teams and brokerages a recognizable brand identity in one week for $3,000. You work directly with a senior designer on the logo, visual system and website your clients meet before they meet you.",
+    description: "Ebaq Design gives real estate agents, teams and brokerages a recognizable brand identity in one week for $4,000. You work directly with a senior designer on the logo, visual system and website your clients meet before they meet you.",
     rows: [
       [
         { type: "lottie", src: `${media}/hero-logo.json`, alt: "Savory wordmark with its split O rolling into place", bgColor: "#B3C3D6" },
@@ -87,7 +87,7 @@ const config: IndustryLandingConfig = {
     heading: "Real estate branding\nquestions, answered",
     items: [
       { question: "What does real estate branding include?", answer: "Real estate branding gives an agent, team or brokerage a recognizable identity: a logo, typography, colors and usage rules, applied to the places clients encounter the business. The Brand Sprint includes final logo files, logo animation, guidelines, business cards, social launch assets and an email signature. Website work is scoped separately." },
-      { question: "How much does real estate branding cost?", answer: `A new brand identity or rebrand costs ${pricing.weekly} total for a one-week Brand Sprint. Revisions and source files are included. Additional work is ${pricing.weekly} per week, or a month booked upfront is $10,000. Scope, timing and total are agreed before work starts.` },
+      { question: "How much does real estate branding cost?", answer: `A new brand identity or rebrand costs ${pricing.weekly} total for a one-week Brand Sprint. Revisions and source files are included. Additional work is ${pricing.weekly} per week, or a month booked upfront is $15,000. Scope, timing and total are agreed before work starts.` },
       { question: "How long does a real estate rebrand take?", answer: "The brand identity is delivered in one week, guaranteed, with scope, start date and feedback schedule agreed before booking. Website design is another week; development takes one or two additional weeks depending on the page count and requirements. Presentation templates, extra motion and rollout assets can add further agreed weeks." },
       { question: "Can a real estate team have its own identity within a brokerage?", answer: "A team identity can be designed around the brokerage's requirements. We review the naming, required brokerage identification, logo rules and approved assets you supply before developing the visual system. Savory was a project for The Savory Team at Compass, rather than a corporate rebrand for Compass." },
       { question: "Do you work with individual agents, teams and real estate brokers?", answer: "Yes. An individual agent may need a personal brand and a focused launch kit; a team or independent brokerage may need a broader system for several people and touchpoints. The first call establishes the audience, positioning, decision-maker and practical scope." },
@@ -103,17 +103,17 @@ export const RealEstateBrandingLanding = () => (
   <>
     <Helmet>
       <title>Real Estate Branding for Agents &amp; Teams | Ebaq Design</title>
-      <meta name="description" content="Real estate branding for agents, teams and brokers: logo, identity and guidelines in one week for $3,000, plus website design. See Savory, a Brooklyn team at Compass." />
+      <meta name="description" content="Real estate branding for agents, teams and brokers: logo, identity and guidelines in one week for $4,000, plus website design. See Savory, a Brooklyn team at Compass." />
       <link rel="canonical" href={pageUrl} />
       <meta property="og:type" content="website" />
       <meta property="og:url" content={pageUrl} />
       <meta property="og:title" content="Real Estate Branding for Agents & Teams | Ebaq Design" />
-      <meta property="og:description" content="Brand identity and website design for real estate agents, teams and brokerages. A one-week brand sprint is $3,000. Explore the Savory case study." />
+      <meta property="og:description" content="Brand identity and website design for real estate agents, teams and brokerages. A one-week brand sprint is $4,000. Explore the Savory case study." />
       <meta property="og:image" content={`${siteUrl}/portfolio/identities/savory-bento.webp`} />
       <meta property="og:image:alt" content="Savory real estate team identity: wordmark, wax seal and branded coffee cup" />
       <meta name="twitter:card" content="summary_large_image" />
       <meta name="twitter:title" content="Real Estate Branding for Agents & Teams | Ebaq Design" />
-      <meta name="twitter:description" content="A distinctive identity for your real estate team. One-week brand sprint, $3,000. Senior designer, direct collaboration." />
+      <meta name="twitter:description" content="A distinctive identity for your real estate team. One-week brand sprint, $4,000. Senior designer, direct collaboration." />
       <meta name="twitter:image" content={`${siteUrl}/portfolio/identities/savory-bento.webp`} />
     </Helmet>
     <IndustryLandingTemplate {...config} />

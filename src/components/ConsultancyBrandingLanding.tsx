@@ -85,7 +85,7 @@ const config: IndustryLandingConfig = {
   faq: {
     heading: "Questions consultancy\nleaders ask",
     items: [
-      { question: "How much does consultancy branding cost?", answer: "$3,000 per week, flat. A new consultancy brand identity or rebrand (logo, logo animation, colors, typography, brand guidelines, and stationery) is delivered in one week, guaranteed, for $3,000 total. Branding agencies often charge $25,000 to $100,000 or more for the same scope." },
+      { question: "How much does consultancy branding cost?", answer: "$4,000 per week, flat. A new consultancy brand identity or rebrand (logo, logo animation, colors, typography, brand guidelines, and stationery) is delivered in one week, guaranteed, for $4,000 total. Branding agencies often charge $25,000 to $100,000 or more for the same scope." },
       { question: "How long does a consultancy rebrand take?", answer: "One week for the brand identity, guaranteed. The website follows in two to three more weeks: a week of design in Figma, then one or two weeks of development, depending on the number of pages. Proposal templates or a pitch deck take another week. Everything is at the same weekly rate, agreed before work starts." },
       { question: "Have you branded a consultancy before?", answer: "Yes. Periti Digital is a HubSpot consultancy with teams across Dublin, Bray, Lisbon, and Munich. I designed its architectural mark, verbal positioning, visual system, website, stationery, social templates, and email signature. I've also branded Wingnut Social, a digital marketing agency for interior designers and home brands, including its logo, pitch deck, and social media system." },
       { question: "Do you help with positioning and messaging?", answer: "Yes. Positioning comes first, because a consultancy's brand is mostly what it says. Periti's identity included a verbal identity and clear positioning alongside the visual system." },
@@ -100,16 +100,16 @@ export const ConsultancyBrandingLanding = () => (
   <>
     <Helmet>
       <title>Consultancy Branding &amp; Website Design | Ebaq Design</title>
-      <meta name="description" content="Branding for consultancies and B2B firms: logo, positioning, brand guidelines, stationery, pitch decks, and a website. Brand identity in one week, $3,000 flat." />
+      <meta name="description" content="Branding for consultancies and B2B firms: logo, positioning, brand guidelines, stationery, pitch decks, and a website. Brand identity in one week, $4,000 flat." />
       <link rel="canonical" href={pageUrl} />
       <meta property="og:type" content="website" />
       <meta property="og:url" content={pageUrl} />
       <meta property="og:title" content="Consultancy Branding & Website Design | Ebaq Design" />
-      <meta property="og:description" content="Branding for consultancies and B2B firms: logo, positioning, brand guidelines, stationery, pitch decks, and a website. Brand identity in one week, $3,000 flat." />
+      <meta property="og:description" content="Branding for consultancies and B2B firms: logo, positioning, brand guidelines, stationery, pitch decks, and a website. Brand identity in one week, $4,000 flat." />
       <meta property="og:image" content={`${siteUrl}${CO}/business-cards.webp`} />
       <meta name="twitter:card" content="summary_large_image" />
       <meta name="twitter:title" content="Consultancy Branding & Website Design | Ebaq Design" />
-      <meta name="twitter:description" content="Logo, positioning, pitch decks, and a website for consultancies. One week, guaranteed, $3,000 flat." />
+      <meta name="twitter:description" content="Logo, positioning, pitch decks, and a website for consultancies. One week, guaranteed, $4,000 flat." />
     </Helmet>
     <IndustryLandingTemplate {...config} />
   </>

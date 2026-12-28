@@ -5,7 +5,7 @@
 // so a new comparison is one entry in `comparisons` (plus a `platformFacts` entry for a new platform).
 //
 // Platform prices were read from framer.com/pricing, webflow.com/pricing, and wix.com/plans in November 2026. The studio's
-// own numbers match the Framer and Webflow landing pages: $3,000 per week, two to three weeks.
+// own numbers match the Framer and Webflow landing pages: $4,000 per week, two to three weeks.
 
 export const comparisonsUpdated = "November 2026";
 
@@ -69,9 +69,9 @@ export const platformFacts: Record<PlatformId, PlatformFacts> = {
       code: "Code components written in React.",
       ai: "An MCP server, in preview, connects tools such as Claude to the project.",
       plan: "Pro is listed at $30 per month, hosting included.",
-      builtByMe: "Two to three weeks, $6,000 to $9,000.",
+      builtByMe: "Two to three weeks, $8,000 to $12,000.",
     },
-    costs: { design: "$3,000", build: "$3,000 to $6,000", plan: "$360 (Pro)", editors: "$20 per editor a month, or $10 for content-only editors", total: "$6,360 to $9,360" },
+    costs: { design: "$4,000", build: "$4,000 to $8,000", plan: "$360 (Pro)", editors: "$20 per editor a month, or $10 for content-only editors", total: "$8,360 to $12,360" },
     choice: { tag: "Best for speed and motion", body: "You want a polished marketing site with motion, a blog or case studies, and a small team that edits pages without a developer.", link: { label: "Framer designer", href: "/framer-designer" } },
     result: { heading: "Framer is the better fit", body: "Your answers point to a design-led site that a small team keeps updating. Framer gets that live quickly and keeps motion easy to maintain." },
     proof: [{ caseStudy: "fox-berman" }],
@@ -91,9 +91,9 @@ export const platformFacts: Record<PlatformId, PlatformFacts> = {
       code: "Custom code embeds, plus code components on the Premium plan.",
       ai: "An MCP server is listed on every site plan, including the free one.",
       plan: "Premium, the plan with the CMS, is listed at $25 per month, billed yearly, hosting included.",
-      builtByMe: "Two to three weeks, $6,000 to $9,000.",
+      builtByMe: "Two to three weeks, $8,000 to $12,000.",
     },
-    costs: { design: "$3,000", build: "$3,000 to $6,000", plan: "$300 (Premium)", editors: "Seats are billed through a separate Workspace plan", total: "$6,300 to $9,300" },
+    costs: { design: "$4,000", build: "$4,000 to $8,000", plan: "$300 (Premium)", editors: "Seats are billed through a separate Workspace plan", total: "$8,300 to $12,300" },
     choice: { tag: "Best for structure and content", body: "Your site is built around content: many collections, filtered lists, lots of service pages, or a team that already works in Webflow.", link: { label: "Webflow designer", href: "/webflow-designer" } },
     result: { heading: "Webflow is the better fit", body: "Your answers point to a site built around content and structure. Webflow’s CMS handles that with less friction as the site grows." },
     proof: [{ caseStudy: "brevidee" }, { caseStudy: "next-dimension" }, { caseStudy: "airport-executive" }],
@@ -113,9 +113,9 @@ export const platformFacts: Record<PlatformId, PlatformFacts> = {
       code: "It is all code, so there are no platform limits.",
       ai: "Coding agents such as Claude Code work directly in the codebase.",
       plan: "No builder plan. You pay for hosting, which depends on the host and traffic.",
-      builtByMe: "Two to three weeks, $6,000 to $9,000.",
+      builtByMe: "Two to three weeks, $8,000 to $12,000.",
     },
-    costs: { design: "$3,000", build: "$3,000 to $6,000", plan: "Hosting, billed by your host", editors: "No seats. Editors need a connected CMS", total: "$6,000 to $9,000, plus hosting" },
+    costs: { design: "$4,000", build: "$4,000 to $8,000", plan: "Hosting, billed by your host", editors: "No seats. Editors need a connected CMS", total: "$8,000 to $12,000, plus hosting" },
     choice: { tag: "Most flexible", body: "The site has to behave like a product: logins, payments, data from your app, or features no site builder offers.", link: { label: "Web development", href: "/services/web-development" } },
     result: { heading: "A custom Next.js build is the better fit", body: "Your answers describe something closer to a product than a marketing site. A custom Next.js build gives you that control." },
     proof: [{ caseStudy: "elevate" }, {
@@ -289,7 +289,7 @@ export const eitherResult = { heading: "Either one would work", body: "Your answ
 
 export type ComparisonFaq = { question: string; answer: string; link?: Link };
 
-const costFaq: ComparisonFaq = { question: "How much does a website cost with you?", answer: "$3,000 per week, flat, on Framer, Webflow, or Next.js. A site usually takes two to three weeks, so $6,000 to $9,000 in total, fixed on the kickoff call. The platform bills its own plan separately.", link: { label: "pricing", href: "/pricing" } };
+const costFaq: ComparisonFaq = { question: "How much does a website cost with you?", answer: "$4,000 per week, flat, on Framer, Webflow, or Next.js. A site usually takes two to three weeks, so $8,000 to $12,000 in total, fixed on the kickoff call. The platform bills its own plan separately.", link: { label: "pricing", href: "/pricing" } };
 const moveFaq = (from: string): ComparisonFaq => ({ question: `Can you move my site from ${from}?`, answer: "Yes. The pages are rebuilt on the new platform, the content is moved across, and old URLs are redirected at launch, so existing links and search results land on the new pages." });
 
 export type Comparison = {

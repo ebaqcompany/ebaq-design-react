@@ -4,7 +4,7 @@ import { arekToolIcons } from "./ArekProfileBadge";
 import { founder, pricingFaqs, studioFaqs, type FactFaq } from "../content/siteFacts";
 
 // Keep answers in the HTML on the server and client; closed panels are hidden visually.
-const factQuestion = ({ question, answer }: FactFaq): Question => ({ title: question, answer });
+export const factQuestion = ({ question, answer, source }: FactFaq): Question => ({ title: question, answer: source ? <>{answer} <a className="text-brand-primary underline" href={source.href} target="_blank" rel="noopener noreferrer">{source.label}</a>.</> : answer });
 
 type Question = {
   title: string;

@@ -6,7 +6,7 @@ import { FaqAccordion } from "./FaqAccordion";
 export const brandDesignQuestions = [
   { title: "Logo design or brand design?", answer: "Logo design creates or refines your mark. Brand design builds the wider visual identity around it, including colors, typography, visuals, and applications." },
   { title: "Do I need a new logo?", answer: "No. We can keep your existing logo, refine it, or create a new one, depending on what you need." },
-  { title: "How much does it cost?", answer: "A focused engagement is $3,000 per week. A month is $10,000 when booked upfront. We agree on the scope, timing, and total before work starts." },
+  { title: "How much does it cost?", answer: "A focused engagement is $4,000 per week. A month is $15,000 when booked upfront. We agree on the scope, timing, and total before work starts." },
   { title: "How long does it take?", answer: "A focused Brand Sprint can be delivered in one week. A broader rollout may take longer; we agree on the schedule before booking." },
   { title: "What if I don’t like the concepts?", answer: "We discuss what isn’t working and refine the chosen direction together. Revisions within the agreed scope are included; extra work is agreed before proceeding." },
   { title: "What do I receive?", answer: "You receive the files and guidelines agreed for your project. We confirm the applications, formats, and editable source files before work begins." },

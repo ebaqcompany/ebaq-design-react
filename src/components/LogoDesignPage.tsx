@@ -29,7 +29,7 @@ const LogoRefinement = () => (
       <p className="mt-6 text-sm">These examples demonstrate design decisions; they do not imply that each historic project had the same fee or timeline.</p>
       <div className="mt-12 grid gap-10 border-t border-black/20 pt-10 md:grid-cols-2 md:gap-16">
         <div>
-          <h3 className="heading-h4 mb-5">One week. $3,000.</h3>
+          <h3 className="heading-h4 mb-5">One week. $4,000.</h3>
           <p className="mb-5 md:text-md">One week, guaranteed, with the scope agreed at kickoff. Work directly with one senior designer on the logo and the system around it.</p>
           <ul className="list-disc space-y-2 pl-5">
             {brandSprint.deliverables.map((item) => <li key={item}>{item}</li>)}
@@ -54,12 +54,12 @@ export const LogoDesignPage = () => (
   <>
     <Helmet>
       <title>Logo Design &amp; Refinement NYC | Ebaq Design</title>
-      <meta name="description" content="Refine an existing logo, colors and typography, or create a new identity. Work directly with a senior Brooklyn designer. $3,000 total, one week guaranteed." />
+      <meta name="description" content="Refine an existing logo, colors and typography, or create a new identity. Work directly with a senior Brooklyn designer. $4,000 total, one week guaranteed." />
       <link rel="canonical" href={pageUrl} />
       <meta property="og:type" content="website" />
       <meta property="og:url" content={pageUrl} />
       <meta property="og:title" content="Logo Design & Refinement NYC | Ebaq Design" />
-      <meta property="og:description" content="Refine an existing logo, colors and typography, or create a new identity. Work directly with a senior Brooklyn designer. $3,000 total, one week guaranteed." />
+      <meta property="og:description" content="Refine an existing logo, colors and typography, or create a new identity. Work directly with a senior Brooklyn designer. $4,000 total, one week guaranteed." />
     </Helmet>
     <ServiceDetailLayout
       slug="logo-design"

@@ -21,6 +21,7 @@ export const Pricing8 = (props: Pricing8Props) => {
         <div className="grid grid-cols-[repeat(auto-fit,minmax(min(100%,20rem),1fr))] gap-8">
           {pricingPlans.map((plan, index) => <PricingPlan key={index} plan={plan} lightBlue={surface === "white"} bookingHref={bookingHref} />)}
         </div>
+        <p className="mt-6 text-center text-sm opacity-80">*Book me exclusively for one week: 40 hours at an effective $100/hour, focused on your project. For larger projects, book four weeks and save $1,000.</p>
       </div>
     </section>
   );
@@ -47,9 +48,9 @@ const PricingPlan = ({ plan, lightBlue, bookingHref }: { plan: PricingPlan; ligh
 export const Pricing8Defaults: Props = {
   tagline: "Pricing",
   heading: "One flat weekly rate. Guaranteed deliverables.",
-  description: "A complete brand identity in one week for $3,000. Work directly with me, with scope agreed upfront and revisions included.",
+  description: "A complete brand identity in one week for $4,000. Work directly with me, with scope agreed upfront and revisions included.",
   pricingPlans: [
-    { planName: "Weekly", planDescription: "", monthlyPrice: "$3,000", yearlyPrice: "$10,000", period: "/week", alternateLabel: "Brand identity or rebrand delivered in one week, guaranteed.", features: ["Custom Logo Design", "Logo Animation", "Color Palette", "Typography", "Custom visuals (icons, etc.)", "Brand Guidelines", "Hero design", "Social Media Graphics"], button: { title: "Book a Call" } },
-    { planName: "Monthly", planDescription: "", monthlyPrice: "$10,000", yearlyPrice: "$3,000", period: "/month", alternateLabel: "Save $2,000 when you book a month upfront", features: ["Everything as in weekly", "Brand Strategy", "Messaging", "Pitch Decks", "Figma Web Design", "Framer/Webflow Dev.", "Motion Graphics", "Web Development"], button: { title: "Book a Call" } },
+    { planName: "Weekly", planDescription: "", monthlyPrice: "$4,000", yearlyPrice: "$15,000", period: "/week", alternateLabel: "Brand identity or rebrand delivered in one week, guaranteed.", features: ["Custom Logo Design", "Logo Animation", "Color Palette", "Typography", "Custom visuals (icons, etc.)", "Brand Guidelines", "Hero design", "Social Media Graphics"], button: { title: "Book a Call" } },
+    { planName: "Monthly", planDescription: "", monthlyPrice: "$15,000", yearlyPrice: "$4,000", period: "/month", alternateLabel: "Four weeks. Save $1,000 compared to four weekly bookings.", features: ["Everything as in weekly", "Brand Strategy", "Messaging", "Pitch Decks", "Figma Web Design", "Framer/Webflow Dev.", "Motion Graphics", "Web Development"], button: { title: "Book a Call" } },
   ],
 };

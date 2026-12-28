@@ -247,8 +247,8 @@ Tools: ${tools.join(', ')}.
 
 - [Homepage](${siteUrl}/)
 - [Services](${siteUrl}/services)
-- [Pricing: $3,000 per week, brand identity in one week](${siteUrl}/pricing)
-- [Brand Sprint: a brand identity or rebrand in one week for $3,000](${siteUrl}/brand-sprint)
+- [Pricing: $4,000 per week, brand identity in one week](${siteUrl}/pricing)
+- [Brand Sprint: a brand identity or rebrand in one week for $4,000](${siteUrl}/brand-sprint)
 - [Work: case studies](${siteUrl}/work)
 - [Client reviews: verified LinkedIn recommendations and outcomes](${siteUrl}/reviews)
 - [About Arek Dvornechuck, Branding Expert](${siteUrl}/about)

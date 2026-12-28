@@ -152,17 +152,17 @@ export const SaasBrandingLanding = () => (
       <title>SaaS Branding &amp; Logo Design for Startups | Ebaq Design</title>
       <meta
         name="description"
-        content="Get a SaaS brand identity in one week for $3,000 with Ebaq Design. Work directly with Arek on your logo, app icon, motion, and guidelines. Website scoped separately."
+        content="Get a SaaS brand identity in one week for $4,000 with Ebaq Design. Work directly with Arek on your logo, app icon, motion, and guidelines. Website scoped separately."
       />
       <link rel="canonical" href={pageUrl} />
       <meta property="og:type" content="website" />
       <meta property="og:url" content={pageUrl} />
       <meta property="og:title" content="SaaS Branding & Logo Design for Startups | Ebaq Design" />
-      <meta property="og:description" content="Get a SaaS brand identity in one week for $3,000 with Ebaq Design. Work directly with Arek on your logo, app icon, motion, and guidelines. Website scoped separately." />
+      <meta property="og:description" content="Get a SaaS brand identity in one week for $4,000 with Ebaq Design. Work directly with Arek on your logo, app icon, motion, and guidelines. Website scoped separately." />
       <meta property="og:image" content={`${siteUrl}${EL}/01-logos.png`} />
       <meta name="twitter:card" content="summary_large_image" />
       <meta name="twitter:title" content="SaaS Branding & Logo Design for Startups | Ebaq Design" />
-      <meta name="twitter:description" content="Logo, app icon, logo animation, and brand guidelines for SaaS startups. One week, guaranteed, $3,000 flat." />
+      <meta name="twitter:description" content="Logo, app icon, logo animation, and brand guidelines for SaaS startups. One week, guaranteed, $4,000 flat." />
       {saasSchemas.map((schema) => (
         <script key={schema["@type"]} type="application/ld+json">{serializeJsonLd(schema)}</script>
       ))}

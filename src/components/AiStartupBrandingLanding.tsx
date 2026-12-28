@@ -80,7 +80,7 @@ const config: IndustryLandingConfig = {
   faq: {
     heading: "Questions AI founders ask",
     items: [
-      { question: "How much does AI startup branding cost?", answer: "$3,000 per week, flat. A new brand identity or rebrand (logo, logo animation, colors, typography, and brand guidelines) is delivered in one week, guaranteed, for $3,000 total. Additional work is scoped separately at the same weekly rate, or you can book a month upfront for $10,000. We agree on scope, timing, and total before booking, and payment is upfront." },
+      { question: "How much does AI startup branding cost?", answer: "$4,000 per week, flat. A new brand identity or rebrand (logo, logo animation, colors, typography, and brand guidelines) is delivered in one week, guaranteed, for $4,000 total. Additional work is scoped separately at the same weekly rate, or you can book a month upfront for $15,000. We agree on scope, timing, and total before booking, and payment is upfront." },
       { question: "Have you branded AI startups before?", answer: "Yes. For Orbio, an AI inference startup, I evolved its marble orb into a visual system and designed its website. For NextDimension AI, I designed a new identity, motion system, and website for its healthcare AI platform.", link: { label: "the client review from NextDimension AI on Contra", href: "https://contra.com/ebaqdesign/reviews" } },
       { question: "Is a one-week Brand Sprint right for our AI startup?", answer: "It’s a good fit if you know who you sell to and need a visual identity before a launch or fundraise. If your offer is still changing, start with positioning. If you need a deck, a website, or a larger rollout, scope that work alongside the identity so you can compare timelines and budgets.", link: { label: "freelancer vs. agency", href: "/compare/freelancer-vs-agency" } },
       { question: "How do you keep an AI brand from looking generic?", answer: "I start with what your product does, who it serves, and how you want to be perceived. Those decisions guide the visual direction, rather than copying a category trend." },
@@ -97,16 +97,16 @@ export const AiStartupBrandingLanding = () => (
   <>
     <Helmet>
       <title>AI Startup Branding &amp; Logo Design | Ebaq Design</title>
-      <meta name="description" content="AI startup branding by a senior designer. Get a visual identity in one week for $3,000. Add a pitch deck or website as separately scoped work with Ebaq Design." />
+      <meta name="description" content="AI startup branding by a senior designer. Get a visual identity in one week for $4,000. Add a pitch deck or website as separately scoped work with Ebaq Design." />
       <link rel="canonical" href={pageUrl} />
       <meta property="og:type" content="website" />
       <meta property="og:url" content={pageUrl} />
       <meta property="og:title" content="AI Startup Branding & Logo Design | Ebaq Design" />
-      <meta property="og:description" content="AI startup branding by a senior designer. Get a visual identity in one week for $3,000. Add a pitch deck or website as separately scoped work with Ebaq Design." />
+      <meta property="og:description" content="AI startup branding by a senior designer. Get a visual identity in one week for $4,000. Add a pitch deck or website as separately scoped work with Ebaq Design." />
       <meta property="og:image" content={`${siteUrl}${OR}/thumbnail.webp`} />
       <meta name="twitter:card" content="summary_large_image" />
       <meta name="twitter:title" content="AI Startup Branding & Logo Design | Ebaq Design" />
-      <meta name="twitter:description" content="Get an AI startup brand identity in one week for $3,000. Pitch decks and websites are scoped separately." />
+      <meta name="twitter:description" content="Get an AI startup brand identity in one week for $4,000. Pitch decks and websites are scoped separately." />
     </Helmet>
     <IndustryLandingTemplate {...config} />
   </>

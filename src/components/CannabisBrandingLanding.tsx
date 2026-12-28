@@ -94,7 +94,7 @@ const config: IndustryLandingConfig = {
   faq: {
     heading: "Questions cannabis\nfounders ask",
     items: [
-      { question: "How much does cannabis branding cost?", answer: "$3,000 per week, flat. A new cannabis brand identity or rebrand (logo, logo animation, colors, typography, patterns, and brand guidelines) is delivered in one week, guaranteed, for $3,000 total. Packaging is scoped by the number of products, at the same weekly rate." },
+      { question: "How much does cannabis branding cost?", answer: "$4,000 per week, flat. A new cannabis brand identity or rebrand (logo, logo animation, colors, typography, patterns, and brand guidelines) is delivered in one week, guaranteed, for $4,000 total. Packaging is scoped by the number of products, at the same weekly rate." },
       { question: "How long does a cannabis rebrand take?", answer: "One week for the brand identity, guaranteed. Packaging and the website follow at the same weekly rate. A website usually takes two to three more weeks: a week of design in Figma, then one or two weeks of development, depending on the number of pages." },
       { question: "Have you branded cannabis companies before?", answer: "Yes. SweetGrass is a premium cannabis dispensary in Mississippi: I designed its Art Deco-inspired wordmark, custom typography, seamless patterns, packaging, brochure, billboards, and website. I also redesigned the logo and identity for Medihuanna, an accredited medicinal cannabis education provider in Sydney." },
       { question: "Do you design cannabis packaging?", answer: "Yes. For SweetGrass I designed a packaging system across jars, droppers, and retail bags, built from the same patterns, colors, and typography as the rest of the brand." },
@@ -109,16 +109,16 @@ export const CannabisBrandingLanding = () => (
   <>
     <Helmet>
       <title>Cannabis Branding &amp; Packaging Design | Ebaq Design</title>
-      <meta name="description" content="Cannabis branding for dispensaries and brands: logo, packaging, logo animation, brand guidelines, and a website. Brand identity in one week, $3,000 flat." />
+      <meta name="description" content="Cannabis branding for dispensaries and brands: logo, packaging, logo animation, brand guidelines, and a website. Brand identity in one week, $4,000 flat." />
       <link rel="canonical" href={pageUrl} />
       <meta property="og:type" content="website" />
       <meta property="og:url" content={pageUrl} />
       <meta property="og:title" content="Cannabis Branding & Packaging Design | Ebaq Design" />
-      <meta property="og:description" content="Cannabis branding for dispensaries and brands: logo, packaging, logo animation, brand guidelines, and a website. Brand identity in one week, $3,000 flat." />
+      <meta property="og:description" content="Cannabis branding for dispensaries and brands: logo, packaging, logo animation, brand guidelines, and a website. Brand identity in one week, $4,000 flat." />
       <meta property="og:image" content={`${siteUrl}${CN}/shopping-bags.webp`} />
       <meta name="twitter:card" content="summary_large_image" />
       <meta name="twitter:title" content="Cannabis Branding & Packaging Design | Ebaq Design" />
-      <meta name="twitter:description" content="Logo, packaging, and a dispensary website for cannabis brands. One week, guaranteed, $3,000 flat." />
+      <meta name="twitter:description" content="Logo, packaging, and a dispensary website for cannabis brands. One week, guaranteed, $4,000 flat." />
     </Helmet>
     <IndustryLandingTemplate {...config} />
   </>

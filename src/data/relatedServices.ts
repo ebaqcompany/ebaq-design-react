@@ -18,7 +18,7 @@ const targets = {
   aiHealthcare: {
     eyebrow: "AI healthcare & biotech branding",
     heading: "Need a brand and website for an AI health or biotech company?",
-    body: "I design brand identities in one week for $3,000 flat and build custom Framer, Webflow, or Next.js websites that earn trust from clinicians and investors.",
+    body: "I design brand identities in one week for $4,000 flat and build custom Framer, Webflow, or Next.js websites that earn trust from clinicians and investors.",
     links: [
       { label: "AI healthcare branding", href: "/ai-healthcare-branding" },
       { label: "NextDimension AI case study", href: "/work/next-dimension" },
@@ -31,7 +31,7 @@ const targets = {
   aiStartup: {
     eyebrow: "AI startup branding",
     heading: "Building an AI startup that shouldn't look like a template?",
-    body: "Work directly with a senior designer on a complete brand identity in one week for $3,000, with pitch decks and websites scoped at the same weekly rate.",
+    body: "Work directly with a senior designer on a complete brand identity in one week for $4,000, with pitch decks and websites scoped at the same weekly rate.",
     links: [
       { label: "AI startup branding", href: "/ai-startup-branding" },
       { label: "Orbio case study", href: "/work/orbio" },
@@ -44,7 +44,7 @@ const targets = {
   saasWeb: {
     eyebrow: "SaaS website design",
     heading: "Need a SaaS website that explains the product and converts demos?",
-    body: "I design high-converting SaaS marketing sites in Figma ($3,000/week) and ship them in Framer, Webflow, or Next.js without agency overhead.",
+    body: "I design high-converting SaaS marketing sites in Figma ($4,000/week) and ship them in Framer, Webflow, or Next.js without agency overhead.",
     links: [
       { label: "SaaS web design", href: "/saas-web-design" },
       { label: "SaaS branding", href: "/saas-branding" },
@@ -57,7 +57,7 @@ const targets = {
   saasBranding: {
     eyebrow: "SaaS branding",
     heading: "Ready to make your SaaS startup look like the category leader?",
-    body: "Get a complete SaaS visual identity—logo, app icon, logo animation, colors, typography, and guidelines—in one week for $3,000 flat.",
+    body: "Get a complete SaaS visual identity—logo, app icon, logo animation, colors, typography, and guidelines—in one week for $4,000 flat.",
     links: [
       { label: "SaaS branding", href: "/saas-branding" },
       { label: "Elevate case study", href: "/work/elevate" },
@@ -70,7 +70,7 @@ const targets = {
   lawFirm: {
     eyebrow: "Law firm branding",
     heading: "Building or modernizing a law firm brand?",
-    body: "I design authoritative identities and Framer/Webflow websites for modern law firms—delivered directly by a senior designer at $3,000 per week.",
+    body: "I design authoritative identities and Framer/Webflow websites for modern law firms—delivered directly by a senior designer at $4,000 per week.",
     links: [
       { label: "Law firm branding", href: "/law-firm-branding" },
       { label: "Fox Berman case study", href: "/work/fox-berman" },
@@ -83,7 +83,7 @@ const targets = {
   realEstate: {
     eyebrow: "Real estate branding",
     heading: "Standing out in real estate starts with a cohesive identity",
-    body: "I design logos, signage, listing collateral, and websites for real estate teams, agents, and brokerages—starting with a one-week $3,000 Brand Sprint.",
+    body: "I design logos, signage, listing collateral, and websites for real estate teams, agents, and brokerages—starting with a one-week $4,000 Brand Sprint.",
     links: [
       { label: "Real estate branding", href: "/real-estate-branding" },
       { label: "Savory (Compass) case study", href: "/work/savory" },
@@ -122,7 +122,7 @@ const targets = {
   consultancy: {
     eyebrow: "Consultancy & B2B branding",
     heading: "Moving your consultancy or B2B firm upmarket?",
-    body: "I help consultancies, advisory practices, and B2B firms build credible identities, sales decks, and websites in focused $3,000 weekly sprints.",
+    body: "I help consultancies, advisory practices, and B2B firms build credible identities, sales decks, and websites in focused $4,000 weekly sprints.",
     links: [
       { label: "Consultancy branding", href: "/consultancy-branding" },
       { label: "Periti case study", href: "/work/periti" },
@@ -135,7 +135,7 @@ const targets = {
   whiteLabel: {
     eyebrow: "Agency & white-label partner",
     heading: "Need senior brand design capacity for your agency?",
-    body: "I partner directly with marketing and digital agencies on white-label brand identities, logo systems, and Framer/Webflow builds at a flat $3,000/week.",
+    body: "I partner directly with marketing and digital agencies on white-label brand identities, logo systems, and Framer/Webflow builds at a flat $4,000/week.",
     links: [
       { label: "White-label branding", href: "/white-label-branding" },
       { label: "Marketing agency branding", href: "/marketing-agency-branding" },
@@ -148,7 +148,7 @@ const targets = {
   nyc: {
     eyebrow: "New York City studio",
     heading: "Looking for a senior brand designer in NYC?",
-    body: "Based in Brooklyn with 20+ years of experience (formerly Chermayeff & Geismar & Haviv), I deliver complete brand identities in one week for $3,000 flat.",
+    body: "Based in Brooklyn with 20+ years of experience (formerly Chermayeff & Geismar & Haviv), I deliver complete brand identities in one week for $4,000 flat.",
     links: [
       { label: "Branding in New York", href: "/new-york-branding" },
       { label: "Senior freelance brand designer", href: "/senior-freelance-brand-designer" },
@@ -161,7 +161,7 @@ const targets = {
   framer: {
     eyebrow: "Framer design & development",
     heading: "Want a custom Framer website built to match your brand?",
-    body: "I design sites in Figma and build them in Framer with custom motion, clean SEO structure, and a CMS your team can edit—at $3,000 per week.",
+    body: "I design sites in Figma and build them in Framer with custom motion, clean SEO structure, and a CMS your team can edit—at $4,000 per week.",
     links: [
       { label: "Framer designer", href: "/framer-designer" },
       { label: "Web development", href: "/services/web-development" },
@@ -174,7 +174,7 @@ const targets = {
   webflow: {
     eyebrow: "Webflow design & development",
     heading: "Hiring a senior Webflow designer and developer?",
-    body: "Work directly with one senior designer from Figma concepts through Webflow build, CMS setup, and launch—billed at a flat $3,000 per week.",
+    body: "Work directly with one senior designer from Figma concepts through Webflow build, CMS setup, and launch—billed at a flat $4,000 per week.",
     links: [
       { label: "Webflow designer", href: "/webflow-designer" },
       { label: "Web development", href: "/services/web-development" },
@@ -187,7 +187,7 @@ const targets = {
   webDesign: {
     eyebrow: "Website design & development",
     heading: "Planning a website redesign or new marketing site?",
-    body: "One week for website design in Figma ($3,000) and one to two weeks for development in Framer, Webflow, or Next.js—agreed upfront before work starts.",
+    body: "One week for website design in Figma ($4,000) and one to two weeks for development in Framer, Webflow, or Next.js—agreed upfront before work starts.",
     links: [
       { label: "Web design", href: "/services/web-design" },
       { label: "Web development", href: "/services/web-development" },
@@ -203,7 +203,7 @@ const targets = {
     body: "I design investor pitch decks and launch-ready startup identities—helping clients like NextDim AI ($2.5M seed) and Orbio ($1.2M seed) close rounds.",
     links: [
       { label: "Pitch deck design", href: "/services/pitch-deck" },
-      { label: "Brand Sprint ($3,000)", href: "/brand-sprint" },
+      { label: "Brand Sprint ($4,000)", href: "/brand-sprint" },
       { label: "Client reviews", href: "/reviews" },
     ],
     workSlug: "next-dimension",
@@ -226,7 +226,7 @@ const targets = {
   hiringModel: {
     eyebrow: "Senior independent alternative",
     heading: "Comparing freelancers, subscriptions, and branding agencies?",
-    body: "Work directly with a senior designer with 20+ years of experience—one-week Brand Sprint for $3,000 flat, or ongoing monthly support for $10,000.",
+    body: "Work directly with a senior designer with 20+ years of experience—one-week Brand Sprint for $4,000 flat, or ongoing monthly support for $15,000.",
     links: [
       { label: "Freelancer vs agency", href: "/compare/freelancer-vs-agency" },
       { label: "Senior freelance brand designer", href: "/senior-freelance-brand-designer" },
@@ -234,7 +234,7 @@ const targets = {
     ],
     workSlug: "next-dimension",
     ctaHeading: "Want agency-level work without agency overhead?",
-    ctaDescription: "Work directly with Arek at a flat $3,000/week with scope and timeline agreed upfront.",
+    ctaDescription: "Work directly with Arek at a flat $4,000/week with scope and timeline agreed upfront.",
   },
   brandStrategy: {
     eyebrow: "Brand strategy & positioning",
@@ -242,7 +242,7 @@ const targets = {
     body: "I help founders sharpen positioning, messaging, naming direction, and visual identity so every touchpoint tells one clear story.",
     links: [
       { label: "Brand strategy", href: "/services/brand-strategy" },
-      { label: "Brand Sprint ($3,000)", href: "/brand-sprint" },
+      { label: "Brand Sprint ($4,000)", href: "/brand-sprint" },
       { label: "Client reviews", href: "/reviews" },
     ],
     workSlug: "periti",
@@ -252,15 +252,15 @@ const targets = {
   logoDesign: {
     eyebrow: "Logo & visual identity design",
     heading: "Need a distinctive logo and complete visual identity?",
-    body: "In one week for $3,000 flat, you get several logo concepts, final files, logo animation, color palette, typography, brand guidelines, and launch assets.",
+    body: "In one week for $4,000 flat, you get several logo concepts, final files, logo animation, color palette, typography, brand guidelines, and launch assets.",
     links: [
       { label: "Logo design", href: "/services/logo-design" },
       { label: "Brand identity design", href: "/services/brand-design" },
-      { label: "Brand Sprint ($3,000)", href: "/brand-sprint" },
+      { label: "Brand Sprint ($4,000)", href: "/brand-sprint" },
     ],
     workSlug: "airport-executive",
     ctaHeading: "Ready to build a brand people remember?",
-    ctaDescription: "Get a complete brand identity or rebrand in one week for $3,000 flat.",
+    ctaDescription: "Get a complete brand identity or rebrand in one week for $4,000 flat.",
   },
 } satisfies Record<string, RelatedService>;
 

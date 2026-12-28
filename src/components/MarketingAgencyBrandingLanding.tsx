@@ -88,12 +88,12 @@ const config: IndustryLandingConfig = {
   faq: {
     heading: "Questions agency\nfounders ask",
     items: [
-      { question: "How much does agency branding cost?", answer: "$3,000 per week, flat. A new brand identity or rebrand (logo, logo animation, colors, typography, and brand guidelines) is delivered in one week, guaranteed, for $3,000 total. A pitch deck or social templates usually add one more week, and a website two to three more, at the same rate." },
+      { question: "How much does agency branding cost?", answer: "$4,000 per week, flat. A new brand identity or rebrand (logo, logo animation, colors, typography, and brand guidelines) is delivered in one week, guaranteed, for $4,000 total. A pitch deck or social templates usually add one more week, and a website two to three more, at the same rate." },
       { question: "Have you branded a marketing agency before?", answer: "Yes. Wingnut Social is a digital marketing agency for interior designers and home brands. I refined its identity around a simplified wingnut symbol and a clean sans-serif wordmark, then designed its logo animation, pitch deck, social media system, website, business cards, badges, merchandise, and office graphics." },
       { question: "Can you design our pitch deck and proposals?", answer: "Yes. I designed Wingnut Social’s pitch deck alongside its logos. A deck or proposal template is usually one extra week at the same flat rate, so every document a prospect sees looks like the same agency." },
       { question: "Can you refresh our brand without losing what clients recognize?", answer: "Yes. Wingnut’s redesign simplified its familiar symbol and refined the original palette, so the agency looks sharper without losing the character people already knew." },
       { question: "Do you design social media templates?", answer: "Yes. Launch posts and profile images are part of the one-week Brand Sprint. A full social media system like Wingnut’s, or animated templates, usually takes one more week." },
-      { question: "Do you offer white-label branding for agencies?", answer: "Yes. If your agency needs brand identity work for its own clients, I design it behind your team, under your name, with a fixed one-week turnaround for $3,000. See white-label branding for agencies at ebaqdesign.com/white-label-branding." },
+      { question: "Do you offer white-label branding for agencies?", answer: "Yes. If your agency needs brand identity work for its own clients, I design it behind your team, under your name, with a fixed one-week turnaround for $4,000. See white-label branding for agencies at ebaqdesign.com/white-label-branding." },
       { question: "Do you also work with consultancies and B2B firms?", answer: "Yes. I designed the mark, verbal positioning, and website for Periti Digital, a HubSpot consultancy with teams across Dublin, Bray, Lisbon, and Munich.", link: { label: "consultancy branding", href: "/consultancy-branding" } },
       { question: "Who will I work with?", answer: `Arek Dvornechuck, a senior freelance graphic designer in ${studio.location} with ${founder.experience} of experience. You work with me directly from the first call to the final files, with no account managers and no junior designers.` },
     ],
@@ -105,16 +105,16 @@ export const MarketingAgencyBrandingLanding = () => (
   <>
     <Helmet>
       <title>Marketing Agency Branding &amp; Logo Design | Ebaq Design</title>
-      <meta name="description" content="Marketing agency branding by a senior freelance designer in NYC: logo, pitch deck, social templates, and website. Brand identity in one week, $3,000 flat." />
+      <meta name="description" content="Marketing agency branding by a senior freelance designer in NYC: logo, pitch deck, social templates, and website. Brand identity in one week, $4,000 flat." />
       <link rel="canonical" href={pageUrl} />
       <meta property="og:type" content="website" />
       <meta property="og:url" content={pageUrl} />
       <meta property="og:title" content="Marketing Agency Branding & Logo Design | Ebaq Design" />
-      <meta property="og:description" content="Marketing agency branding by a senior freelance designer in NYC: logo, pitch deck, social templates, and website. Brand identity in one week, $3,000 flat." />
+      <meta property="og:description" content="Marketing agency branding by a senior freelance designer in NYC: logo, pitch deck, social templates, and website. Brand identity in one week, $4,000 flat." />
       <meta property="og:image" content={`${siteUrl}${WN}/10-deck.jpg`} />
       <meta name="twitter:card" content="summary_large_image" />
       <meta name="twitter:title" content="Marketing Agency Branding & Logo Design | Ebaq Design" />
-      <meta name="twitter:description" content="Logo, pitch deck, social templates, and website for marketing agencies. Brand identity in one week, guaranteed, $3,000 flat." />
+      <meta name="twitter:description" content="Logo, pitch deck, social templates, and website for marketing agencies. Brand identity in one week, guaranteed, $4,000 flat." />
     </Helmet>
     <IndustryLandingTemplate {...config} />
   </>

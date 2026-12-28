@@ -36,7 +36,7 @@ export default async function contact(req, res) {
         to: ["arek@ebaqdesign.com"],
         reply_to: email,
         subject: "New project inquiry",
-        text: `Name: ${firstName} ${lastName}\nEmail: ${email}\nPhone: ${phone || "Not provided"}\nServices: ${data.services.join(", ") || "Not selected"}\nReady to invest at least $3,000: Yes\n\nMessage:\n${message}`,
+        text: `Name: ${firstName} ${lastName}\nEmail: ${email}\nPhone: ${phone || "Not provided"}\nServices: ${data.services.join(", ") || "Not selected"}\nReady to invest at least $4,000: Yes\n\nMessage:\n${message}`,
       }),
     });
     if (!response.ok) return res.status(502).json({ error: "Unable to send message" });

@@ -86,25 +86,25 @@ export const tools = ["Figma", "Adobe Illustrator", "Framer", "Webflow", "Next.j
 
 export const pricing = {
   currency: "USD",
-  weeklyRate: 3000,
-  monthlyRate: 10000,
-  weekly: "$3,000",
-  monthly: "$10,000",
+  weeklyRate: 4000,
+  monthlyRate: 15000,
+  weekly: "$4,000",
+  monthly: "$15,000",
   summary:
-    "A flat $3,000 per week for any design work: branding, logo animation, motion graphics, pitch decks, web design, or web development.",
+    "A flat $4,000 per week for any design work: branding, logo animation, motion graphics, pitch decks, web design, or web development.",
   guarantee:
-    "A new brand identity or rebrand (the Brand Sprint) is delivered in one week, guaranteed, for $3,000 total.",
+    "A new brand identity or rebrand (the Brand Sprint) is delivered in one week, guaranteed, for $4,000 total.",
   payment: "Once we agree on scope and timing, I send the agreement and invoice. Payment for the booked engagement is due upfront, before work begins.",
-  bookingIntro: "Engagements start at $3,000, paid upfront. Use this call to discuss your business, scope, timing, and fit.",
+  bookingIntro: "Engagements start at $4,000, paid upfront. Use this call to discuss your business, scope, timing, and fit.",
   fixedTotal:
-    "Bigger projects add weeks at the same flat rate. The number of weeks is agreed on the kickoff call, so the total price is fixed before work starts. Revisions within the agreed scope are included and there is no hourly billing. The weekly rate is fixed; the $10,000 monthly option applies when a month is booked upfront.",
+    "Bigger projects add weeks at the same flat rate. The number of weeks is agreed on the kickoff call, so the total price is fixed before work starts. Revisions within the agreed scope are included and there is no hourly billing. The weekly rate is fixed; the $15,000 four-week option applies when a month is booked upfront.",
 };
 
 export const brandSprint = {
   name: "Brand Sprint",
   duration: "One week, guaranteed",
-  price: "$3,000 flat",
-  description: "A complete brand identity or rebrand, delivered in one week for a flat $3,000.",
+  price: "$4,000 flat",
+  description: "A complete brand identity or rebrand, delivered in one week for a flat $4,000.",
   deliverables: [
     "Several logo concepts",
     "Revisions within the agreed scope",
@@ -121,11 +121,11 @@ export const brandSprint = {
 
 // How a full project grows past the first week. Every week is optional and the same flat rate.
 export const weekPlan = [
-  { weeks: "Week 1", name: "Brand Sprint", detail: "Brand identity or rebrand: logo, logo animation, colors, typography, guidelines, and launch mockups.", price: "$3,000" },
-  { weeks: "Week 2", name: "Motion & launch assets", detail: "Motion graphics, animated social posts, and a pitch deck.", price: "$3,000" },
-  { weeks: "Week 3", name: "Website design", detail: "Website design in Figma, from homepage to key pages.", price: "$3,000" },
-  { weeks: "Weeks 4–5", name: "Website development", detail: "Built in Framer, Webflow, or Next.js; the number of weeks depends on the page count.", price: "$3,000 per week" },
-  { weeks: "Ongoing", name: "Monthly partnership", detail: "Ongoing brand, web, and motion work for growing teams.", price: "$10,000 per month" },
+  { weeks: "Week 1", name: "Brand Sprint", detail: "Brand identity or rebrand: logo, logo animation, colors, typography, guidelines, and launch mockups.", price: "$4,000" },
+  { weeks: "Week 2", name: "Motion & launch assets", detail: "Motion graphics, animated social posts, and a pitch deck.", price: "$4,000" },
+  { weeks: "Week 3", name: "Website design", detail: "Website design in Figma, from homepage to key pages.", price: "$4,000" },
+  { weeks: "Weeks 4–5", name: "Website development", detail: "Built in Framer, Webflow, or Next.js; the number of weeks depends on the page count.", price: "$4,000 per week" },
+  { weeks: "Ongoing", name: "Monthly partnership", detail: "Ongoing brand, web, and motion work for growing teams.", price: "$15,000 for four weeks" },
 ];
 
 export const industries = [
@@ -139,14 +139,15 @@ export const industries = [
   "Luxury and hospitality services",
 ];
 
-export type FactFaq = { question: string; answer: string };
+export type FactFaq = { question: string; answer: string; source?: { label: string; href: string } };
 
 // Plain-text answers that the homepage FAQ, the FAQPage schema and llms files share.
 export const pricingFaqs: FactFaq[] = [
+  { question: "Why is a week $4,000?", answer: "You book a dedicated week with a senior brand designer focused on your project, not just a quick logo. That’s 40 hours at an effective rate of $100/hour. Book four weeks for $15,000 instead of $16,000 and save $1,000. For comparison, a 2026 contractor bill-rate report from Creative People puts mid/senior brand design at a median $125/hour and principal design at $150/hour (including agency fees).", source: { label: "Creative People’s 2026 bill-rate report", href: "https://www.creativepeopleinc.com/bill-rate-report-2026" } },
   {
-    question: "Is the $3,000 per week or per project?",
+    question: "Is the $4,000 per week or per project?",
     answer:
-      "The weekly rate is $3,000. A scoped Brand Sprint takes one week and costs $3,000 total. Website, extended motion, and other work are scoped separately. You can book additional weeks at $3,000 each or a month upfront for $10,000. We agree on the scope, schedule, and total before work starts.",
+      "The weekly rate is $4,000. A scoped Brand Sprint takes one week and costs $4,000 total. Website, extended motion, and other work are scoped separately. You can book additional weeks at $4,000 each or a month upfront for $15,000. We agree on the scope, schedule, and total before work starts.",
   },
   {
     question: "Is the one-week timeline guaranteed?",
@@ -161,7 +162,7 @@ export const pricingFaqs: FactFaq[] = [
   {
     question: "What if I need more than branding?",
     answer:
-      "Add weeks at the same flat rate. Motion graphics, animated social posts, or a pitch deck usually take one more week. Website design in Figma is another week, and development in Framer, Webflow, or Next.js takes one or two more, depending on the page count. A month booked upfront is $10,000, with its scope and priorities agreed before starting.",
+      "Add weeks at the same flat rate. Motion graphics, animated social posts, or a pitch deck usually take one more week. Website design in Figma is another week, and development in Framer, Webflow, or Next.js takes one or two more, depending on the page count. A month booked upfront is $15,000, with its scope and priorities agreed before starting.",
   },
   {
     question: "Are revisions included?",
@@ -173,7 +174,7 @@ export const pricingFaqs: FactFaq[] = [
   },
   {
     question: "Are your rates negotiable?",
-    answer: "My weekly rate is fixed at $3,000. I don't negotiate the rate, but I'll help you identify the right scope and priorities before you commit. A month booked upfront is $10,000.",
+    answer: "My weekly rate is fixed at $4,000. I don't negotiate the rate, but I'll help you identify the right scope and priorities before you commit. A month booked upfront is $15,000.",
   },
   {
     question: "When do I pay?",
@@ -181,7 +182,7 @@ export const pricingFaqs: FactFaq[] = [
   },
   {
     question: "What happens on the introductory call?",
-    answer: "We'll discuss your business, what you need, and when you need it. I'll answer your questions, confirm availability, and help determine whether we're a good fit. If we decide to work together, we'll confirm the scope, start date, and next steps. Engagements start at $3,000, paid upfront.",
+    answer: "We'll discuss your business, what you need, and when you need it. I'll answer your questions, confirm availability, and help determine whether we're a good fit. If we decide to work together, we'll confirm the scope, start date, and next steps. Engagements start at $4,000, paid upfront.",
   },
 ];
 

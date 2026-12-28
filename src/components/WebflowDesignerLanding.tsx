@@ -26,7 +26,7 @@ const config: IndustryLandingConfig = {
   caseStudy: { slug: "brevidee", title: "Brevidee: EdTech Branding Case Study" },
   hero: {
     heading: "Webflow Designer\n& Developer, NYC",
-    description: "Ebaq Design designs and builds Webflow websites in two to three weeks for $3,000 per week,\nwith the CMS set up so your team can publish without a developer. You work directly with a senior designer whose own site ran on Webflow for over six years.",
+    description: "Ebaq Design designs and builds Webflow websites in two to three weeks for $4,000 per week,\nwith the CMS set up so your team can publish without a developer. You work directly with a senior designer whose own site ran on Webflow for over six years.",
     rows: [
       [
         { type: "video", src: `${WF}/brevidee-website.mp4`, alt: "Brevidee website built in Webflow", bgColor: "#000000" },
@@ -90,13 +90,13 @@ const config: IndustryLandingConfig = {
   faq: {
     heading: "Questions about\nWebflow websites",
     items: [
-      { question: "How much does a Webflow website cost?", answer: "$3,000 per week, flat. Design in Figma takes about one week and the Webflow build one or two more, depending on the page count, so a site usually takes two to three weeks: $6,000 to $9,000 in total, fixed on the kickoff call. Webflow bills its hosting plan separately." },
+      { question: "How much does a Webflow website cost?", answer: "$4,000 per week, flat. Design in Figma takes about one week and the Webflow build one or two more, depending on the page count, so a site usually takes two to three weeks: $8,000 to $12,000 in total, fixed on the kickoff call. Webflow bills its hosting plan separately." },
       { question: "Have you built websites in Webflow?", answer: "Yes. My own site, ebaqdesign.com, ran on Webflow for over six years, with hundreds of articles in its CMS. I built the Brevidee website in Webflow, and the Periti Digital website I designed launched on Webflow too." },
       { question: "Webflow or Framer: which should I choose?", answer: "Webflow suits larger sites built around a CMS: a blog, case studies, or many service pages. Framer suits marketing sites with lots of motion that a small team updates often, and Next.js suits sites that need custom functionality. I recommend one on the kickoff call.", link: { label: "Framer design and development", href: "/framer-designer" } },
       { question: "Can you move my site to Webflow from WordPress or Squarespace?", answer: "Yes. I moved my own site from WordPress to Webflow. Your new site is designed in Figma, built in Webflow, and launched with redirects from the old URLs, so existing links and search results land on the new pages.", link: { label: "Webflow vs WordPress", href: "/compare/webflow-vs-wordpress" } },
-      { question: "Can you design both our brand identity and our Webflow website?", answer: "Yes. Week one is the brand identity: logo, colors, typography, and guidelines, $3,000 flat. Then a week of website design in Figma and one or two weeks of Webflow development at the same weekly rate. One senior designer does both, so the site matches the brand without an agency hand-off." },
-      { question: "Can you build a Webflow site for my existing brand?", answer: "Yes. If the brand is in good shape, the website builds on it. If it needs work first, the one-week Brand Sprint comes before the website, for $3,000." },
-      { question: "Will my team be able to update the site?", answer: "Yes. The site is handed over with the CMS set up and a walkthrough, so your team can update pages, posts, and case studies without a developer. Ongoing design and updates are $10,000 per month." },
+      { question: "Can you design both our brand identity and our Webflow website?", answer: "Yes. Week one is the brand identity: logo, colors, typography, and guidelines, $4,000 flat. Then a week of website design in Figma and one or two weeks of Webflow development at the same weekly rate. One senior designer does both, so the site matches the brand without an agency hand-off." },
+      { question: "Can you build a Webflow site for my existing brand?", answer: "Yes. If the brand is in good shape, the website builds on it. If it needs work first, the one-week Brand Sprint comes before the website, for $4,000." },
+      { question: "Will my team be able to update the site?", answer: "Yes. The site is handed over with the CMS set up and a walkthrough, so your team can update pages, posts, and case studies without a developer. Ongoing design and updates are $15,000 per month." },
       { question: "What should a startup ask before hiring a Webflow designer?", answer: "Ask who will design and build the site, what the CMS covers, and how content, integrations, testing, account ownership, and handoff are handled. Confirm hosting and third-party fees separately.", link: { label: "Brevidee case study", href: "/work/brevidee" } },
       { question: "Who will I work with?", answer: `Arek Dvornechuck, a senior freelance graphic designer in ${studio.location} with ${founder.experience} of experience. You work with me directly from the first call to launch, with no account managers and no junior designers.` },
     ],
@@ -108,16 +108,16 @@ export const WebflowDesignerLanding = () => (
   <>
     <Helmet>
       <title>Webflow Designer &amp; Developer in NYC | Ebaq Design</title>
-      <meta name="description" content="Webflow designer and developer in NYC: a senior freelance designer who designs your site in Figma and builds it in Webflow, CMS and SEO included. $3,000/week." />
+      <meta name="description" content="Webflow designer and developer in NYC: a senior freelance designer who designs your site in Figma and builds it in Webflow, CMS and SEO included. $4,000/week." />
       <link rel="canonical" href={pageUrl} />
       <meta property="og:type" content="website" />
       <meta property="og:url" content={pageUrl} />
       <meta property="og:title" content="Webflow Designer & Developer in NYC | Ebaq Design" />
-      <meta property="og:description" content="Webflow designer and developer in NYC: a senior freelance designer who designs your site in Figma and builds it in Webflow, CMS and SEO included. $3,000/week." />
+      <meta property="og:description" content="Webflow designer and developer in NYC: a senior freelance designer who designs your site in Figma and builds it in Webflow, CMS and SEO included. $4,000/week." />
       <meta property="og:image" content={`${siteUrl}${BV}/10-website.jpg`} />
       <meta name="twitter:card" content="summary_large_image" />
       <meta name="twitter:title" content="Webflow Designer & Developer in NYC | Ebaq Design" />
-      <meta name="twitter:description" content="Webflow websites designed in Figma and built by a senior designer in NYC, with the CMS set up for your team. $3,000 per week." />
+      <meta name="twitter:description" content="Webflow websites designed in Figma and built by a senior designer in NYC, with the CMS set up for your team. $4,000 per week." />
     </Helmet>
     <IndustryLandingTemplate {...config} />
   </>

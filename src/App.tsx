@@ -23,7 +23,7 @@ function App() {
         <title>Branding Expert NYC | Branding & Web | Ebaq Design</title>
         <meta
       name="description"
-      content="Arek Dvornechuck, Branding Expert in New York: branding, logo design, brand strategy, Framer and Webflow websites, and motion. $3,000/week."
+      content="Arek Dvornechuck, Branding Expert in New York: branding, logo design, brand strategy, Framer and Webflow websites, and motion. $4,000/week."
     />
         <link rel="canonical" href="https://www.ebaqdesign.com/" />
         <meta property="og:type" content="website" />
@@ -32,7 +32,7 @@ function App() {
         <meta property="og:title" content="Branding Expert NYC | Branding & Web | Ebaq Design" />
         <meta
       property="og:description"
-      content="Branding Expert in Brooklyn, New York. Brand identity in one week, guaranteed, for $3,000 flat; websites (Framer, Webflow), motion, and decks at the same weekly rate."
+      content="Branding Expert in Brooklyn, New York. Brand identity in one week, guaranteed, for $4,000 flat; websites (Framer, Webflow), motion, and decks at the same weekly rate."
     />
         <meta property="og:image" content="https://www.ebaqdesign.com/social-home-og.png" />
         <meta property="og:image:alt" content="Design a brand that fits your ambition. Ebaq Design." />
@@ -40,7 +40,7 @@ function App() {
         <meta name="twitter:title" content="Branding Expert NYC | Branding & Web | Ebaq Design" />
         <meta
       name="twitter:description"
-      content="Branding Expert in NYC. Brand identity in one week, guaranteed, for $3,000 flat."
+      content="Branding Expert in NYC. Brand identity in one week, guaranteed, for $4,000 flat."
     />
         <meta name="twitter:image" content="https://www.ebaqdesign.com/social-home-og.png" />
         <meta name="twitter:image:alt" content="Design a brand that fits your ambition. Ebaq Design." />

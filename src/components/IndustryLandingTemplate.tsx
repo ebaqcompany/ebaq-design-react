@@ -41,7 +41,7 @@ export type IndustryLandingConfig = {
   bannerLines?: [string, string];
 };
 
-const deliverablesDescription = "One designer, one flat weekly rate. Your brand identity is delivered in one week, guaranteed, for $3,000. The website follows: a week of design in Figma, then one or two weeks of development at the same rate, depending on the page count.";
+const deliverablesDescription = "One designer, one flat weekly rate. Your brand identity is delivered in one week, guaranteed, for $4,000. The website follows: a week of design in Figma, then one or two weeks of development at the same rate, depending on the page count.";
 
 const buildSchemas = ({ path, breadcrumb, service, caseStudy, faq }: IndustryLandingConfig) => {
   const pageUrl = `${siteUrl}${path}`;
@@ -155,14 +155,14 @@ export const IndustryLandingTemplate = (config: IndustryLandingConfig) => {
         <div id={preview.anchor}>
           <Layout350Preview
             eyebrow={preview.eyebrow}
-            heading={preview.heading ?? "$3k goes a long way. All this plus much more"}
+            heading={preview.heading ?? "$4k goes a long way. All this plus much more"}
             items={preview.items}
             link={preview.caseStudyLinkLabel ? { href: `/work/${config.caseStudy.slug}`, label: preview.caseStudyLinkLabel } : undefined}
           />
         </div>
         {testimonial && <IndustryTestimonial {...testimonial} />}
         {config.brandDesignLayout && <>
-          <Pricing8 surface="white" tagline="Pricing" heading="Priced weekly or monthly" description="Hire me for a flat weekly rate with guaranteed deliverables. Or choose a monthly plan for a bigger project and save $2,000." bookingHref="#book" />
+          <Pricing8 surface="white" tagline="Pricing" heading="Priced weekly or monthly" description="Hire me for a flat weekly rate with guaranteed deliverables. Or choose a monthly plan for a bigger project and save $1,000." bookingHref="#book" />
           <AiLandingAbout heading={aboutHeading} />
           <AiLandingServices />
           <Comparison heading="Compare scope, timeline, and who does the work" rows={[
