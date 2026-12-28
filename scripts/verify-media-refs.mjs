@@ -19,7 +19,15 @@ const files = [...walk(join(root, 'src')), ...walk(join(publicDir, 'content')), 
 const pattern = /(?<![\w$}])((?:https?:\/\/(?:www\.)?ebaqdesign\.com)?\/[A-Za-z0-9_\-./%() ]+?\.(?:png|jpe?g|gif|webp|avif|svg|mp4|webm))(?=["'`)\s?#,\\])/gi
 const problems = []
 for (const file of files) {
-  for (const [, raw] of readFileSync(file, 'utf8').matchAll(pattern)) {
+  const source = readFileSync(file, 'utf8')
+  // Rich-text embeds assemble their local thumbnail paths at render time. Verify those too.
+  if (/\/content\/(?:blog|podcast)\//.test(file)) {
+    for (const [, id] of source.matchAll(/youtube(?:-nocookie)?\.com\/embed\/([A-Za-z0-9_-]{11})/g)) {
+      const path = `/images/youtube/${id}.webp`
+      if (!existsSync(join(publicDir, path))) problems.push(`${relative(root, file)}: missing YouTube thumbnail ${path}`)
+    }
+  }
+  for (const [, raw] of source.matchAll(pattern)) {
     if (raw.startsWith('//')) continue
     const path = decodeURIComponent(raw.replace(/^https?:\/\/(?:www\.)?ebaqdesign\.com/, ''))
     if (!existsSync(join(publicDir, path))) problems.push(`${relative(root, file)}: missing ${path}`)
