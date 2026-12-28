@@ -15,8 +15,8 @@ export const unlinkRetiredBlogPosts = (html: string) => html.replace(/<a\b[^>]*>
 // A YouTube iframe loads about a megabyte of player code whether or not anyone presses play, so embeds
 // start as their thumbnail (saved locally by scripts/localize-youtube-thumbnails.mjs) and a play button;
 // main.tsx swaps in the real player on click.
-export const youtubeFacade = (id: string, title = "") =>
-  `<button type="button" class="youtube-facade" data-youtube-id="${id}" data-title="${title}" aria-label="${title ? `Play video: ${title}` : "Play video"}"><img src="/images/youtube/${id}.webp" alt="" width="960" height="540" loading="lazy" decoding="async"><span class="youtube-facade-play" aria-hidden="true"></span></button>`;
+export const youtubeFacade = (id: string, title = "", thumbnail = `/images/youtube/${id}.webp`) =>
+  `<button type="button" class="youtube-facade" data-youtube-id="${id}" data-title="${title}" aria-label="${title ? `Play video: ${title}` : "Play video"}"><img src="${thumbnail}" alt="" width="960" height="540" loading="lazy" decoding="async"><span class="youtube-facade-play" aria-hidden="true"></span></button>`;
 
 const youtubeIframe = /<iframe\b([^>]*)\bsrc=(["'])(?:https?:)?\/\/(?:www\.)?youtube(?:-nocookie)?\.com\/embed\/([A-Za-z0-9_-]{11})[^"']*\2([^>]*)>\s*<\/iframe>/gi;
 
@@ -29,5 +29,7 @@ export const normalizeVideoEmbeds = (html: string) => html.replace(
 ).replace(youtubeIframe, (_iframe, before: string, _quote: string, id: string, after: string) => {
   // The title attribute is already HTML-escaped, so it is reused as is.
   const title = `${before} ${after}`.match(/\stitle=(["'])(.*?)\1/i)?.[2] ?? "";
-  return youtubeFacade(id, title);
+  // A publisher can explicitly use an existing first-party cover instead of a generated thumbnail.
+  const thumbnail = `${before} ${after}`.match(/\sdata-youtube-thumbnail=(["'])(\/images\/[A-Za-z0-9_\/-]+\.webp)\1/i)?.[2];
+  return youtubeFacade(id, title, thumbnail);
 });
