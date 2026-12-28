@@ -10,7 +10,7 @@ export const founderDecisionContent = {
       label: "Clear investment",
       heading: "Know the price before the project starts",
       value:
-        "A flat $3,000 per week. The Brand Sprint (a new brand identity or rebrand) is delivered in one week, guaranteed, so it costs $3,000 in total. Websites, motion, and pitch decks add weeks at the same rate, agreed before work starts.",
+        "A flat $4,000 per week. The Brand Sprint (a new brand identity or rebrand) is delivered in one week, guaranteed, so it costs $4,000 in total. Websites, motion, and pitch decks add weeks at the same rate, agreed before work starts.",
     },
     {
       label: "Focused process",
@@ -34,7 +34,7 @@ export const founderDecisionContent = {
     {
       question: "How much does a Brand Sprint cost?",
       answer:
-        "The Brand Sprint is $3,000 flat and takes one week, guaranteed. Every additional week of design or development is the same $3,000, and ongoing work is $10,000 per month.",
+        "The Brand Sprint is $4,000 flat and takes one week, guaranteed. Every additional week of design or development is the same $4,000, and ongoing work is $15,000 per month.",
     },
     {
       question: "How long does the branding process take?",

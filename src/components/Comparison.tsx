@@ -59,11 +59,11 @@ export const Comparison = (props: ComparisonProps) => {
 };
 
 export const ComparisonDefaults: Props = {
-  heading: "Impressive work,\nsuper fast. For just $3k",
+  heading: "Impressive work,\nsuper fast. For just $4k",
   leftTitle: "Ebaq Design",
   rightTitle: "Traditional Agency",
   rows: [
-    { left: "$3k/wk or $10k/mo", right: "$25k - $100k+" },
+    { left: "$4k/wk or $15k/mo", right: "$25k - $100k+" },
     { left: "1 week to brand", right: "3 - 9 months or more" },
     { left: "Direct senior designer", right: "Account managers" },
     { left: "Senior designer", right: "Junior designers" },

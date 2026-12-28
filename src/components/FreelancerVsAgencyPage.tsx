@@ -16,13 +16,13 @@ import { buildBreadcrumbSchema, serializeJsonLd } from "../content/structuredDat
 // directly, with real market benchmarks and honest notes on when an agency is still the better choice.
 const pageUrl = `${siteUrl}/compare/freelancer-vs-agency`;
 const pageDescription =
-  "Compare a senior freelance brand designer ($3,000/week, 1-week Brand Sprint) vs a traditional branding agency ($25,000–$150,000+, 6–16 weeks) by cost, timeline, stage, and who does the work.";
+  "Compare a senior freelance brand designer ($4,000/week, 1-week Brand Sprint) vs a traditional branding agency ($25,000–$150,000+, 6–16 weeks) by cost, timeline, stage, and who does the work.";
 
 const fits = [
   {
     title: "Hire a senior freelancer when",
     points: [
-      "You are pre-seed, seed, or Series A with a $3,000–$15,000 budget.",
+      "You are pre-seed, seed, or Series A with a $4,000–$15,000 budget.",
       "You need a brand identity in 1 week or a brand plus website in 3–4 weeks.",
       "One or two founders make the final decisions quickly.",
       "You want direct collaboration with a 20-year senior designer—not an account manager.",
@@ -50,19 +50,19 @@ const fits = [
 const stageRows = [
   {
     stage: "Pre-seed / MVP launch",
-    budget: "$3,000–$6,000",
+    budget: "$4,000–$8,000",
     recommendation: "Senior freelancer (Brand Sprint)",
     reason: "Get a credible logo, color, type, guidelines, and launch assets in 1 week—add a pitch deck in week 2.",
   },
   {
     stage: "Seed startup (brand + site)",
-    budget: "$9,000–$12,000",
+    budget: "$12,000–$15,000",
     recommendation: "Senior freelancer (3–4 weeks)",
     reason: "One designer ships the identity, Figma site, and Framer or Webflow build with zero handoff drift.",
   },
   {
     stage: "Growing SMB / focused rebrand",
-    budget: "$3,000–$15,000",
+    budget: "$4,000–$15,000",
     recommendation: "Senior freelancer or boutique",
     reason: "Fast rebrand without 3 months of workshops—ideal for law firms, real estate teams, and consultancies.",
   },
@@ -100,7 +100,7 @@ const faqs: FactFaq[] = [
   },
   {
     question: "Can one senior freelancer handle both brand identity and website design?",
-    answer: "Yes. At Ebaq Design, Week 1 covers the complete brand identity ($3,000), Week 2 covers motion or a pitch deck ($3,000), Week 3 covers website design in Figma ($3,000), and Weeks 4–5 cover development in Framer, Webflow, or Next.js ($3,000/week)—so the brand and site look like one cohesive company.",
+    answer: "Yes. At Ebaq Design, Week 1 covers the complete brand identity ($4,000), Week 2 covers motion or a pitch deck ($4,000), Week 3 covers website design in Figma ($4,000), and Weeks 4–5 cover development in Framer, Webflow, or Next.js ($4,000/week)—so the brand and site look like one cohesive company.",
   },
   {
     question: "What is the main risk of hiring one person instead of an agency?",
@@ -139,7 +139,7 @@ export const FreelancerVsAgencyPage = () => (
   <div className="relative bg-white text-black">
     <Helmet>
       <title>Freelance Designer vs Agency: Cost &amp; Who Does the Work | Ebaq Design</title>
-      <meta name="description" content="Compare a senior freelance brand designer ($3,000/week, 1-week Brand Sprint) vs a traditional branding agency ($25,000–$150,000+, 6–16 weeks) by cost, timeline, stage, and who does the work." />
+      <meta name="description" content="Compare a senior freelance brand designer ($4,000/week, 1-week Brand Sprint) vs a traditional branding agency ($25,000–$150,000+, 6–16 weeks) by cost, timeline, stage, and who does the work." />
       <link rel="canonical" href={pageUrl} />
       <meta property="og:type" content="website" />
       <meta property="og:url" content={pageUrl} />
@@ -183,7 +183,7 @@ export const FreelancerVsAgencyPage = () => (
         heading={"What you pay for,\nside by side"}
         leftTitle="Senior freelancer (Ebaq)"
         rows={[
-          { left: `${pricing.weekly} flat for 1-week identity ($9k–$12k with site)`, right: "$25,000–$150,000+ typical agency project fee" },
+          { left: `${pricing.weekly} flat for 1-week identity ($12k–$15k with site)`, right: "$25,000–$150,000+ typical agency project fee" },
           { left: "1 week guaranteed for identity (3–4 wks with site)", right: "6–16 weeks across discovery, strategy, and reviews" },
           { left: "Direct access to one senior designer (20+ yrs, ex-C&G&H)", right: "Account manager plus mixed senior and junior team" },
           { left: "Fixed total upfront; revisions within scope included", right: "Multi-stage approvals and paid change orders" },

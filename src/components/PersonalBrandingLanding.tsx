@@ -55,7 +55,7 @@ const config: IndustryLandingConfig = {
   ] },
   bannerLines: ["Build a personal brand that reflects the work you do.", "Make every introduction feel unmistakably yours."],
   faq: { heading: "Questions about personal branding", items: [
-    { question: "How much does personal branding cost?", answer: "$3,000 per week, flat. A scoped brand identity or rebrand is delivered in one week for $3,000, guaranteed. Additional work is scoped separately at the same weekly rate, or a month booked upfront is $10,000. Scope, timing, and total are agreed before booking, and payment is upfront." },
+    { question: "How much does personal branding cost?", answer: "$4,000 per week, flat. A scoped brand identity or rebrand is delivered in one week for $4,000, guaranteed. Additional work is scoped separately at the same weekly rate, or a month booked upfront is $15,000. Scope, timing, and total are agreed before booking, and payment is upfront." },
     { question: "What does the identity include?", answer: "The agreed Brand Sprint includes logo concepts and final variations, colors, typography, guidelines, logo animation, and agreed launch assets. Revisions within scope and editable source files are included. We confirm deliverables before starting." },
     { question: "Have you designed a personal brand before?", answer: "Yes. For speaking director and coach Nathalie Sadler, I designed a luxury personal identity with an NS monogram, wordmark, typography, colors, logo animation, social graphics, and website design. Your brand’s style is shaped around your own work and audience.", link: { label: "the Nathalie Sadler case study", href: "/work/nathalie-sadler" } },
     { question: "Can you design my website too?", answer: "Yes. Website design and development are scoped separately. Design in Figma generally takes one week, followed by one or two weeks of development in Framer, Webflow, or Next.js, depending on the agreed scope and page count." },
@@ -69,7 +69,7 @@ const config: IndustryLandingConfig = {
 export const PersonalBrandingLanding = () => <>
   <Helmet>
     <title>Personal Branding &amp; Website Design | Ebaq Design</title>
-    <meta name="description" content="Personal branding for founders, speakers, consultants and experts: logo, identity and website design. One-week brand identity for $3,000." />
+    <meta name="description" content="Personal branding for founders, speakers, consultants and experts: logo, identity and website design. One-week brand identity for $4,000." />
     <link rel="canonical" href={pageUrl} />
     <meta property="og:type" content="website" />
     <meta property="og:url" content={pageUrl} />
@@ -78,7 +78,7 @@ export const PersonalBrandingLanding = () => <>
     <meta property="og:image" content={`${siteUrl}${NS}/thumbnail.webp`} />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Personal Branding & Website Design | Ebaq Design" />
-    <meta name="twitter:description" content="A personal brand identity in one week for $3,000. Website work scoped separately." />
+    <meta name="twitter:description" content="A personal brand identity in one week for $4,000. Website work scoped separately." />
   </Helmet>
   <IndustryLandingTemplate {...config} />
 </>;

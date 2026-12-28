@@ -12,7 +12,7 @@ import { ServiceProcess } from "./ServiceProcess";
 
 const pageUrl = `${siteUrl}/design-monthly`;
 const title = "Design Monthly | Monthly Branding and Web Design | Ebaq Design";
-const description = "Book a month of senior freelance design for $10,000 upfront. Agree on a fixed scope for branding, web design, development, or launch assets.";
+const description = "Book a month of senior freelance design for $15,000 upfront. Agree on a fixed scope for branding, web design, development, or launch assets.";
 
 const engagements = [
   {
@@ -37,7 +37,7 @@ const questions = [
   { title: "What can fit in one month?", answer: "We agree on a specific set of deliverables before you book. Page count, content readiness, development needs, and review timing determine what fits." },
   { title: "When do I pay?", answer: pricing.payment },
   { title: "Are revisions included?", answer: "Yes. Revisions within the agreed scope are included." },
-  { title: "What if I only need a brand identity?", answer: 'The <a href="/brand-sprint">Brand Sprint</a> delivers a complete brand identity or rebrand in one week for $3,000.' },
+  { title: "What if I only need a brand identity?", answer: 'The <a href="/brand-sprint">Brand Sprint</a> delivers a complete brand identity or rebrand in one week for $4,000.' },
 ];
 
 const schemas = [
@@ -59,7 +59,7 @@ export const DesignMonthlyPage = () => (
   <div className="relative bg-white">
     <Helmet>
       <title>Design Monthly | Monthly Branding and Web Design | Ebaq Design</title>
-      <meta name="description" content="Book a month of senior freelance design for $10,000 upfront. Agree on a fixed scope for branding, web design, development, or launch assets." />
+      <meta name="description" content="Book a month of senior freelance design for $15,000 upfront. Agree on a fixed scope for branding, web design, development, or launch assets." />
       <link rel="canonical" href={pageUrl} />
       <meta property="og:type" content="website" />
       <meta property="og:url" content={pageUrl} />

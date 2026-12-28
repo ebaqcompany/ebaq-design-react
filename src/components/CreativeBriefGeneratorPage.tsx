@@ -103,9 +103,9 @@ const timelineOptions: { id: TimelineId; name: string; detail: string }[] = [
 ];
 
 const budgetOptions: { id: BudgetId; name: string; detail: string }[] = [
-  { id: "sprint", name: "$3,000 (1-week Brand Sprint)", detail: "Focused senior sprint: logo, identity, guidelines & animation." },
-  { id: "brand-web", name: "$6,000–$10,000", detail: "Brand identity plus website design & build or a full month." },
-  { id: "full", name: "$10,000+", detail: "Full brand strategy, visual system, motion, and multi-page site." },
+  { id: "sprint", name: "$4,000 (1-week Brand Sprint)", detail: "Focused senior sprint: logo, identity, guidelines & animation." },
+  { id: "brand-web", name: "$8,000–$15,000", detail: "Brand identity plus website design & build or a full month." },
+  { id: "full", name: "$15,000+", detail: "Full brand strategy, visual system, motion, and multi-page site." },
   { id: "unsure", name: "Not sure yet", detail: "Show me a transparent estimate based on my scope." },
 ];
 
@@ -394,7 +394,7 @@ export const CreativeBriefGeneratorPage = () => {
   const sendToArek = async (event: React.FormEvent) => {
     event.preventDefault();
     if (!investmentReady) {
-      setSendStatus({ kind: "error", text: "Sorry, I can’t accept projects below $3,000 per week." });
+      setSendStatus({ kind: "error", text: "Sorry, I can’t accept projects below $4,000 per week." });
       return;
     }
     setSending(true);
@@ -1024,7 +1024,7 @@ export const CreativeBriefGeneratorPage = () => {
                             onChange={(event) => setInvestmentReady(event.target.checked)}
                             className="mt-0.5 size-4 shrink-0 accent-brand-primary"
                           />
-                          <span>My budget starts at $3,000+ for senior design execution.</span>
+                          <span>My budget starts at $4,000+ for senior design execution.</span>
                         </label>
                         {sendStatus.kind === "error" && <p className="text-xs text-red-400">{sendStatus.text}</p>}
                         <button

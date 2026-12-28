@@ -22,7 +22,7 @@ const config: IndustryLandingConfig = {
   caseStudy: { slug: "next-dimension", title: "NextDim AI: Healthcare AI Branding Case Study" },
   hero: {
     heading: "Senior Freelance\nBrand Designer",
-    description: "Agency-level brand identity from one senior designer, without the agency.\nOver 20 years of experience, a complete identity in one week, $3,000 flat.",
+    description: "Agency-level brand identity from one senior designer, without the agency.\nOver 20 years of experience, a complete identity in one week, $4,000 flat.",
     rows: [
       [
         { type: "image", src: `${ND}/hero.webp`, alt: "NextDim AI brand identity" },
@@ -43,7 +43,7 @@ const config: IndustryLandingConfig = {
     points: [
       { title: "The senior person does the work", body: "No account managers and no junior designers. You work with Arek from the first call to the final files." },
       { title: "Over 20 years of experience", body: "Previously a Senior Graphic Designer at Chermayeff & Geismar & Haviv, now working directly with startups and growing businesses." },
-      { title: "A price you can plan around", body: "A complete brand identity in one week for $3,000 flat. Websites, decks and motion add weeks at the same rate, agreed before work starts." },
+      { title: "A price you can plan around", body: "A complete brand identity in one week for $4,000 flat. Websites, decks and motion add weeks at the same rate, agreed before work starts." },
       { title: "Proof in funded startups", body: "NextDim AI and Orbio both secured seed rounds after their rebrands, $2.5M and $1.2M." },
     ],
   },
@@ -87,7 +87,7 @@ const config: IndustryLandingConfig = {
   faq: {
     heading: "Questions about hiring\na senior freelancer",
     items: [
-      { question: "How much does a senior freelance brand designer cost?", answer: "Published senior freelance brand identity packages run from about $2,500 to $10,000. My rate is $3,000 per week, flat: a complete brand identity or rebrand is delivered in one week for $3,000, and a website or pitch deck adds weeks at the same rate." },
+      { question: "How much does a senior freelance brand designer cost?", answer: "Published senior freelance brand identity packages run from about $2,500 to $10,000. My rate is $4,000 per week, flat: a complete brand identity or rebrand is delivered in one week for $4,000, and a website or pitch deck adds weeks at the same rate." },
       { question: "What makes a brand designer senior?", answer: "Years alone don't. Look for full identity systems in the portfolio, a clear process from strategy to guidelines, and clients similar to you. I have over 20 years of experience, including work at Chermayeff & Geismar & Haviv, and case studies for funded startups." },
       { question: "Is a senior freelancer better than an agency?", answer: "For a focused identity with one decision-maker, usually yes: you get the senior designer directly, faster and for a fraction of agency fees. An agency makes more sense when you need a large team across many markets." },
       { question: "How long does it take?", answer: "One week for the brand identity, guaranteed. A website adds a week of design in Figma and one or two weeks of development." },
@@ -102,16 +102,16 @@ export const SeniorFreelanceBrandDesignerLanding = () => (
   <>
     <Helmet>
       <title>Senior Freelance Brand Designer in NYC | Ebaq Design</title>
-      <meta name="description" content="Senior freelance brand designer in Brooklyn, NYC: 20+ years, ex-Chermayeff & Geismar & Haviv. Brand identity in one week, $3,000 flat, no agency layers." />
+      <meta name="description" content="Senior freelance brand designer in Brooklyn, NYC: 20+ years, ex-Chermayeff & Geismar & Haviv. Brand identity in one week, $4,000 flat, no agency layers." />
       <link rel="canonical" href={pageUrl} />
       <meta property="og:type" content="website" />
       <meta property="og:url" content={pageUrl} />
       <meta property="og:title" content="Senior Freelance Brand Designer in NYC | Ebaq Design" />
-      <meta property="og:description" content="Senior freelance brand designer in Brooklyn, NYC: 20+ years, ex-Chermayeff & Geismar & Haviv. Brand identity in one week, $3,000 flat." />
+      <meta property="og:description" content="Senior freelance brand designer in Brooklyn, NYC: 20+ years, ex-Chermayeff & Geismar & Haviv. Brand identity in one week, $4,000 flat." />
       <meta property="og:image" content={`${siteUrl}${ND}/hero.webp`} />
       <meta name="twitter:card" content="summary_large_image" />
       <meta name="twitter:title" content="Senior Freelance Brand Designer in NYC | Ebaq Design" />
-      <meta name="twitter:description" content="One senior designer, 20+ years, a complete brand identity in one week for $3,000 flat." />
+      <meta name="twitter:description" content="One senior designer, 20+ years, a complete brand identity in one week for $4,000 flat." />
     </Helmet>
     <IndustryLandingTemplate {...config} />
   </>

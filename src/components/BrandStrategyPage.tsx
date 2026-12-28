@@ -7,12 +7,12 @@ export const BrandStrategyPage = () => (
   <>
     <Helmet>
       <title>Brand Strategy & Positioning Consultant, NYC | Ebaq Design</title>
-      <meta name="description" content="Brand strategy and positioning by a senior freelance graphic designer in NYC: audit, competitors, audience, and messaging, before the logo. $3,000/week." />
+      <meta name="description" content="Brand strategy and positioning by a senior freelance graphic designer in NYC: audit, competitors, audience, and messaging, before the logo. $4,000/week." />
       <link rel="canonical" href={pageUrl} />
       <meta property="og:type" content="website" />
       <meta property="og:url" content={pageUrl} />
       <meta property="og:title" content="Brand Strategy & Positioning Consultant, NYC | Ebaq Design" />
-      <meta property="og:description" content="Brand strategy and positioning by a senior freelance graphic designer in NYC: audit, competitors, audience, and messaging, before the logo. $3,000/week." />
+      <meta property="og:description" content="Brand strategy and positioning by a senior freelance graphic designer in NYC: audit, competitors, audience, and messaging, before the logo. $4,000/week." />
     </Helmet>
     <ServiceDetailLayout
       slug="brand-strategy"

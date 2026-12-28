@@ -77,7 +77,7 @@ export const CompareIndexPage = () => {
                     <LuBuilding2 className="size-8" />
                   </div>
                   <h2 className="heading-h5 mb-5 font-bold">Freelancer vs agency</h2>
-                  <p className="mb-6 md:mb-8">A senior freelancer costs $3,000 a week and does the work. An agency costs $25k–$100k+ and adds account managers and margin on top of the same design.</p>
+                  <p className="mb-6 md:mb-8">Work with me directly for $4,000 a week. An agency costs $25k–$100k+ and adds account managers and margin on top of the same design.</p>
                   <div className="mt-auto"><TextLink href="/compare/freelancer-vs-agency">Freelancer vs agency</TextLink></div>
                 </article>
               )}

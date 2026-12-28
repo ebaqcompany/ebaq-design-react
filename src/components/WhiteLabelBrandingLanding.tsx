@@ -26,7 +26,7 @@ const config: IndustryLandingConfig = {
   caseStudy: { slug: "elevate", title: "Elevate: SaaS Branding Case Study" },
   hero: {
     heading: "White-Label Branding\nfor Agencies",
-    description: "A senior brand designer behind your agency, not in front of it.\nA complete brand identity in one week, $3,000 flat, delivered under your name.",
+    description: "A senior brand designer behind your agency, not in front of it.\nA complete brand identity in one week, $4,000 flat, delivered under your name.",
     rows: [
       [
         { type: "lottie", src: "/portfolio/logos/elevate-logo-motion.json", alt: "Animated Elevate logo", bgColor: "#000000" },
@@ -46,7 +46,7 @@ const config: IndustryLandingConfig = {
     heading: "Say yes to branding work without hiring for it",
     points: [
       { title: "Your client, your name", body: "You own the relationship. I work behind your agency, and the client sees your team and your presentation, not mine." },
-      { title: "A fixed turnaround you can quote", body: "A complete brand identity in one week, guaranteed, for $3,000 flat. You can price the project before you pitch it." },
+      { title: "A fixed turnaround you can quote", body: "A complete brand identity in one week, guaranteed, for $4,000 flat. You can price the project before you pitch it." },
       { title: "Senior work, not a design queue", body: "No subscription queue and no junior designers. You get Arek directly: over 20 years of experience, formerly at Chermayeff & Geismar & Haviv." },
       { title: "Files your team can run with", body: "Unbranded presentation decks, source files, and brand guidelines your team can hand over or build the website from." },
     ],
@@ -91,7 +91,7 @@ const config: IndustryLandingConfig = {
   faq: {
     heading: "Questions agency\nowners ask",
     items: [
-      { question: "How much does white-label brand identity design cost?", answer: "$3,000 per brand identity, flat, delivered in one week, guaranteed. That covers logo concepts, the final logo files, a logo animation, colors, typography, brand guidelines, stationery, and launch assets. Bigger scopes, such as a website, add weeks at the same $3,000 weekly rate, agreed before work starts." },
+      { question: "How much does white-label brand identity design cost?", answer: "$4,000 per brand identity, flat, delivered in one week, guaranteed. That covers logo concepts, the final logo files, a logo animation, colors, typography, brand guidelines, stationery, and launch assets. Bigger scopes, such as a website, add weeks at the same $4,000 weekly rate, agreed before work starts." },
       { question: "What is the turnaround?", answer: "One week for a complete brand identity. You get the brief call, concepts mid-week, refinement, and final files by the end of the week. A website adds a week of Figma design and one or two weeks of Framer or Webflow development." },
       { question: "Will the client know I worked on it?", answer: "Only if you want them to. I work behind your agency: presentations go out under your name, the files carry no Ebaq Design branding, and I can sign an NDA before kickoff. I can also join client calls as part of your team." },
       { question: "Who owns the work?", answer: "Your agency and your client. After final payment, all rights to the delivered identity transfer to you, along with editable source files, so you can hand them over or keep building on them." },
@@ -106,16 +106,16 @@ export const WhiteLabelBrandingLanding = () => (
   <>
     <Helmet>
       <title>White-Label Branding for Agencies | Ebaq Design</title>
-      <meta name="description" content="White-label brand identity design for agencies: logo, guidelines, and launch assets under your name. One week, guaranteed, $3,000 flat, senior designer." />
+      <meta name="description" content="White-label brand identity design for agencies: logo, guidelines, and launch assets under your name. One week, guaranteed, $4,000 flat, senior designer." />
       <link rel="canonical" href={pageUrl} />
       <meta property="og:type" content="website" />
       <meta property="og:url" content={pageUrl} />
       <meta property="og:title" content="White-Label Branding for Agencies | Ebaq Design" />
-      <meta property="og:description" content="White-label brand identity design for agencies: logo, guidelines, and launch assets under your name. One week, guaranteed, $3,000 flat." />
+      <meta property="og:description" content="White-label brand identity design for agencies: logo, guidelines, and launch assets under your name. One week, guaranteed, $4,000 flat." />
       <meta property="og:image" content={`${siteUrl}${EL}/01-logos.webp`} />
       <meta name="twitter:card" content="summary_large_image" />
       <meta name="twitter:title" content="White-Label Branding for Agencies | Ebaq Design" />
-      <meta name="twitter:description" content="A senior brand designer behind your agency. One week, $3,000 flat, delivered under your name." />
+      <meta name="twitter:description" content="A senior brand designer behind your agency. One week, $4,000 flat, delivered under your name." />
     </Helmet>
     <IndustryLandingTemplate {...config} />
   </>

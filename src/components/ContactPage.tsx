@@ -50,7 +50,7 @@ export const ContactPage = () => <div className="relative bg-white">
           {[
             { label: "Direct collaboration", title: "Work directly with Arek", description: "Share your goals and feedback with the designer working on your project." },
             { label: "Strategy and design", title: "Build on a clear direction", description: "Connect your brand’s positioning with a visual identity and website that work together." },
-            { label: "Clear scope", title: "Know what to expect", description: "Work is $3,000 per week, with deliverables, timing, and total agreed before booking." },
+            { label: "Clear scope", title: "Know what to expect", description: "Work is $4,000 per week, with deliverables, timing, and total agreed before booking." },
           ].map((benefit) => <article key={benefit.label} data-surface="white" className="service-card relative flex flex-col overflow-hidden rounded-xl p-6 md:p-8 after:pointer-events-none after:absolute after:inset-0 after:rounded-xl after:border after:border-brand-primary/50 after:content-['']">
             <p className="mb-3 font-mono text-sm font-normal uppercase tracking-wide text-brand-primary">{benefit.label}</p>
             <h3 className="heading-h5 font-bold">{benefit.title}</h3>

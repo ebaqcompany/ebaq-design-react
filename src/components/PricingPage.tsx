@@ -2,7 +2,7 @@ import { Helmet } from "react-helmet-async";
 import { Navbar16 } from "./Navbar16";
 import { Pricing8 } from "./Pricing8";
 import { Comparison } from "./Comparison";
-import { Faq4 } from "./Faq4";
+import { Faq4, factQuestion } from "./Faq4";
 import { Cta17 } from "./Cta17";
 import { Footer15 } from "./Footer15";
 import { TextLink } from "./TextLink";
@@ -47,14 +47,14 @@ const schemas = [
 export const PricingPage = () => (
   <div className="relative bg-white">
     <Helmet>
-      <title>Pricing: Brand Identity in One Week for $3,000 | Ebaq Design</title>
-      <meta name="description" content="A flat $3,000 per week for branding, motion, pitch decks, and websites. A new brand identity or rebrand is delivered in one week, guaranteed." />
+      <title>Pricing: Brand Identity in One Week for $4,000 | Ebaq Design</title>
+      <meta name="description" content="A flat $4,000 per week for branding, motion, pitch decks, and websites. A new brand identity or rebrand is delivered in one week, guaranteed." />
       <link rel="canonical" href={pageUrl} />
       <link rel="alternate" type="text/markdown" href={`${siteUrl}/pricing.md`} title="Pricing (markdown)" />
       <meta property="og:type" content="website" />
       <meta property="og:url" content={pageUrl} />
-      <meta property="og:title" content="Pricing: Brand Identity in One Week for $3,000 | Ebaq Design" />
-      <meta property="og:description" content="A flat $3,000 per week for branding, motion, pitch decks, and websites. A new brand identity or rebrand is delivered in one week, guaranteed." />
+      <meta property="og:title" content="Pricing: Brand Identity in One Week for $4,000 | Ebaq Design" />
+      <meta property="og:description" content="A flat $4,000 per week for branding, motion, pitch decks, and websites. A new brand identity or rebrand is delivered in one week, guaranteed." />
       {schemas.map((schema) => (
         <script key={schema["@type"]} type="application/ld+json">{serializeJsonLd(schema)}</script>
       ))}
@@ -77,14 +77,14 @@ export const PricingPage = () => (
       <Comparison
         heading={"Agency-level work,\nwithout the agency invoice"}
         rows={[
-          { left: "$3,000 per week, flat", right: "Project fees vary by team and scope" },
+          { left: "$4,000 per week, flat", right: "Project fees vary by team and scope" },
           { left: "Brand identity in 1 week, guaranteed", right: "Timeline depends on the engagement" },
           { left: "Total agreed before work starts", right: "Check the proposal and change terms" },
           { left: "Revisions within agreed scope", right: "Ask what revisions are included" },
           { left: "One senior designer, start to finish", right: "May include several specialists" },
         ]}
       />
-      <Faq4 tagline="FAQs" heading="Pricing questions" questions={faqs.map(({ question, answer }) => ({ title: question, answer }))} />
+      <Faq4 tagline="FAQs" heading="Pricing questions" questions={faqs.map(factQuestion)} />
       <Cta17 heading="Ready to plan your weeks?" description="Leave with a clear scope, timeline, and fixed total before work begins." />
     </main>
     <Footer15 logo={{ url: "/", src: "/ebaq-mark-one-color.svg", alt: "Ebaq Design" }} />

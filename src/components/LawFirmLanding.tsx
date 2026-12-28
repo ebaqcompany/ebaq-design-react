@@ -49,7 +49,7 @@ const config: IndustryLandingConfig = {
   caseStudy: { slug: "fox-berman", title: "Fox Berman: Law Firm Branding Case Study" },
   hero: {
     heading: "Branding & Web\nfor Law Firms",
-    description: "Ebaq Design creates law firm brand identities in one week for $3,000, from the logo and stationery to the website clients see first. You work directly with a senior designer, as Fox Berman, an international law firm in Sint Maarten, did.",
+    description: "Ebaq Design creates law firm brand identities in one week for $4,000, from the logo and stationery to the website clients see first. You work directly with a senior designer, as Fox Berman, an international law firm in Sint Maarten, did.",
     rows: [foxRow1, foxRow2, foxRow3],
   },
   painPoints: {
@@ -70,7 +70,7 @@ const config: IndustryLandingConfig = {
   preview: { eyebrow: "Fox Berman case study", anchor: "fox-berman", heading: "A modern identity with Caribbean character", items: foxPreview },
   bannerLines: ["Give your law firm an identity that reflects your practice.", "Make every introduction feel like your firm."],
   faq: { heading: "Questions law firm partners ask", items: [
-    { question: "How much does law firm branding cost?", answer: "$3,000 per week, flat. A scoped brand identity or rebrand is delivered in one week for $3,000, guaranteed. Additional work is scoped separately at the same weekly rate, or a month booked upfront is $10,000. Scope, timing, and total are agreed before booking, and payment is upfront." },
+    { question: "How much does law firm branding cost?", answer: "$4,000 per week, flat. A scoped brand identity or rebrand is delivered in one week for $4,000, guaranteed. Additional work is scoped separately at the same weekly rate, or a month booked upfront is $15,000. Scope, timing, and total are agreed before booking, and payment is upfront." },
     { question: "What does the identity include?", answer: "The agreed Brand Sprint includes logo concepts and final variations, colors, typography, guidelines, logo animation, and agreed launch assets. Revisions within scope and editable source files are included. We confirm the deliverables before starting." },
     { question: "Have you branded a law firm before?", answer: "Yes. Fox Berman is a boutique business and international law firm in Sint Maarten. Its project included a custom wordmark, logo animation, guidelines, stationery, signage, social graphics, and website design." },
     { question: "Can you design our website too?", answer: "Yes. Website design and development are scoped separately. Design in Figma generally takes one week, followed by one or two weeks of development in Framer, Webflow, or Next.js, depending on the agreed scope and page count." },
@@ -85,7 +85,7 @@ const config: IndustryLandingConfig = {
 export const LawFirmLanding = () => <>
   <Helmet>
     <title>Law Firm Branding &amp; Website Design in NYC | Ebaq Design</title>
-    <meta name="description" content="Law firm branding and websites by a senior designer in Brooklyn: logo, identity, stationery and website design. Brand identity in one week for $3,000." />
+    <meta name="description" content="Law firm branding and websites by a senior designer in Brooklyn: logo, identity, stationery and website design. Brand identity in one week for $4,000." />
     <link rel="canonical" href={pageUrl} />
     <meta property="og:type" content="website" />
     <meta property="og:url" content={pageUrl} />
@@ -94,7 +94,7 @@ export const LawFirmLanding = () => <>
     <meta property="og:image" content={`${siteUrl}/images/site/law-firm-landing/fox-berman-logos.webp`} />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Law Firm Branding & Website Design in NYC | Ebaq Design" />
-    <meta name="twitter:description" content="Brand identity and website design for law firms. A one-week brand sprint is $3,000." />
+    <meta name="twitter:description" content="Brand identity and website design for law firms. A one-week brand sprint is $4,000." />
   </Helmet>
   <IndustryLandingTemplate {...config} />
 </>;

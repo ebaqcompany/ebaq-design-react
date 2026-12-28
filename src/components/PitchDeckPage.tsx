@@ -7,12 +7,12 @@ export const PitchDeckPage = () => (
   <>
     <Helmet>
       <title>Pitch Deck Design for Startups &amp; Founders | Ebaq Design</title>
-      <meta name="description" content="Investor-ready pitch deck design and storytelling for seed and Series A startups by Arek Dvornechuck in NYC. Custom slides, charts, and Figma or PowerPoint templates from $3,000/week." />
+      <meta name="description" content="Investor-ready pitch deck design and storytelling for seed and Series A startups by Arek Dvornechuck in NYC. Custom slides, charts, and Figma or PowerPoint templates from $4,000/week." />
       <link rel="canonical" href={pageUrl} />
       <meta property="og:type" content="website" />
       <meta property="og:url" content={pageUrl} />
       <meta property="og:title" content="Pitch Deck Design for Startups & Founders | Ebaq Design" />
-      <meta property="og:description" content="Investor-ready pitch deck design and storytelling for seed and Series A startups by Arek Dvornechuck in NYC. Custom slides, charts, and Figma or PowerPoint templates from $3,000/week." />
+      <meta property="og:description" content="Investor-ready pitch deck design and storytelling for seed and Series A startups by Arek Dvornechuck in NYC. Custom slides, charts, and Figma or PowerPoint templates from $4,000/week." />
     </Helmet>
     <ServiceDetailLayout
       slug="pitch-deck"

@@ -33,7 +33,7 @@
     },
     {
       "question": "How much does a custom SaaS website cost?",
-      "answer": "Working with a senior independent designer typically costs $6,000 to $12,000 for Figma design plus Framer or Webflow development, while SaaS web agencies usually charge $25,000 to $80,000+. At Ebaq Design, website design in Figma is one week ($3,000) and Framer or Webflow development is one to two weeks at the same $3,000/week rate."
+      "answer": "Working with a senior independent designer typically costs $6,000 to $12,000 for Figma design plus Framer or Webflow development, while SaaS web agencies usually charge $25,000 to $80,000+. At Ebaq Design, website design in Figma is one week ($4,000) and Framer or Webflow development is one to two weeks at the same $4,000/week rate."
     },
     {
       "question": "Should a SaaS startup build its marketing site in Framer, Webflow, or Next.js?",
@@ -45,7 +45,7 @@
     },
     {
       "question": "Should we redesign our brand identity and SaaS website at the same time?",
-      "answer": "If your logo, typography, and colors are outdated, updating the identity first prevents your new website from inheriting old visual debt. A one-week $3,000 Brand Sprint locks the visual system before week two of website design begins."
+      "answer": "If your logo, typography, and colors are outdated, updating the identity first prevents your new website from inheriting old visual debt. A one-week $4,000 Brand Sprint locks the visual system before week two of website design begins."
     }
   ]
 }

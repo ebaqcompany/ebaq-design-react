@@ -22,7 +22,7 @@ const config: IndustryLandingConfig = {
   hero: {
     heading: "Branding & Web Design\nin Brooklyn, NY",
     action: { label: "Book a call", url: "#book" },
-    description: "I’m Arek Dvornechuck. I designed the identity and website for The Savory Team, a Brooklyn real estate team at Compass. A one-week Brand Sprint costs $3,000 and includes your logo, colors, typography and guidelines. We scope website work separately.",
+    description: "I’m Arek Dvornechuck. I designed the identity and website for The Savory Team, a Brooklyn real estate team at Compass. A one-week Brand Sprint costs $4,000 and includes your logo, colors, typography and guidelines. We scope website work separately.",
     rows: [
       [
         { type: "lottie", src: `${SV}/hero-logo.json`, alt: "Savory wordmark with its split O rolling into place", bgColor: "#B3C3D6" },
@@ -47,7 +47,7 @@ const config: IndustryLandingConfig = {
   painPoints: {
     heading: "Why New York companies hire\na senior designer, not an agency",
     points: [
-      { title: "Agency quality without agency overhead", body: "In my experience, larger New York agencies quote $25k–$100k+ and months of work for a brand identity. You get senior judgment and a finished identity in one week for $3,000." },
+      { title: "Agency quality without agency overhead", body: "In my experience, larger New York agencies quote $25k–$100k+ and months of work for a brand identity. You get senior judgment and a finished identity in one week for $4,000." },
       { title: "One person from first call to launch", body: "No account managers and no junior designers. The person on the intro call is the person designing your brand and website." },
       { title: "Local when it helps", body: "I'm based in Brooklyn and work on New York time. Most of the work happens on video calls, and New York clients can meet in person when that's useful." },
       { title: "Proven with New York companies", body: "Clients here include a Brooklyn real estate team, a healthcare AI company, an AI infrastructure startup and an education technology platform." },
@@ -90,7 +90,7 @@ const config: IndustryLandingConfig = {
     heading: "Questions New York\nfounders ask",
     items: [
       { question: "Where is the Brooklyn studio, and how do we meet?", answer: `I work at BKLYN Commons, ${studio.address.street}, ${studio.address.locality}, ${studio.address.region} ${studio.address.postalCode}. Book an introductory call first so we can arrange a studio meeting or work together by video.`, link: { label: "studio map and contact details", href: "/contact#studio-map-heading" } },
-      { question: "How much does branding cost in New York?", answer: "$3,000 per week, flat. A brand identity or rebrand is delivered in one week, guaranteed, for $3,000 total. A website usually takes two to three more weeks at the same rate, and a month booked upfront is $10,000. In my experience, larger New York agencies quote $25k–$100k+ for comparable identity work." },
+      { question: "How much does branding cost in New York?", answer: "$4,000 per week, flat. A brand identity or rebrand is delivered in one week, guaranteed, for $4,000 total. A website usually takes two to three more weeks at the same rate, and a month booked upfront is $15,000. In my experience, larger New York agencies quote $25k–$100k+ for comparable identity work." },
       { question: "Which New York companies have you worked with?", answer: "The Savory Team (real estate, Brooklyn), NextDim AI (healthcare AI), Orbio (AI infrastructure), Brevidee (education technology), Sukoon (travel) and Flush Wash (personal brand).", link: { label: "Client locations", href: "/locations" } },
       { question: "Should I hire a big New York agency or a senior designer?", answer: "A large agency makes sense for multi-market rollouts with many stakeholders and a long timeline. If you need a distinctive identity and website quickly, and want to work directly with the person doing the design, a senior designer is faster and costs a fraction as much.", link: { label: "Top branding agencies in NYC", href: "/blog/branding-agency-nyc" } },
       { question: "Do you design and build websites too?", answer: "Yes. Website design in Figma takes about one week, followed by one or two weeks of development in Framer, Webflow or Next.js, depending on the page count and agreed scope.", link: { label: "Framer website design", href: "/framer-designer" } },
@@ -106,17 +106,17 @@ export const NewYorkBrandingLanding = () => (
   <>
     <Helmet>
       <title>Branding &amp; Web Design in New York (Brooklyn) | Ebaq Design</title>
-      <meta name="description" content="Brooklyn branding studio: a complete brand identity in one week for $3,000, then websites in Framer, Webflow or Next.js. NYC clients include Savory, NextDim AI and Orbio." />
+      <meta name="description" content="Brooklyn branding studio: a complete brand identity in one week for $4,000, then websites in Framer, Webflow or Next.js. NYC clients include Savory, NextDim AI and Orbio." />
       <link rel="canonical" href={pageUrl} />
       <meta property="og:type" content="website" />
       <meta property="og:url" content={pageUrl} />
       <meta property="og:title" content="Branding & Web Design in New York (Brooklyn) | Ebaq Design" />
-      <meta property="og:description" content="Brooklyn branding studio: a complete brand identity in one week for $3,000, then websites in Framer, Webflow or Next.js." />
+      <meta property="og:description" content="Brooklyn branding studio: a complete brand identity in one week for $4,000, then websites in Framer, Webflow or Next.js." />
       <meta property="og:image" content={`${siteUrl}/portfolio/identities/savory-bento.webp`} />
       <meta property="og:image:alt" content="Savory, a Brooklyn real estate team identity by Ebaq Design" />
       <meta name="twitter:card" content="summary_large_image" />
       <meta name="twitter:title" content="Branding & Web Design in New York (Brooklyn) | Ebaq Design" />
-      <meta name="twitter:description" content="A complete brand identity in one week for $3,000. Senior designer in Brooklyn, direct collaboration." />
+      <meta name="twitter:description" content="A complete brand identity in one week for $4,000. Senior designer in Brooklyn, direct collaboration." />
       <meta name="twitter:image" content={`${siteUrl}/portfolio/identities/savory-bento.webp`} />
     </Helmet>
     <IndustryLandingTemplate {...config} />
